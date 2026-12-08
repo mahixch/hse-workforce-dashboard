@@ -1,0 +1,28 @@
+{
+  "name": "Workforce Dashboard",
+  "dataColors": ["#00563F", "#2C7A7B", "#7FB7A8", "#1F3A5F", "#6B8BB5", "#E0A100", "#C8102E", "#8C8C8C"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2A30",
+  "tableAccent": "#00563F",
+  "good": "#2E8540",
+  "neutral": "#E0A100",
+  "bad": "#C8102E",
+  "maximum": "#00563F",
+  "center": "#F2F2F2",
+  "minimum": "#C8102E",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A30" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1F2A30" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A5A63" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#00563F" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [{ "show": true, "color": { "solid": { "color": "#E3E8EB" } }, "radius": 6 }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": { "*": { "background": [{ "color": { "solid": { "color": "#F5F7F8" } }, "transparency": 0 }] } }
+  }
+}

@@ -1,0 +1,2883 @@
+EmployeeID,FullName,Gender,AgeBand,ContractType,StartDate,LeaveDate,LeaveReason,IsOverEstablishment
+E00001,Mary A.,Female,30-39,Permanent,1995-01-21,2024-04-28,Resignation,False
+E00002,Conor B.,Female,30-39,Permanent,2020-09-22,,,False
+E00003,Sinead C.,Female,30-39,Permanent,2019-01-21,,,False
+E00004,Aoife D.,Female,30-39,Permanent,2002-06-04,,,False
+E00005,Mark E.,Female,40-49,Permanent,2015-06-21,,,False
+E00006,Ciara F.,Female,40-49,Permanent,2009-02-21,,,False
+E00007,Grace G.,Female,40-49,Permanent,2022-05-31,,,False
+E00008,Emma H.,Male,60+,Permanent,2020-04-19,2026-07-28,Retirement,False
+E00009,Patrick I.,Female,30-39,Permanent,2023-04-03,,,False
+E00010,Priya J.,Female,<30,Permanent,2018-02-22,,,False
+E00011,Liam K.,Female,40-49,Permanent,2023-11-26,2024-06-29,End of contract,False
+E00012,Priya L.,Female,50-59,Permanent,2011-07-19,2024-07-01,End of contract,False
+E00013,Sarah M.,Female,60+,Permanent,2019-10-06,2024-08-04,Retirement,False
+E00014,David N.,Female,40-49,Permanent,2011-06-12,2024-04-02,Resignation,False
+E00015,David O.,Female,50-59,Permanent,2008-09-22,2024-10-05,End of contract,False
+E00016,Mark P.,Female,50-59,Permanent,2017-10-27,2024-07-16,Resignation,False
+E00017,Ana Q.,Female,<30,Permanent,2023-08-10,2024-03-26,Resignation,False
+E00018,Ciaran R.,Female,60+,Permanent,2023-11-06,2025-09-18,Retirement,False
+E00019,Sarah S.,Female,40-49,Permanent,2020-05-03,2025-05-02,Resignation,False
+E00020,Aoife T.,Male,50-59,Permanent,2014-05-11,2026-07-07,End of contract,False
+E00021,Ciara U.,Male,40-49,Permanent,2020-07-07,2024-11-27,Resignation,False
+E00022,Conor V.,Female,60+,Permanent,2017-10-29,2026-08-07,Retirement,False
+E00023,Emma W.,Female,60+,Permanent,2018-09-30,2025-01-03,Resignation,False
+E00024,Liam X.,Male,30-39,Permanent,2017-12-05,2024-08-25,Resignation,False
+E00025,Ciara Y.,Female,30-39,Permanent,2006-04-07,2024-08-23,Resignation,False
+E00026,Ana Z.,Male,50-59,Permanent,2005-09-11,2024-10-26,Transfer to other health body,False
+E00027,Conor A.,Male,50-59,Permanent,2002-05-31,2024-03-22,Resignation,False
+E00028,Conor B.,Female,<30,Permanent,2023-10-25,,,False
+E00029,Sean C.,Male,50-59,Permanent,2023-11-18,2026-06-18,Resignation,False
+E00030,Aoife D.,Female,30-39,Permanent,2022-02-20,2024-04-11,Dismissal,False
+E00031,Patrick E.,Female,30-39,Permanent,2017-01-04,2026-07-23,End of contract,False
+E00032,Sarah F.,Female,60+,Permanent,2021-06-10,2024-08-24,Retirement,False
+E00033,Sarah G.,Male,30-39,Permanent,2021-10-19,2024-06-04,End of contract,False
+E00034,Ciaran H.,Female,<30,Permanent,2007-04-20,2024-07-08,Resignation,False
+E00035,Mark I.,Female,<30,Permanent,2022-10-07,2024-08-26,Transfer to other health body,False
+E00036,Rahul J.,Female,50-59,Permanent,2021-04-17,2024-06-07,Retirement,False
+E00037,Rahul K.,Male,30-39,Permanent,2016-08-17,,,False
+E00038,Mark L.,Female,<30,Permanent,2020-07-07,,,False
+E00039,Priya M.,Female,60+,Permanent,2019-09-17,2026-08-12,Retirement,False
+E00040,David N.,Female,30-39,Permanent,2014-08-22,,,False
+E00041,Tomasz O.,Female,50-59,Permanent,2015-10-11,2024-03-24,End of contract,False
+E00042,Mark P.,Female,50-59,Permanent,2022-10-24,,,False
+E00043,Aoife Q.,Male,40-49,Permanent,2021-08-07,,,False
+E00044,Ciaran R.,Male,50-59,Permanent,2013-08-10,2026-10-10,Transfer to other health body,False
+E00045,Tomasz S.,Female,30-39,Permanent,2017-02-28,2026-01-28,Resignation,False
+E00046,Sean T.,Female,40-49,Permanent,2005-04-06,2024-02-07,End of contract,False
+E00047,Ciara U.,Male,50-59,Permanent,2016-12-29,2026-04-20,Retirement,False
+E00048,Grace V.,Male,40-49,Permanent,2019-01-09,,,False
+E00049,Patrick W.,Male,40-49,Permanent,2021-05-09,2025-10-02,Dismissal,False
+E00050,David X.,Female,30-39,Permanent,2019-06-04,2024-10-12,Resignation,False
+E00051,Ciaran Y.,Female,60+,Permanent,2018-08-12,2026-09-19,Retirement,False
+E00052,Priya Z.,Male,<30,Permanent,2022-06-07,,,False
+E00053,Sean A.,Female,30-39,Permanent,2005-04-22,2025-12-02,End of contract,False
+E00054,Sean B.,Female,50-59,Permanent,2022-07-13,2025-08-29,Resignation,False
+E00055,Liam C.,Female,40-49,Permanent,2019-06-19,,,False
+E00056,Liam D.,Female,40-49,Permanent,2023-06-06,2025-06-29,Transfer to other health body,False
+E00057,Priya E.,Female,30-39,Permanent,2016-11-29,,,False
+E00058,Sarah F.,Female,30-39,Permanent,2021-03-17,,,False
+E00059,Emma G.,Male,30-39,Permanent,2009-11-08,,,False
+E00060,Priya H.,Female,50-59,Permanent,2005-12-31,2024-01-27,Resignation,False
+E00061,Sinead I.,Female,30-39,Permanent,2018-10-18,2024-09-20,Resignation,False
+E00062,Ciara J.,Female,50-59,Permanent,2023-06-15,,,False
+E00063,Mary K.,Female,<30,Permanent,2018-06-21,,,False
+E00064,Mary L.,Female,40-49,Permanent,2011-01-29,,,False
+E00065,John M.,Female,40-49,Permanent,2021-03-14,,,False
+E00066,Rahul N.,Female,30-39,Permanent,2023-10-18,,,False
+E00067,Mary O.,Female,60+,Permanent,2021-08-12,2024-04-26,Retirement,False
+E00068,Sarah P.,Male,30-39,Permanent,2018-08-10,2024-12-15,Resignation,False
+E00069,Grace Q.,Male,<30,Permanent,2003-01-09,2025-10-29,Resignation,False
+E00070,David R.,Female,30-39,Permanent,2013-06-29,2024-12-21,Resignation,False
+E00071,Mary S.,Female,40-49,Permanent,2022-12-24,2025-01-30,Resignation,False
+E00072,Sean T.,Female,50-59,Permanent,2023-02-05,,,False
+E00073,Ana U.,Female,40-49,Permanent,2022-11-21,,,False
+E00074,Sean V.,Female,40-49,Permanent,2013-10-19,2026-04-16,Transfer to other health body,False
+E00075,Sean W.,Female,40-49,Permanent,2004-03-09,2025-01-30,Resignation,False
+E00076,Liam X.,Female,<30,Permanent,2009-06-16,2026-01-23,Resignation,False
+E00077,Niamh Y.,Female,30-39,Permanent,2018-06-10,2025-06-12,Resignation,False
+E00078,Ana Z.,Male,40-49,Permanent,2018-05-12,2024-05-10,Resignation,False
+E00079,Patrick A.,Female,30-39,Permanent,2020-06-25,,,False
+E00080,Mary B.,Female,30-39,Permanent,2023-11-19,,,False
+E00081,Ana C.,Female,30-39,Permanent,2023-05-08,,,False
+E00082,Ciaran D.,Female,40-49,Permanent,2023-12-09,,,False
+E00083,Mark E.,Female,30-39,Permanent,2011-10-09,,,False
+E00084,Sean F.,Female,30-39,Permanent,2008-10-30,,,False
+E00085,John G.,Female,40-49,Permanent,2019-10-19,2025-06-28,Resignation,False
+E00086,Ana H.,Female,30-39,Permanent,2022-06-17,,,False
+E00087,Priya I.,Female,30-39,Permanent,2017-12-17,2025-03-25,Resignation,False
+E00088,Rahul J.,Female,60+,Permanent,2002-04-03,2024-05-28,Retirement,False
+E00089,Grace K.,Female,30-39,Permanent,2022-01-04,,,False
+E00090,John L.,Female,30-39,Permanent,2023-12-31,,,False
+E00091,Emma M.,Female,40-49,Permanent,2023-05-21,,,False
+E00092,Priya N.,Female,30-39,Permanent,2012-04-28,,,False
+E00093,Sinead O.,Female,60+,Permanent,2015-10-25,2024-03-26,Transfer to other health body,False
+E00094,Sinead P.,Female,30-39,Permanent,2022-01-23,2025-11-03,Transfer to other health body,False
+E00095,Mary Q.,Male,40-49,Permanent,2012-07-13,,,False
+E00096,Ciara R.,Female,50-59,Permanent,2021-02-23,,,False
+E00097,Ciaran S.,Female,30-39,Permanent,2021-03-28,,,False
+E00098,Emma T.,Female,50-59,Permanent,2014-10-25,,,False
+E00099,Ciaran U.,Female,40-49,Permanent,2017-05-19,,,False
+E00100,Liam V.,Female,30-39,Permanent,2022-12-14,2026-01-18,Resignation,False
+E00101,Tomasz W.,Female,30-39,Permanent,2018-12-14,,,False
+E00102,Niamh X.,Female,40-49,Permanent,2017-11-23,,,False
+E00103,Ciaran Y.,Female,<30,Permanent,2022-01-14,,,False
+E00104,Liam Z.,Male,40-49,Permanent,2022-07-28,,,False
+E00105,Patrick A.,Female,30-39,Permanent,2002-02-12,,,False
+E00106,Ciaran B.,Male,40-49,Permanent,2021-07-14,,,False
+E00107,David C.,Female,40-49,Permanent,2023-08-29,,,False
+E00108,Ana D.,Female,30-39,Permanent,2014-11-02,,,False
+E00109,John E.,Male,60+,Permanent,2020-06-10,2024-11-06,Retirement,False
+E00110,David F.,Female,40-49,Permanent,2011-12-16,2026-04-22,Resignation,False
+E00111,Conor G.,Female,<30,Permanent,2013-09-02,,,False
+E00112,Mary H.,Male,40-49,Permanent,2017-01-18,,,False
+E00113,Mark I.,Female,40-49,Permanent,2015-02-11,,,False
+E00114,Ciara J.,Female,<30,Permanent,2015-05-12,2025-11-08,End of contract,False
+E00115,Patrick K.,Female,50-59,Permanent,2019-02-15,2026-06-23,Resignation,False
+E00116,Sinead L.,Female,40-49,Permanent,2018-03-25,2024-10-11,Resignation,False
+E00117,Aoife M.,Female,40-49,Permanent,2016-02-22,2024-05-11,Resignation,False
+E00118,David N.,Female,30-39,Permanent,2019-02-07,,,False
+E00119,David O.,Female,30-39,Permanent,2006-03-17,,,False
+E00120,Conor P.,Female,30-39,Permanent,2022-11-03,2025-11-15,Resignation,False
+E00121,Aoife Q.,Female,40-49,Permanent,2023-09-26,,,False
+E00122,Ana R.,Female,50-59,Permanent,2021-03-18,2024-06-13,Retirement,False
+E00123,Priya S.,Female,<30,Permanent,2002-09-02,,,False
+E00124,Mark T.,Female,<30,Permanent,2008-09-30,,,False
+E00125,Rahul U.,Female,40-49,Permanent,2017-11-16,,,False
+E00126,Ana V.,Male,40-49,Permanent,2014-03-15,,,False
+E00127,Patrick W.,Male,<30,Permanent,2019-02-18,,,False
+E00128,Ana X.,Female,40-49,Permanent,2018-11-05,,,False
+E00129,Tomasz Y.,Female,30-39,Permanent,2014-04-17,,,False
+E00130,Tomasz Z.,Female,<30,Permanent,1998-01-26,,,False
+E00131,John A.,Male,60+,Permanent,2018-11-27,2025-03-06,Transfer to other health body,False
+E00132,Conor B.,Female,40-49,Permanent,2017-11-25,2024-05-16,Resignation,False
+E00133,Ana C.,Female,40-49,Permanent,2019-04-23,,,False
+E00134,Ciaran D.,Female,40-49,Permanent,2019-03-28,,,False
+E00135,Grace E.,Female,30-39,Permanent,2015-02-26,,,False
+E00136,Ciaran F.,Female,60+,Permanent,2006-04-27,2025-02-17,Retirement,False
+E00137,Aoife G.,Male,<30,Permanent,2021-04-16,2025-02-19,Resignation,False
+E00138,Sarah H.,Female,50-59,Permanent,2013-04-10,,,False
+E00139,John I.,Male,30-39,Permanent,2022-05-22,,,False
+E00140,Liam J.,Female,30-39,Permanent,2021-06-15,2025-07-03,End of contract,False
+E00141,Sinead K.,Male,<30,Permanent,2017-07-21,,,False
+E00142,Aoife L.,Female,30-39,Permanent,2023-12-04,,,False
+E00143,Grace M.,Female,40-49,Permanent,2022-04-18,,,False
+E00144,Mary N.,Female,40-49,Permanent,2014-07-13,,,False
+E00145,Liam O.,Female,40-49,Permanent,2021-06-01,,,False
+E00146,Mary P.,Female,40-49,Permanent,2017-02-22,2025-05-31,End of contract,False
+E00147,Tomasz Q.,Female,30-39,Permanent,2022-12-22,2026-03-25,Resignation,False
+E00148,Liam R.,Female,40-49,Permanent,2023-07-22,,,False
+E00149,Aoife S.,Female,30-39,Permanent,2019-10-04,,,False
+E00150,Conor T.,Female,<30,Permanent,2013-09-30,2026-04-22,Resignation,False
+E00151,Sarah U.,Female,30-39,Permanent,2022-07-15,,,False
+E00152,Grace V.,Female,40-49,Permanent,2003-05-29,2026-10-24,End of contract,False
+E00153,Priya W.,Female,60+,Permanent,2023-11-13,,,False
+E00154,Mary X.,Female,<30,Permanent,2018-11-26,,,False
+E00155,Sinead Y.,Female,40-49,Permanent,2017-10-14,,,False
+E00156,Ciara Z.,Female,30-39,Permanent,2023-10-20,,,False
+E00157,Niamh A.,Female,30-39,Permanent,2023-06-17,,,False
+E00158,Aoife B.,Female,50-59,Permanent,2015-01-25,,,False
+E00159,Priya C.,Female,50-59,Permanent,2022-12-30,,,False
+E00160,Sinead D.,Female,40-49,Permanent,2017-10-21,,,False
+E00161,Sinead E.,Female,50-59,Permanent,2007-07-08,2024-02-26,Resignation,False
+E00162,Ana F.,Female,40-49,Permanent,2004-06-07,2026-06-21,Resignation,False
+E00163,Conor G.,Male,50-59,Permanent,2023-12-22,2024-08-03,Retirement,False
+E00164,Sarah H.,Female,30-39,Permanent,2017-03-06,2025-05-08,Transfer to other health body,False
+E00165,Ana I.,Female,40-49,Permanent,2011-11-26,2026-05-05,Resignation,False
+E00166,Liam J.,Male,40-49,Permanent,2022-03-29,,,False
+E00167,Rahul K.,Female,30-39,Permanent,2006-01-06,,,False
+E00168,Sarah L.,Female,50-59,Permanent,2019-07-20,2024-01-07,Retirement,False
+E00169,John M.,Female,60+,Permanent,2023-07-04,2024-07-15,Retirement,False
+E00170,David N.,Female,30-39,Permanent,2015-08-05,2024-08-31,Resignation,False
+E00171,Conor O.,Female,60+,Permanent,2023-11-10,2025-07-07,Retirement,False
+E00172,Rahul P.,Female,30-39,Permanent,2006-07-31,2026-07-27,Resignation,False
+E00173,Mary Q.,Female,30-39,Permanent,2023-10-26,2024-12-20,Resignation,False
+E00174,Emma R.,Female,30-39,Permanent,2022-05-23,2025-07-09,Resignation,False
+E00175,Priya S.,Female,40-49,Permanent,2020-07-27,2024-12-24,Resignation,False
+E00176,Emma T.,Female,40-49,Permanent,2020-12-11,2025-06-27,Transfer to other health body,False
+E00177,Ciaran U.,Female,<30,Permanent,2011-12-04,,,False
+E00178,John V.,Female,60+,Permanent,2021-01-24,2024-06-22,Retirement,False
+E00179,Rahul W.,Female,40-49,Permanent,2023-07-26,2024-05-15,Transfer to other health body,False
+E00180,Liam X.,Female,30-39,Permanent,2023-06-04,,,False
+E00181,Ana Y.,Female,30-39,Permanent,2021-01-08,2024-07-15,End of contract,False
+E00182,Sean Z.,Female,<30,Permanent,2012-04-13,2024-06-27,Resignation,False
+E00183,Aoife A.,Male,30-39,Permanent,2007-10-21,2024-08-08,Career break,False
+E00184,Grace B.,Female,50-59,Permanent,2013-07-24,2024-07-21,Resignation,False
+E00185,Sarah C.,Female,30-39,Permanent,2017-12-16,2025-05-11,Dismissal,False
+E00186,Aoife D.,Female,40-49,Permanent,2013-11-20,,,False
+E00187,Aoife E.,Female,40-49,Permanent,2022-03-16,2025-01-03,Resignation,False
+E00188,Mark F.,Female,50-59,Permanent,2023-07-17,2024-07-12,Resignation,False
+E00189,Niamh G.,Female,60+,Permanent,2016-03-20,2024-11-23,End of contract,False
+E00190,Sarah H.,Female,<30,Permanent,2015-09-24,2025-08-03,Resignation,False
+E00191,Ciaran I.,Female,40-49,Permanent,2019-12-17,2026-06-11,Resignation,False
+E00192,Sinead J.,Male,30-39,Permanent,2019-02-18,,,False
+E00193,Conor K.,Female,40-49,Permanent,2011-10-11,,,False
+E00194,Emma L.,Female,30-39,Permanent,2023-10-10,,,False
+E00195,Grace M.,Male,40-49,Permanent,2018-10-23,,,False
+E00196,Patrick N.,Male,40-49,Permanent,2022-07-12,,,False
+E00197,David O.,Female,50-59,Permanent,2016-08-15,,,False
+E00198,Priya P.,Female,50-59,Permanent,2021-10-23,,,False
+E00199,Conor Q.,Female,30-39,Permanent,2012-06-21,2026-09-03,End of contract,False
+E00200,David R.,Female,40-49,Permanent,2011-10-08,,,False
+E00201,David S.,Female,30-39,Permanent,2021-01-17,,,False
+E00202,Ciara T.,Female,30-39,Permanent,2020-03-19,,,False
+E00203,Ciara U.,Female,<30,Permanent,2017-02-17,,,False
+E00204,Patrick V.,Female,40-49,Permanent,2013-01-30,2024-05-23,Resignation,False
+E00205,Ana W.,Female,50-59,Permanent,2022-06-14,2025-10-30,Resignation,False
+E00206,Rahul X.,Female,30-39,Permanent,2019-02-26,,,False
+E00207,Conor Y.,Female,40-49,Permanent,2022-01-10,,,False
+E00208,Rahul Z.,Female,40-49,Permanent,2020-08-15,,,False
+E00209,Mark A.,Male,60+,Permanent,2004-03-05,2025-10-10,Resignation,False
+E00210,Sinead B.,Female,40-49,Permanent,2002-11-03,2025-06-05,Resignation,False
+E00211,Rahul C.,Male,30-39,Permanent,2016-08-16,2024-08-31,Resignation,False
+E00212,Conor D.,Female,40-49,Permanent,2019-11-08,2024-02-09,Resignation,False
+E00213,Ciara E.,Female,50-59,Permanent,2013-02-20,,,False
+E00214,Liam F.,Female,40-49,Permanent,2021-02-14,2026-01-18,Resignation,False
+E00215,Emma G.,Male,40-49,Permanent,2022-09-01,2024-07-16,Resignation,False
+E00216,Mark H.,Female,40-49,Permanent,2005-03-15,2026-07-08,Resignation,False
+E00217,Grace I.,Female,40-49,Permanent,2004-06-14,2025-03-28,Career break,False
+E00218,Rahul J.,Female,30-39,Permanent,2023-05-28,,,False
+E00219,Ciara K.,Male,50-59,Permanent,2023-04-02,,,False
+E00220,Tomasz L.,Female,40-49,Permanent,2014-03-11,,,False
+E00221,Ana M.,Male,40-49,Permanent,2021-07-07,2026-02-02,End of contract,False
+E00222,Niamh N.,Male,30-39,Permanent,2006-06-11,2025-11-22,Resignation,False
+E00223,Ana O.,Female,30-39,Permanent,2023-05-16,,,False
+E00224,Sinead P.,Female,<30,Permanent,2023-11-22,2024-04-24,Resignation,False
+E00225,Sean Q.,Male,<30,Permanent,2023-02-26,,,False
+E00226,Mark R.,Female,40-49,Permanent,2011-04-19,,,False
+E00227,Niamh S.,Female,30-39,Permanent,2011-06-20,,,False
+E00228,Mark T.,Male,30-39,Permanent,2017-05-30,,,False
+E00229,David U.,Male,50-59,Permanent,2014-07-14,2024-02-01,Resignation,False
+E00230,Niamh V.,Male,40-49,Permanent,2023-04-30,,,False
+E00231,David W.,Male,30-39,Permanent,2019-04-25,,,False
+E00232,Rahul X.,Female,40-49,Permanent,2019-05-03,,,False
+E00233,Ciaran Y.,Male,<30,Permanent,2013-03-14,,,False
+E00234,Mary Z.,Male,50-59,Permanent,2019-09-02,,,False
+E00235,Sinead A.,Female,50-59,Permanent,2015-06-12,2024-09-26,Resignation,False
+E00236,Tomasz B.,Male,40-49,Permanent,2001-03-08,2024-04-14,Transfer to other health body,False
+E00237,Mark C.,Female,30-39,Permanent,2016-04-24,2024-02-01,End of contract,False
+E00238,Ciara D.,Female,50-59,Permanent,2016-07-18,,,False
+E00239,Sarah E.,Female,30-39,Permanent,2023-12-27,,,False
+E00240,Ciaran F.,Female,40-49,Permanent,2019-09-03,,,False
+E00241,Ciaran G.,Male,40-49,Permanent,2000-10-28,2024-02-21,Resignation,False
+E00242,Liam H.,Female,<30,Permanent,2013-05-24,,,False
+E00243,Patrick I.,Female,60+,Permanent,2023-04-13,,,False
+E00244,Conor J.,Female,30-39,Permanent,2022-11-16,2024-04-11,Career break,False
+E00245,Mary K.,Female,50-59,Permanent,2020-07-08,,,False
+E00246,Niamh L.,Female,40-49,Permanent,2018-12-11,,,False
+E00247,Sarah M.,Female,30-39,Permanent,2020-12-22,,,False
+E00248,Ciara N.,Male,60+,Permanent,1991-08-14,2024-01-13,Retirement,False
+E00249,Liam O.,Female,<30,Permanent,2022-01-18,,,False
+E00250,Conor P.,Female,50-59,Permanent,2008-12-04,2024-02-23,End of contract,False
+E00251,Priya Q.,Male,50-59,Permanent,2018-06-15,2025-11-07,Resignation,False
+E00252,John R.,Female,<30,Permanent,2021-08-23,,,False
+E00253,Ciaran S.,Male,50-59,Permanent,2022-07-08,,,False
+E00254,David T.,Female,40-49,Permanent,2023-01-15,2026-08-30,Career break,False
+E00255,Aoife U.,Female,<30,Permanent,2022-07-06,2026-10-06,End of contract,False
+E00256,Conor V.,Female,50-59,Permanent,2022-07-20,2024-07-30,Resignation,False
+E00257,Aoife W.,Male,30-39,Permanent,2023-10-08,,,False
+E00258,Mary X.,Male,40-49,Permanent,2008-06-30,2026-09-01,Resignation,False
+E00259,Mary Y.,Female,30-39,Permanent,2017-06-28,,,False
+E00260,Niamh Z.,Female,40-49,Permanent,2013-07-27,,,False
+E00261,Tomasz A.,Female,40-49,Permanent,2018-10-11,,,False
+E00262,Patrick B.,Female,40-49,Permanent,2022-09-11,,,False
+E00263,David C.,Female,<30,Permanent,2023-02-21,2025-04-25,Transfer to other health body,False
+E00264,Conor D.,Female,<30,Permanent,2015-07-24,2024-11-30,Dismissal,False
+E00265,Ana E.,Female,30-39,Permanent,2015-11-25,,,False
+E00266,Sarah F.,Female,<30,Permanent,2020-03-22,,,False
+E00267,Emma G.,Female,30-39,Permanent,2018-04-28,,,False
+E00268,Liam H.,Female,40-49,Permanent,2008-12-06,,,False
+E00269,Tomasz I.,Female,50-59,Permanent,2023-02-19,2025-12-22,Transfer to other health body,False
+E00270,Conor J.,Male,<30,Permanent,2015-01-14,,,False
+E00271,Rahul K.,Female,30-39,Permanent,2012-12-12,,,False
+E00272,Mark L.,Female,30-39,Permanent,2014-02-06,,,False
+E00273,John M.,Female,30-39,Permanent,2020-06-17,,,False
+E00274,Ciaran N.,Female,<30,Permanent,2020-01-02,,,False
+E00275,Grace O.,Female,40-49,Permanent,2023-04-18,2025-01-24,End of contract,False
+E00276,Sinead P.,Female,30-39,Permanent,2010-04-27,,,False
+E00277,Ana Q.,Female,40-49,Permanent,2012-07-19,,,False
+E00278,Tomasz R.,Female,40-49,Permanent,2018-11-03,,,False
+E00279,Niamh S.,Female,30-39,Permanent,2018-12-25,2024-03-13,Resignation,False
+E00280,Conor T.,Female,60+,Permanent,1998-11-12,2024-06-20,Retirement,False
+E00281,Ana U.,Female,30-39,Permanent,2020-03-26,,,False
+E00282,Ciaran V.,Female,<30,Permanent,2017-03-24,,,False
+E00283,John W.,Female,<30,Permanent,2020-12-09,,,False
+E00284,Sean X.,Female,<30,Permanent,2023-06-14,,,False
+E00285,Conor Y.,Female,40-49,Permanent,2010-08-04,,,False
+E00286,Mark Z.,Female,<30,Permanent,2023-09-23,,,False
+E00287,Emma A.,Female,40-49,Permanent,2023-05-24,,,False
+E00288,Tomasz B.,Male,30-39,Permanent,2011-09-23,2024-10-12,Resignation,False
+E00289,Sean C.,Female,50-59,Permanent,2010-12-09,2024-11-08,Resignation,False
+E00290,Mary D.,Female,30-39,Permanent,2001-11-20,,,False
+E00291,Rahul E.,Male,30-39,Permanent,2010-01-19,2024-08-14,Resignation,False
+E00292,Rahul F.,Female,<30,Permanent,2013-10-22,2024-04-01,Resignation,False
+E00293,Sinead G.,Female,30-39,Permanent,2009-03-21,,,False
+E00294,Niamh H.,Female,50-59,Permanent,2023-03-14,,,False
+E00295,David I.,Female,40-49,Permanent,2023-06-06,,,False
+E00296,Priya J.,Female,60+,Permanent,2014-09-30,2024-04-01,Retirement,False
+E00297,Liam K.,Female,40-49,Permanent,2006-03-05,2026-03-13,Resignation,False
+E00298,Rahul L.,Female,<30,Permanent,2018-08-15,,,False
+E00299,Niamh M.,Female,40-49,Permanent,2017-12-01,2024-02-25,End of contract,False
+E00300,Conor N.,Female,<30,Permanent,2021-10-24,,,False
+E00301,Conor O.,Male,40-49,Permanent,2022-11-06,2025-11-20,Resignation,False
+E00302,Aoife P.,Female,40-49,Permanent,2015-03-06,2025-10-29,Resignation,False
+E00303,Mary Q.,Female,40-49,Permanent,1992-04-12,,,False
+E00304,Grace R.,Male,40-49,Permanent,2023-01-19,,,False
+E00305,Conor S.,Female,30-39,Permanent,2021-05-20,,,False
+E00306,John T.,Female,<30,Permanent,2013-09-15,,,False
+E00307,Niamh U.,Female,30-39,Permanent,2020-07-20,,,False
+E00308,Mary V.,Female,40-49,Permanent,2021-09-24,,,False
+E00309,Priya W.,Female,40-49,Permanent,2013-05-20,2024-08-24,Resignation,False
+E00310,Emma X.,Female,30-39,Permanent,2023-01-04,2026-08-17,Career break,False
+E00311,Rahul Y.,Female,40-49,Permanent,2020-08-03,,,False
+E00312,David Z.,Female,30-39,Permanent,2019-07-24,,,False
+E00313,Niamh A.,Female,40-49,Permanent,2015-02-28,,,False
+E00314,Emma B.,Female,60+,Permanent,2022-04-29,2024-09-02,Retirement,False
+E00315,Sarah C.,Female,30-39,Permanent,2018-08-23,,,False
+E00316,Emma D.,Male,<30,Permanent,2019-02-04,,,False
+E00317,Sinead E.,Female,60+,Permanent,2020-10-19,2024-05-27,End of contract,False
+E00318,Patrick F.,Female,30-39,Permanent,2019-11-12,,,False
+E00319,Rahul G.,Female,30-39,Permanent,1998-03-26,2024-01-30,Transfer to other health body,False
+E00320,Patrick H.,Female,30-39,Permanent,2020-01-17,,,False
+E00321,Patrick I.,Female,30-39,Permanent,2019-12-12,,,False
+E00322,Aoife J.,Female,40-49,Permanent,2019-09-29,,,False
+E00323,Ciara K.,Female,50-59,Permanent,2008-06-15,2024-01-08,Resignation,False
+E00324,Conor L.,Female,40-49,Permanent,2021-05-11,,,False
+E00325,Ciaran M.,Female,30-39,Permanent,2018-12-13,,,False
+E00326,Ciara N.,Female,40-49,Permanent,2013-05-13,,,False
+E00327,John O.,Male,50-59,Permanent,2022-07-29,2025-01-16,Transfer to other health body,False
+E00328,Tomasz P.,Female,50-59,Permanent,2023-12-25,,,False
+E00329,Ciaran Q.,Female,30-39,Permanent,2007-09-13,,,False
+E00330,John R.,Male,60+,Permanent,2015-05-11,2024-12-14,Retirement,False
+E00331,John S.,Female,40-49,Permanent,2011-07-07,2024-09-07,Resignation,False
+E00332,John T.,Male,40-49,Permanent,2015-06-02,,,False
+E00333,Sean U.,Female,40-49,Permanent,2018-10-28,,,False
+E00334,John V.,Female,30-39,Permanent,2022-11-05,,,False
+E00335,Aoife W.,Male,30-39,Permanent,2019-06-04,,,False
+E00336,Sinead X.,Female,50-59,Permanent,2020-05-27,2025-08-13,Resignation,False
+E00337,Ana Y.,Female,40-49,Permanent,2013-03-09,2024-04-19,Transfer to other health body,False
+E00338,Niamh Z.,Female,40-49,Permanent,2021-02-14,,,False
+E00339,Ana A.,Female,30-39,Permanent,2022-11-09,2025-05-30,End of contract,False
+E00340,Priya B.,Female,50-59,Permanent,2018-04-13,,,False
+E00341,Ana C.,Female,30-39,Permanent,2021-11-03,2024-07-25,Career break,False
+E00342,Patrick D.,Female,40-49,Permanent,2016-03-27,2026-03-06,Resignation,False
+E00343,Grace E.,Female,40-49,Permanent,2021-10-18,2024-08-13,Resignation,False
+E00344,Liam F.,Female,40-49,Permanent,2022-11-02,,,False
+E00345,Aoife G.,Female,40-49,Permanent,2021-05-09,,,False
+E00346,Sarah H.,Female,30-39,Permanent,2012-06-25,2026-06-17,Dismissal,False
+E00347,Rahul I.,Male,<30,Permanent,2023-01-04,,,False
+E00348,Tomasz J.,Female,40-49,Permanent,2018-09-19,2024-01-22,Resignation,False
+E00349,Rahul K.,Female,<30,Permanent,2020-12-08,2024-04-23,Resignation,False
+E00350,Ciara L.,Female,<30,Permanent,2021-06-12,,,False
+E00351,Ana M.,Female,50-59,Permanent,1999-03-16,2024-03-16,End of contract,False
+E00352,Mary N.,Female,40-49,Permanent,2023-06-07,2024-07-24,Resignation,False
+E00353,Ciara O.,Female,30-39,Permanent,2022-09-26,,,False
+E00354,Priya P.,Female,30-39,Permanent,2021-09-09,2024-02-09,End of contract,False
+E00355,Aoife Q.,Female,40-49,Permanent,2009-07-11,,,False
+E00356,Grace R.,Female,30-39,Permanent,2021-07-23,,,False
+E00357,Conor S.,Female,30-39,Permanent,2018-01-14,,,False
+E00358,David T.,Female,60+,Permanent,2012-11-17,2025-03-24,Retirement,False
+E00359,Ciara U.,Female,30-39,Permanent,2015-03-28,2025-10-30,Resignation,False
+E00360,Priya V.,Male,40-49,Permanent,2021-11-02,2026-08-08,Career break,False
+E00361,Priya W.,Female,40-49,Permanent,2017-11-14,,,False
+E00362,Mark X.,Female,<30,Permanent,2023-11-06,,,False
+E00363,Sarah Y.,Male,40-49,Permanent,2018-07-23,,,False
+E00364,Rahul Z.,Female,40-49,Permanent,2023-07-11,,,False
+E00365,Sarah A.,Female,30-39,Permanent,2019-08-08,,,False
+E00366,Sean B.,Female,50-59,Permanent,2017-07-28,,,False
+E00367,David C.,Female,40-49,Permanent,2018-12-24,,,False
+E00368,Grace D.,Female,40-49,Permanent,2017-02-25,,,False
+E00369,Mark E.,Male,<30,Permanent,2016-11-07,,,False
+E00370,Aoife F.,Male,30-39,Permanent,2018-05-19,2024-07-28,End of contract,False
+E00371,Liam G.,Female,30-39,Permanent,2020-04-03,,,False
+E00372,John H.,Female,30-39,Permanent,2019-02-24,,,False
+E00373,Niamh I.,Female,40-49,Permanent,2023-05-08,,,False
+E00374,Liam J.,Female,40-49,Permanent,2018-06-01,2026-09-14,Resignation,False
+E00375,Rahul K.,Female,40-49,Permanent,2022-07-29,2024-05-30,Resignation,False
+E00376,Emma L.,Female,<30,Permanent,2017-03-04,,,False
+E00377,Grace M.,Female,40-49,Permanent,2020-06-19,,,False
+E00378,Tomasz N.,Female,30-39,Permanent,2023-05-23,,,False
+E00379,Grace O.,Female,30-39,Permanent,2022-08-01,,,False
+E00380,Liam P.,Female,<30,Permanent,2011-06-20,,,False
+E00381,Sarah Q.,Female,60+,Permanent,2020-02-27,2024-06-03,Retirement,False
+E00382,Patrick R.,Female,40-49,Permanent,2016-05-14,,,False
+E00383,Emma S.,Female,40-49,Permanent,2017-03-27,,,False
+E00384,Ciaran T.,Female,30-39,Permanent,2007-01-07,,,False
+E00385,David U.,Female,40-49,Permanent,1997-05-02,2024-04-24,Career break,False
+E00386,David V.,Female,<30,Permanent,2013-12-19,,,False
+E00387,Priya W.,Male,40-49,Permanent,2019-08-06,2025-02-25,Resignation,False
+E00388,Liam X.,Female,50-59,Permanent,1996-02-22,2024-03-04,Retirement,False
+E00389,Priya Y.,Female,60+,Permanent,2013-07-14,2024-01-10,Resignation,False
+E00390,Ciaran Z.,Female,40-49,Permanent,2020-12-10,,,False
+E00391,Rahul A.,Male,30-39,Permanent,1996-04-03,,,False
+E00392,Aoife B.,Female,30-39,Permanent,2018-02-17,,,False
+E00393,Patrick C.,Female,40-49,Permanent,2022-06-08,,,False
+E00394,Mark D.,Female,40-49,Permanent,2021-01-08,2025-02-24,Resignation,False
+E00395,Priya E.,Female,40-49,Permanent,2023-11-22,,,False
+E00396,Sarah F.,Female,40-49,Permanent,2018-07-27,2026-10-28,Transfer to other health body,False
+E00397,John G.,Female,40-49,Permanent,2018-04-09,2026-07-02,Resignation,False
+E00398,Sean H.,Female,30-39,Permanent,2020-05-09,2024-07-12,Resignation,False
+E00399,Niamh I.,Female,30-39,Permanent,2012-10-14,2025-02-17,Transfer to other health body,False
+E00400,Ciaran J.,Male,40-49,Permanent,2017-02-26,2026-07-04,Resignation,False
+E00401,Liam K.,Female,50-59,Permanent,2022-10-20,2026-05-02,Retirement,False
+E00402,Grace L.,Female,60+,Permanent,2006-09-08,2024-01-18,Retirement,False
+E00403,Mark M.,Female,40-49,Permanent,2021-08-07,2024-07-23,Resignation,False
+E00404,Niamh N.,Female,40-49,Permanent,2018-01-06,2024-02-15,Resignation,False
+E00405,Ciara O.,Female,30-39,Permanent,2016-07-21,2024-07-20,Resignation,False
+E00406,Sean P.,Female,<30,Permanent,2017-08-20,2024-08-16,Resignation,False
+E00407,Sarah Q.,Female,40-49,Permanent,2005-08-26,2025-06-19,End of contract,False
+E00408,Ana R.,Female,30-39,Permanent,2023-10-09,2025-01-20,Transfer to other health body,False
+E00409,Grace S.,Female,30-39,Permanent,2022-08-19,2025-07-01,Resignation,False
+E00410,Liam T.,Female,60+,Permanent,2022-07-25,2024-03-16,Retirement,False
+E00411,Grace U.,Female,50-59,Permanent,2023-08-22,2024-08-11,Resignation,False
+E00412,Ciara V.,Female,50-59,Permanent,2010-10-26,2026-10-28,Death in service,False
+E00413,Emma W.,Female,30-39,Permanent,2016-02-27,2024-07-29,End of contract,False
+E00414,Rahul X.,Female,30-39,Permanent,2008-10-22,2024-10-10,Resignation,False
+E00415,Ana Y.,Female,30-39,Permanent,2020-07-13,2025-06-20,Resignation,False
+E00416,Ana Z.,Female,<30,Permanent,2021-01-15,2024-05-30,Transfer to other health body,False
+E00417,David A.,Female,<30,Permanent,2021-07-10,2024-05-25,Resignation,False
+E00418,Emma B.,Female,30-39,Permanent,2014-07-03,2024-06-29,End of contract,False
+E00419,David C.,Female,50-59,Permanent,2020-01-02,2025-08-05,Resignation,False
+E00420,Sarah D.,Female,<30,Permanent,2008-04-10,2025-08-30,Career break,False
+E00421,Mark E.,Female,<30,Permanent,2018-06-08,2024-06-11,Resignation,False
+E00422,Aoife F.,Male,50-59,Permanent,2018-10-03,2025-12-30,Resignation,False
+E00423,Grace G.,Female,60+,Permanent,2015-10-11,2025-07-19,Retirement,False
+E00424,Sean H.,Female,<30,Permanent,2020-12-25,2025-05-15,Resignation,False
+E00425,Ana I.,Female,<30,Permanent,2023-11-07,,,False
+E00426,Tomasz J.,Male,40-49,Permanent,2016-06-15,,,False
+E00427,Mary K.,Female,40-49,Permanent,2010-03-29,2026-03-30,Resignation,False
+E00428,Mark L.,Female,30-39,Permanent,2022-03-18,2025-02-09,Resignation,False
+E00429,Rahul M.,Female,40-49,Permanent,2017-05-12,2024-02-14,Resignation,False
+E00430,Sarah N.,Female,60+,Permanent,2015-08-27,2025-02-05,Resignation,False
+E00431,John O.,Female,40-49,Permanent,2023-08-14,,,False
+E00432,Grace P.,Female,60+,Permanent,2012-07-07,2026-01-21,Retirement,False
+E00433,Priya Q.,Male,50-59,Permanent,2023-12-16,,,False
+E00434,Sarah R.,Male,30-39,Permanent,2021-02-05,,,False
+E00435,Mary S.,Female,<30,Permanent,2018-07-24,2025-08-20,Career break,False
+E00436,Niamh T.,Male,60+,Permanent,2023-12-07,2025-03-21,Transfer to other health body,False
+E00437,Mark U.,Female,40-49,Permanent,2023-10-02,2026-09-15,Resignation,False
+E00438,Sinead V.,Female,40-49,Permanent,2017-05-14,,,False
+E00439,John W.,Female,40-49,Permanent,2021-10-02,2025-09-13,Resignation,False
+E00440,John X.,Female,30-39,Permanent,2017-11-18,2026-02-07,End of contract,False
+E00441,Rahul Y.,Male,40-49,Permanent,2009-09-24,,,False
+E00442,Conor Z.,Female,30-39,Permanent,2023-01-12,,,False
+E00443,Niamh A.,Female,30-39,Permanent,2016-02-25,,,False
+E00444,Sarah B.,Female,50-59,Permanent,2022-08-13,,,False
+E00445,Mark C.,Female,30-39,Permanent,2004-02-04,,,False
+E00446,Sarah D.,Female,30-39,Permanent,2023-01-25,2026-01-15,End of contract,False
+E00447,David E.,Female,<30,Permanent,2018-07-29,,,False
+E00448,John F.,Male,40-49,Permanent,2017-11-09,,,False
+E00449,Ciaran G.,Female,30-39,Permanent,2008-12-24,,,False
+E00450,Ciara H.,Female,40-49,Permanent,2018-08-02,2025-06-17,Resignation,False
+E00451,Conor I.,Female,30-39,Permanent,2017-12-09,,,False
+E00452,Emma J.,Female,30-39,Permanent,2021-12-20,2024-04-23,Resignation,False
+E00453,Liam K.,Female,40-49,Permanent,2022-06-05,,,False
+E00454,Grace L.,Female,50-59,Permanent,2010-09-21,2025-01-01,Resignation,False
+E00455,Priya M.,Male,30-39,Permanent,2022-11-09,,,False
+E00456,Rahul N.,Female,40-49,Permanent,2005-11-21,,,False
+E00457,Aoife O.,Female,40-49,Permanent,2019-05-03,,,False
+E00458,David P.,Female,40-49,Permanent,2017-04-26,,,False
+E00459,Sarah Q.,Female,30-39,Permanent,2023-04-16,2024-11-07,Career break,False
+E00460,Ciara R.,Female,40-49,Permanent,2015-01-21,,,False
+E00461,Sinead S.,Female,30-39,Permanent,2022-11-26,,,False
+E00462,Conor T.,Female,<30,Permanent,2023-01-22,,,False
+E00463,Emma U.,Female,50-59,Permanent,2012-05-13,,,False
+E00464,David V.,Male,50-59,Permanent,2023-07-14,2026-01-17,Retirement,False
+E00465,Ciara W.,Female,50-59,Permanent,2022-10-17,,,False
+E00466,Sean X.,Male,40-49,Permanent,2018-08-11,,,False
+E00467,Aoife Y.,Female,30-39,Permanent,2018-09-08,,,False
+E00468,Ana Z.,Male,60+,Permanent,2020-07-02,2024-03-21,Retirement,False
+E00469,John A.,Male,30-39,Permanent,2020-01-25,,,False
+E00470,Rahul B.,Female,30-39,Permanent,2022-10-29,,,False
+E00471,David C.,Female,30-39,Permanent,2011-12-01,,,False
+E00472,John D.,Female,30-39,Permanent,2015-11-17,2024-08-26,Resignation,False
+E00473,Rahul E.,Female,<30,Permanent,2017-10-28,2024-07-22,Transfer to other health body,False
+E00474,Sean F.,Male,<30,Permanent,2000-07-19,2024-10-28,End of contract,False
+E00475,Rahul G.,Female,30-39,Permanent,2017-05-31,2025-04-28,End of contract,False
+E00476,Sinead H.,Male,40-49,Permanent,2021-04-29,2026-04-20,Resignation,False
+E00477,Ana I.,Female,50-59,Permanent,2023-07-26,2024-05-06,Resignation,False
+E00478,Sinead J.,Female,40-49,Permanent,2019-09-15,,,False
+E00479,Niamh K.,Female,<30,Permanent,2018-03-10,2025-03-25,Resignation,False
+E00480,Emma L.,Female,50-59,Permanent,2016-09-18,2026-04-07,Retirement,False
+E00481,John M.,Male,40-49,Permanent,2008-12-11,,,False
+E00482,Conor N.,Female,30-39,Permanent,2022-07-13,,,False
+E00483,Conor O.,Female,30-39,Permanent,2019-12-10,,,False
+E00484,Sean P.,Female,50-59,Permanent,2006-08-08,2024-02-05,Resignation,False
+E00485,Priya Q.,Female,30-39,Permanent,2016-06-11,2024-10-11,End of contract,False
+E00486,Ciaran R.,Female,<30,Permanent,2008-12-24,2026-09-01,Transfer to other health body,False
+E00487,Sinead S.,Female,<30,Permanent,2020-12-26,,,False
+E00488,Sinead T.,Female,60+,Permanent,2022-12-11,2025-06-11,Resignation,False
+E00489,Mary U.,Female,30-39,Permanent,2017-04-11,,,False
+E00490,Sean V.,Female,60+,Permanent,2003-06-04,2024-04-19,Retirement,False
+E00491,Ciaran W.,Female,50-59,Permanent,2023-12-19,,,False
+E00492,Ciaran X.,Female,<30,Permanent,2016-03-20,,,False
+E00493,Niamh Y.,Female,30-39,Permanent,2009-12-30,,,False
+E00494,Rahul Z.,Female,40-49,Permanent,2023-11-06,,,False
+E00495,John A.,Female,50-59,Permanent,2018-06-28,,,False
+E00496,Sarah B.,Male,60+,Permanent,2021-07-10,2026-08-27,End of contract,False
+E00497,Sinead C.,Female,50-59,Permanent,2011-02-16,2024-02-18,Resignation,False
+E00498,Sarah D.,Male,40-49,Permanent,2015-08-27,2025-06-17,Transfer to other health body,False
+E00499,Liam E.,Male,40-49,Permanent,2022-03-16,,,False
+E00500,Liam F.,Female,50-59,Permanent,2023-01-01,2024-05-25,Resignation,False
+E00501,Priya G.,Female,50-59,Permanent,2023-02-20,,,False
+E00502,Ciara H.,Female,40-49,Permanent,2020-09-03,2026-08-26,Resignation,False
+E00503,Mary I.,Male,<30,Permanent,2017-07-30,,,False
+E00504,Ana J.,Male,30-39,Permanent,2021-12-17,,,False
+E00505,Liam K.,Female,30-39,Permanent,2016-07-05,2024-04-14,Resignation,False
+E00506,Tomasz L.,Female,50-59,Permanent,2019-04-18,,,False
+E00507,Patrick M.,Female,40-49,Permanent,2022-05-30,,,False
+E00508,Sean N.,Female,30-39,Permanent,2022-10-31,,,False
+E00509,Sean O.,Female,50-59,Permanent,2018-12-23,,,False
+E00510,Conor P.,Female,30-39,Permanent,2016-03-31,,,False
+E00511,Ciara Q.,Female,50-59,Permanent,2021-12-16,,,False
+E00512,Sarah R.,Female,30-39,Permanent,2015-04-13,2025-05-30,Career break,False
+E00513,Conor S.,Female,40-49,Permanent,2022-05-19,,,False
+E00514,John T.,Female,40-49,Permanent,2013-12-20,,,False
+E00515,Priya U.,Female,40-49,Permanent,2013-03-17,,,False
+E00516,Liam V.,Male,30-39,Permanent,2023-01-04,2024-08-24,Death in service,False
+E00517,John W.,Female,40-49,Permanent,2022-10-31,,,False
+E00518,Ana X.,Female,40-49,Permanent,2018-05-03,2025-08-20,Resignation,False
+E00519,Liam Y.,Female,40-49,Permanent,2016-08-20,,,False
+E00520,Rahul Z.,Male,40-49,Permanent,2023-06-21,,,False
+E00521,Sean A.,Male,50-59,Permanent,2016-08-12,2024-04-21,Resignation,False
+E00522,Aoife B.,Male,40-49,Permanent,2018-05-22,,,False
+E00523,Conor C.,Female,<30,Permanent,2010-12-30,2025-08-18,End of contract,False
+E00524,David D.,Female,40-49,Permanent,2019-10-29,,,False
+E00525,Rahul E.,Male,40-49,Permanent,2008-03-04,,,False
+E00526,Liam F.,Female,30-39,Permanent,2021-11-24,,,False
+E00527,Ciara G.,Female,40-49,Permanent,2023-10-24,2024-12-26,Resignation,False
+E00528,Rahul H.,Female,50-59,Permanent,2020-04-09,,,False
+E00529,Priya I.,Female,40-49,Permanent,2018-01-12,2025-01-19,Resignation,False
+E00530,Ciara J.,Female,30-39,Permanent,2020-08-28,2026-01-09,Resignation,False
+E00531,Priya K.,Female,40-49,Permanent,2011-11-08,,,False
+E00532,Ciaran L.,Female,30-39,Permanent,2019-01-29,,,False
+E00533,Ciaran M.,Female,60+,Permanent,2007-05-25,2024-05-16,Resignation,False
+E00534,Ciara N.,Female,40-49,Permanent,2020-08-09,,,False
+E00535,Niamh O.,Female,30-39,Permanent,2007-04-13,,,False
+E00536,Ciara P.,Male,<30,Permanent,2016-06-15,,,False
+E00537,Ciara Q.,Female,40-49,Permanent,2020-08-07,,,False
+E00538,Ciara R.,Female,30-39,Permanent,1983-01-08,2024-04-23,End of contract,False
+E00539,Sinead S.,Female,40-49,Permanent,2011-06-22,,,False
+E00540,Niamh T.,Female,30-39,Permanent,2019-04-08,,,False
+E00541,Mark U.,Female,50-59,Permanent,2018-02-23,2024-05-20,Resignation,False
+E00542,Sean V.,Female,40-49,Permanent,2019-05-10,2026-01-28,Resignation,False
+E00543,Conor W.,Female,30-39,Permanent,2022-11-10,,,False
+E00544,John X.,Male,50-59,Permanent,2018-06-08,2024-08-16,Retirement,False
+E00545,Conor Y.,Male,40-49,Permanent,2010-12-16,,,False
+E00546,Sinead Z.,Female,30-39,Permanent,2015-08-15,,,False
+E00547,Rahul A.,Male,40-49,Permanent,2023-09-02,,,False
+E00548,Aoife B.,Female,30-39,Permanent,2023-06-13,,,False
+E00549,Mary C.,Female,30-39,Permanent,2021-12-29,,,False
+E00550,Priya D.,Female,60+,Permanent,2017-01-04,2024-05-20,Retirement,False
+E00551,Emma E.,Female,50-59,Permanent,2021-06-07,,,False
+E00552,Priya F.,Male,30-39,Permanent,2002-05-09,,,False
+E00553,Sinead G.,Female,50-59,Permanent,2023-08-05,,,False
+E00554,Priya H.,Female,60+,Permanent,2015-06-21,2026-01-12,Retirement,False
+E00555,Niamh I.,Female,60+,Permanent,2015-08-24,2026-05-08,Retirement,False
+E00556,Conor J.,Male,40-49,Permanent,2020-09-13,,,False
+E00557,Conor K.,Female,30-39,Permanent,2022-03-09,,,False
+E00558,Liam L.,Female,40-49,Permanent,2020-07-25,,,False
+E00559,Sinead M.,Female,40-49,Permanent,2015-10-12,,,False
+E00560,Sarah N.,Female,30-39,Permanent,2013-09-28,2024-10-25,Resignation,False
+E00561,Ciaran O.,Female,30-39,Permanent,2020-09-16,,,False
+E00562,Conor P.,Female,30-39,Permanent,2010-11-09,,,False
+E00563,Conor Q.,Female,40-49,Permanent,2011-11-15,,,False
+E00564,David R.,Male,30-39,Permanent,2022-11-03,,,False
+E00565,Ana S.,Female,40-49,Permanent,2008-07-03,2025-01-22,Transfer to other health body,False
+E00566,Priya T.,Female,40-49,Permanent,2019-12-14,2026-09-19,Resignation,False
+E00567,Mary U.,Female,50-59,Permanent,2016-08-16,2024-07-04,Transfer to other health body,False
+E00568,Aoife V.,Female,30-39,Permanent,2022-03-01,,,False
+E00569,Grace W.,Female,40-49,Permanent,2018-10-13,,,False
+E00570,Grace X.,Female,<30,Permanent,2022-01-10,,,False
+E00571,John Y.,Female,40-49,Permanent,2015-10-22,,,False
+E00572,John Z.,Female,<30,Permanent,2011-04-02,2025-06-23,Resignation,False
+E00573,Sarah A.,Female,50-59,Permanent,2016-08-10,2025-06-08,Resignation,False
+E00574,Sinead B.,Female,<30,Permanent,2011-09-01,,,False
+E00575,Patrick C.,Female,40-49,Permanent,2023-08-02,,,False
+E00576,Patrick D.,Male,40-49,Permanent,2018-06-07,,,False
+E00577,Sarah E.,Male,40-49,Permanent,2014-07-17,2024-12-26,Resignation,False
+E00578,Ciara F.,Female,40-49,Permanent,2019-07-18,,,False
+E00579,Ana G.,Female,30-39,Permanent,2023-01-21,,,False
+E00580,Patrick H.,Female,30-39,Permanent,2005-06-17,,,False
+E00581,Emma I.,Female,40-49,Permanent,2020-02-09,,,False
+E00582,Sean J.,Female,50-59,Permanent,2019-12-07,2025-05-25,Transfer to other health body,False
+E00583,Tomasz K.,Female,30-39,Permanent,2009-12-07,,,False
+E00584,John L.,Male,30-39,Permanent,2006-05-01,,,False
+E00585,Rahul M.,Female,<30,Permanent,2018-01-29,2024-06-17,Resignation,False
+E00586,Aoife N.,Female,30-39,Permanent,1996-03-12,,,False
+E00587,Tomasz O.,Female,30-39,Permanent,2019-10-08,,,False
+E00588,Liam P.,Female,30-39,Permanent,2022-02-25,,,False
+E00589,Patrick Q.,Female,40-49,Permanent,2023-11-12,,,False
+E00590,Conor R.,Female,40-49,Permanent,2014-10-27,,,False
+E00591,Sinead S.,Female,<30,Permanent,2016-10-13,,,False
+E00592,Patrick T.,Male,30-39,Permanent,2015-12-03,,,False
+E00593,Ciaran U.,Female,40-49,Permanent,2022-09-10,,,False
+E00594,David V.,Female,40-49,Permanent,2014-07-25,2024-09-13,Resignation,False
+E00595,Sinead W.,Male,40-49,Permanent,2021-07-14,,,False
+E00596,Aoife X.,Female,<30,Permanent,2022-01-30,2025-01-29,Resignation,False
+E00597,Ana Y.,Female,40-49,Permanent,2020-08-04,,,False
+E00598,Sinead Z.,Female,40-49,Permanent,2002-01-26,2024-01-09,Resignation,False
+E00599,Rahul A.,Female,30-39,Permanent,2018-10-27,,,False
+E00600,Sinead B.,Female,50-59,Permanent,2020-05-02,,,False
+E00601,Sinead C.,Female,30-39,Permanent,2016-11-20,,,False
+E00602,Sinead D.,Female,50-59,Permanent,2018-05-08,2024-12-17,Resignation,False
+E00603,Rahul E.,Female,40-49,Permanent,2018-08-30,,,False
+E00604,Ciara F.,Female,50-59,Permanent,2018-10-13,2024-04-11,Career break,False
+E00605,Ana G.,Male,40-49,Permanent,2023-09-19,,,False
+E00606,Tomasz H.,Female,30-39,Permanent,2017-01-17,,,False
+E00607,Mary I.,Female,40-49,Permanent,2022-10-11,,,False
+E00608,Mary J.,Female,40-49,Permanent,2021-07-12,,,False
+E00609,Patrick K.,Male,40-49,Permanent,2021-05-27,,,False
+E00610,Niamh L.,Female,30-39,Permanent,2018-05-16,,,False
+E00611,Conor M.,Female,30-39,Permanent,2022-05-25,,,False
+E00612,John N.,Female,30-39,Permanent,2023-04-15,,,False
+E00613,Priya O.,Female,30-39,Permanent,2022-07-06,,,False
+E00614,Grace P.,Female,40-49,Permanent,2021-03-25,,,False
+E00615,Sinead Q.,Female,30-39,Permanent,2023-02-15,,,False
+E00616,Emma R.,Female,40-49,Permanent,2017-03-13,2024-03-21,Career break,False
+E00617,Sarah S.,Female,30-39,Permanent,2022-01-29,2024-06-17,End of contract,False
+E00618,Tomasz T.,Male,60+,Permanent,2009-10-20,2024-11-05,Retirement,False
+E00619,Sinead U.,Female,30-39,Permanent,2007-07-18,,,False
+E00620,David V.,Male,50-59,Permanent,2018-02-24,2024-07-17,Resignation,False
+E00621,Mary W.,Male,40-49,Permanent,2013-05-10,,,False
+E00622,Conor X.,Female,50-59,Permanent,2015-01-15,2025-06-24,Retirement,False
+E00623,Mark Y.,Female,<30,Permanent,2020-09-14,,,False
+E00624,Ana Z.,Female,30-39,Permanent,2011-07-17,,,False
+E00625,Liam A.,Female,30-39,Permanent,2015-08-23,,,False
+E00626,Niamh B.,Female,30-39,Permanent,2019-07-24,,,False
+E00627,Ciaran C.,Female,50-59,Permanent,2014-08-31,2024-11-28,Retirement,False
+E00628,Ana D.,Female,40-49,Permanent,2013-04-27,,,False
+E00629,Sean E.,Female,30-39,Permanent,2022-01-25,,,False
+E00630,Priya F.,Male,<30,Permanent,2017-01-08,,,False
+E00631,David G.,Female,30-39,Permanent,2023-12-12,,,False
+E00632,Sean H.,Female,40-49,Permanent,2006-08-17,2024-02-26,End of contract,False
+E00633,David I.,Male,30-39,Permanent,2019-03-06,,,False
+E00634,Priya J.,Female,30-39,Permanent,2020-02-21,2024-03-23,Resignation,False
+E00635,Aoife K.,Female,40-49,Permanent,2020-06-07,,,False
+E00636,Sean L.,Female,<30,Permanent,2023-01-28,,,False
+E00637,Liam M.,Female,30-39,Permanent,2023-10-19,2025-08-06,End of contract,False
+E00638,Conor N.,Female,50-59,Permanent,2009-04-01,2024-07-11,Resignation,False
+E00639,Tomasz O.,Male,40-49,Permanent,2002-09-29,,,False
+E00640,Ciara P.,Female,50-59,Permanent,2022-11-12,,,False
+E00641,Patrick Q.,Female,30-39,Permanent,2011-05-29,,,False
+E00642,Emma R.,Female,30-39,Permanent,2023-12-23,,,False
+E00643,Ciara S.,Male,30-39,Permanent,2023-10-13,2024-09-29,Resignation,False
+E00644,Ana T.,Female,30-39,Permanent,2012-03-28,,,False
+E00645,Patrick U.,Female,60+,Permanent,2010-07-04,2024-08-13,Resignation,False
+E00646,Tomasz V.,Female,40-49,Permanent,2008-05-29,,,False
+E00647,Conor W.,Female,30-39,Permanent,2021-02-06,,,False
+E00648,Tomasz X.,Female,40-49,Permanent,2023-03-29,,,False
+E00649,Conor Y.,Male,<30,Permanent,2021-11-03,2025-07-07,Resignation,False
+E00650,Conor Z.,Female,<30,Permanent,2018-07-09,,,False
+E00651,Emma A.,Female,50-59,Permanent,2021-05-03,,,False
+E00652,Conor B.,Female,30-39,Permanent,2023-01-15,,,False
+E00653,Liam C.,Female,40-49,Permanent,2020-01-15,,,False
+E00654,Sean D.,Female,30-39,Permanent,2016-08-06,,,False
+E00655,Ciaran E.,Female,40-49,Permanent,2006-05-27,,,False
+E00656,Sarah F.,Female,40-49,Permanent,2015-04-29,,,False
+E00657,Tomasz G.,Female,40-49,Permanent,2021-09-11,,,False
+E00658,Ana H.,Female,30-39,Permanent,2010-02-21,,,False
+E00659,Grace I.,Female,40-49,Permanent,2017-09-28,,,False
+E00660,Conor J.,Female,40-49,Permanent,2009-09-16,2024-07-29,Resignation,False
+E00661,Patrick K.,Female,40-49,Permanent,2022-02-27,,,False
+E00662,Rahul L.,Female,30-39,Permanent,2023-06-27,,,False
+E00663,Sean M.,Male,<30,Permanent,2023-01-13,,,False
+E00664,Mary N.,Male,40-49,Permanent,2019-06-03,,,False
+E00665,Mary O.,Female,40-49,Permanent,2021-12-30,2024-06-20,Resignation,False
+E00666,Emma P.,Male,30-39,Permanent,2017-07-10,,,False
+E00667,Sarah Q.,Female,40-49,Permanent,2006-07-21,2024-07-26,Resignation,False
+E00668,Niamh R.,Female,30-39,Permanent,2014-11-21,,,False
+E00669,Mark S.,Male,50-59,Permanent,2020-08-03,,,False
+E00670,Mary T.,Male,30-39,Permanent,2004-01-14,,,False
+E00671,Liam U.,Female,60+,Permanent,2022-06-27,2026-03-30,Resignation,False
+E00672,Sean V.,Female,30-39,Permanent,2005-03-21,,,False
+E00673,Niamh W.,Female,40-49,Permanent,2020-09-29,,,False
+E00674,Liam X.,Female,40-49,Permanent,2023-06-30,,,False
+E00675,Patrick Y.,Female,40-49,Permanent,2023-06-25,,,False
+E00676,Sinead Z.,Male,40-49,Permanent,2022-03-29,,,False
+E00677,Mark A.,Female,40-49,Permanent,2023-04-09,2025-01-07,Resignation,False
+E00678,Aoife B.,Female,<30,Permanent,2006-05-17,,,False
+E00679,Ciara C.,Female,30-39,Permanent,2021-09-12,,,False
+E00680,Sarah D.,Male,30-39,Permanent,2018-11-14,,,False
+E00681,Patrick E.,Male,30-39,Permanent,2014-12-29,2024-03-15,Resignation,False
+E00682,Ciaran F.,Female,50-59,Permanent,2017-09-19,,,False
+E00683,Mary G.,Male,50-59,Permanent,2010-10-18,2024-01-11,Resignation,False
+E00684,Liam H.,Male,40-49,Permanent,2017-10-24,2025-04-03,Transfer to other health body,False
+E00685,John I.,Female,30-39,Permanent,2017-08-03,,,False
+E00686,Patrick J.,Female,30-39,Permanent,2017-07-14,,,False
+E00687,Aoife K.,Female,40-49,Permanent,2008-03-24,2024-01-10,Transfer to other health body,False
+E00688,Mark L.,Female,50-59,Permanent,2007-04-20,2024-06-18,Resignation,False
+E00689,Niamh M.,Female,40-49,Permanent,2016-07-14,2026-02-12,Resignation,False
+E00690,Ciaran N.,Male,50-59,Permanent,2021-09-28,,,False
+E00691,Sarah O.,Female,40-49,Permanent,2011-10-08,,,False
+E00692,Liam P.,Female,40-49,Permanent,2008-12-10,2026-05-24,Resignation,False
+E00693,Liam Q.,Female,60+,Permanent,2012-08-18,2025-08-11,Retirement,False
+E00694,Conor R.,Female,30-39,Permanent,2022-11-07,,,False
+E00695,Ana S.,Female,40-49,Permanent,2017-05-15,,,False
+E00696,Patrick T.,Female,30-39,Permanent,2020-12-29,2025-06-17,Transfer to other health body,False
+E00697,Rahul U.,Female,40-49,Permanent,2018-01-03,,,False
+E00698,Liam V.,Female,60+,Permanent,2020-04-28,2026-05-27,Retirement,False
+E00699,Tomasz W.,Female,50-59,Permanent,2022-09-26,,,False
+E00700,Conor X.,Female,40-49,Permanent,2018-12-19,,,False
+E00701,Niamh Y.,Female,40-49,Permanent,2023-12-22,,,False
+E00702,Emma Z.,Female,60+,Permanent,2002-04-11,2024-02-11,Retirement,False
+E00703,Grace A.,Female,30-39,Permanent,2016-06-02,,,False
+E00704,Tomasz B.,Male,30-39,Permanent,1998-07-19,,,False
+E00705,Mary C.,Male,50-59,Permanent,2022-02-02,,,False
+E00706,Conor D.,Male,40-49,Permanent,2013-03-07,,,False
+E00707,John E.,Female,30-39,Permanent,2003-02-27,,,False
+E00708,David F.,Male,30-39,Permanent,2017-10-27,,,False
+E00709,Emma G.,Female,40-49,Permanent,2020-08-01,,,False
+E00710,Priya H.,Female,30-39,Permanent,2007-12-15,,,False
+E00711,Rahul I.,Male,50-59,Permanent,2023-05-12,2024-10-17,Resignation,False
+E00712,Liam J.,Female,<30,Permanent,2020-06-23,,,False
+E00713,Conor K.,Female,50-59,Permanent,2013-10-04,2024-01-14,Resignation,False
+E00714,Mark L.,Female,40-49,Permanent,2018-07-30,,,False
+E00715,Sean M.,Female,40-49,Permanent,2023-12-30,,,False
+E00716,Ciaran N.,Female,30-39,Permanent,2009-05-17,,,False
+E00717,Liam O.,Female,30-39,Permanent,2017-11-21,,,False
+E00718,Mark P.,Female,50-59,Permanent,2015-07-13,2024-01-08,Resignation,False
+E00719,Mark Q.,Female,40-49,Permanent,2023-10-26,2025-11-28,Career break,False
+E00720,David R.,Male,40-49,Permanent,2023-11-02,2025-10-15,Resignation,False
+E00721,Aoife S.,Male,30-39,Permanent,2022-06-10,2025-07-30,Resignation,False
+E00722,Rahul T.,Female,30-39,Permanent,2022-06-30,,,False
+E00723,Ciaran U.,Female,<30,Permanent,2022-08-19,2024-12-01,Resignation,False
+E00724,Conor V.,Female,50-59,Permanent,2023-03-20,,,False
+E00725,Tomasz W.,Female,30-39,Permanent,2021-10-12,2026-07-14,Resignation,False
+E00726,John X.,Female,50-59,Permanent,2021-11-15,,,False
+E00727,Conor Y.,Male,40-49,Permanent,2005-02-04,2024-05-07,Resignation,False
+E00728,Liam Z.,Female,<30,Permanent,2023-11-14,,,False
+E00729,Conor A.,Female,50-59,Permanent,2012-06-07,2024-05-08,End of contract,False
+E00730,Conor B.,Female,40-49,Permanent,2021-01-19,,,False
+E00731,Niamh C.,Female,50-59,Permanent,2023-08-09,,,False
+E00732,Aoife D.,Female,40-49,Permanent,2015-07-12,,,False
+E00733,Grace E.,Female,50-59,Permanent,2021-03-25,,,False
+E00734,Aoife F.,Female,30-39,Permanent,2021-12-16,,,False
+E00735,Conor G.,Male,30-39,Permanent,2016-07-31,,,False
+E00736,Mark H.,Male,40-49,Permanent,2023-12-04,2025-05-22,Resignation,False
+E00737,Mary I.,Female,50-59,Permanent,2023-03-30,,,False
+E00738,Aoife J.,Female,50-59,Permanent,2011-02-05,2024-11-01,Career break,False
+E00739,Rahul K.,Male,50-59,Permanent,2004-03-25,2024-01-30,Resignation,False
+E00740,Patrick L.,Female,<30,Permanent,2023-03-11,,,False
+E00741,Ciara M.,Female,40-49,Permanent,2017-02-07,,,False
+E00742,Rahul N.,Female,30-39,Permanent,2020-04-02,,,False
+E00743,Ana O.,Female,40-49,Permanent,2022-07-07,2026-08-02,End of contract,False
+E00744,Conor P.,Female,40-49,Permanent,2008-12-19,,,False
+E00745,David Q.,Female,30-39,Permanent,2020-12-31,2025-11-04,Resignation,False
+E00746,Emma R.,Female,60+,Permanent,2016-12-03,2024-02-29,Retirement,False
+E00747,Sinead S.,Male,50-59,Permanent,2023-05-02,2025-10-01,Retirement,False
+E00748,Tomasz T.,Female,30-39,Permanent,2022-12-03,2025-02-18,Resignation,False
+E00749,Niamh U.,Female,30-39,Permanent,2012-12-14,2024-03-19,Resignation,False
+E00750,Sean V.,Female,30-39,Permanent,2017-06-22,,,False
+E00751,Sarah W.,Female,30-39,Permanent,2023-01-01,,,False
+E00752,Sinead X.,Female,40-49,Permanent,1998-11-27,2024-04-03,End of contract,False
+E00753,Rahul Y.,Male,40-49,Permanent,2020-07-03,,,False
+E00754,Priya Z.,Female,<30,Permanent,2020-09-22,,,False
+E00755,Liam A.,Female,40-49,Permanent,2022-04-28,2025-05-06,End of contract,False
+E00756,Mark B.,Female,40-49,Permanent,2020-07-31,,,False
+E00757,Ciaran C.,Female,30-39,Permanent,2013-01-06,,,False
+E00758,Conor D.,Female,30-39,Permanent,2023-12-14,,,False
+E00759,Niamh E.,Male,40-49,Permanent,2015-08-14,2024-02-06,Transfer to other health body,False
+E00760,Conor F.,Male,30-39,Permanent,2019-05-21,,,False
+E00761,Liam G.,Male,40-49,Permanent,1995-01-26,2024-02-02,End of contract,False
+E00762,Aoife H.,Female,40-49,Permanent,2004-01-01,,,False
+E00763,David I.,Female,40-49,Permanent,2016-10-15,,,False
+E00764,Priya J.,Female,40-49,Permanent,2023-07-27,,,False
+E00765,Priya K.,Female,40-49,Permanent,2017-08-12,,,False
+E00766,Patrick L.,Female,50-59,Permanent,2019-05-21,2024-11-17,Resignation,False
+E00767,Mark M.,Male,30-39,Permanent,2015-04-18,,,False
+E00768,Sinead N.,Female,30-39,Permanent,2023-04-19,,,False
+E00769,John O.,Female,<30,Permanent,2019-04-05,,,False
+E00770,Liam P.,Male,60+,Permanent,2004-12-04,2024-01-05,Retirement,False
+E00771,Emma Q.,Male,40-49,Permanent,2023-03-31,,,False
+E00772,Aoife R.,Female,40-49,Permanent,2023-07-29,,,False
+E00773,Sarah S.,Male,30-39,Permanent,2014-11-14,2024-10-02,Resignation,False
+E00774,Sarah T.,Female,40-49,Permanent,2019-10-27,,,False
+E00775,Ana U.,Male,30-39,Permanent,2018-10-04,2024-08-17,Resignation,False
+E00776,Aoife V.,Female,60+,Permanent,2000-12-27,2024-03-02,Retirement,False
+E00777,Conor W.,Female,<30,Permanent,2017-07-08,,,False
+E00778,Sarah X.,Female,60+,Permanent,2012-11-15,2026-09-22,Retirement,False
+E00779,Conor Y.,Male,50-59,Permanent,2019-08-01,2024-12-10,End of contract,False
+E00780,Mary Z.,Female,30-39,Permanent,2011-05-08,2024-04-02,Transfer to other health body,False
+E00781,Tomasz A.,Female,40-49,Permanent,2009-04-09,,,False
+E00782,Ana B.,Male,50-59,Permanent,2023-03-09,,,False
+E00783,Liam C.,Female,<30,Permanent,2011-03-14,2025-03-02,Resignation,False
+E00784,Rahul D.,Female,50-59,Permanent,2000-11-14,2025-10-14,Resignation,False
+E00785,John E.,Female,<30,Permanent,2019-09-03,,,False
+E00786,Mary F.,Female,40-49,Permanent,2023-04-01,,,False
+E00787,David G.,Male,50-59,Permanent,2022-12-14,,,False
+E00788,Emma H.,Female,30-39,Permanent,2015-03-05,,,False
+E00789,David I.,Female,40-49,Permanent,2020-09-19,,,False
+E00790,Emma J.,Female,30-39,Permanent,2019-09-18,,,False
+E00791,Sean K.,Female,40-49,Permanent,2012-06-30,,,False
+E00792,Ciara L.,Female,40-49,Permanent,2019-09-01,,,False
+E00793,Conor M.,Male,60+,Permanent,2013-04-05,2025-08-27,Retirement,False
+E00794,Niamh N.,Female,30-39,Permanent,2023-06-17,,,False
+E00795,Rahul O.,Female,40-49,Permanent,2016-11-09,,,False
+E00796,Sarah P.,Female,30-39,Permanent,2015-10-15,2024-04-21,Resignation,False
+E00797,Liam Q.,Female,50-59,Permanent,2019-08-18,,,False
+E00798,Emma R.,Female,50-59,Permanent,2001-04-13,2024-03-03,Transfer to other health body,False
+E00799,Mark S.,Female,40-49,Permanent,2019-08-21,,,False
+E00800,Ciara T.,Male,30-39,Permanent,2009-06-07,,,False
+E00801,Conor U.,Female,40-49,Permanent,2022-11-05,,,False
+E00802,Liam V.,Female,50-59,Permanent,2022-01-01,,,False
+E00803,Emma W.,Female,40-49,Permanent,1995-08-13,2024-01-12,End of contract,False
+E00804,Ciara X.,Female,60+,Permanent,2023-10-08,2024-12-22,Retirement,False
+E00805,Ciaran Y.,Female,40-49,Permanent,2023-08-01,2024-02-17,Resignation,False
+E00806,John Z.,Female,40-49,Permanent,2012-12-04,,,False
+E00807,Sarah A.,Male,50-59,Permanent,2017-05-09,2025-06-30,Resignation,False
+E00808,Sarah B.,Female,50-59,Permanent,2023-09-29,,,False
+E00809,Conor C.,Female,40-49,Permanent,2019-11-13,,,False
+E00810,Conor D.,Female,40-49,Permanent,2022-08-26,,,False
+E00811,Sarah E.,Male,40-49,Permanent,2023-04-23,,,False
+E00812,Aoife F.,Female,30-39,Permanent,2023-09-29,,,False
+E00813,Grace G.,Female,50-59,Permanent,2022-11-22,,,False
+E00814,Aoife H.,Female,30-39,Permanent,2020-01-28,2024-03-01,Death in service,False
+E00815,David I.,Female,40-49,Permanent,2011-12-08,,,False
+E00816,Mary J.,Male,40-49,Permanent,2023-07-21,2024-05-30,Resignation,False
+E00817,Ciara K.,Female,60+,Permanent,2018-10-14,2024-04-04,Retirement,False
+E00818,John L.,Female,50-59,Permanent,2020-07-31,2025-02-24,Resignation,False
+E00819,John M.,Female,40-49,Permanent,2023-10-21,2026-06-15,Transfer to other health body,False
+E00820,Liam N.,Female,<30,Permanent,2020-02-28,,,False
+E00821,Mark O.,Female,50-59,Permanent,2023-10-05,,,False
+E00822,Ana P.,Male,50-59,Permanent,2022-12-31,2024-03-23,Transfer to other health body,False
+E00823,Grace Q.,Female,50-59,Permanent,2023-10-12,,,False
+E00824,Patrick R.,Female,30-39,Permanent,2021-11-18,,,False
+E00825,Sinead S.,Male,60+,Permanent,2018-05-23,2024-09-26,Retirement,False
+E00826,Conor T.,Male,30-39,Permanent,2019-06-26,,,False
+E00827,Mary U.,Female,30-39,Permanent,2021-05-30,2024-11-29,Transfer to other health body,False
+E00828,Tomasz V.,Female,40-49,Permanent,2018-07-24,2024-10-24,End of contract,False
+E00829,Sinead W.,Female,40-49,Permanent,2023-04-20,,,False
+E00830,Conor X.,Female,30-39,Permanent,2023-07-04,2025-04-09,Resignation,False
+E00831,Sarah Y.,Female,<30,Permanent,2023-04-26,2024-12-25,Resignation,False
+E00832,Sarah Z.,Female,30-39,Permanent,2023-01-22,,,False
+E00833,Patrick A.,Female,40-49,Permanent,2014-10-17,2024-01-04,Resignation,False
+E00834,John B.,Female,40-49,Permanent,2018-02-20,,,False
+E00835,David C.,Female,40-49,Permanent,2021-01-26,,,False
+E00836,Rahul D.,Female,50-59,Permanent,2021-08-21,,,False
+E00837,Rahul E.,Female,50-59,Permanent,2022-01-06,2026-08-20,Resignation,False
+E00838,David F.,Male,30-39,Permanent,2019-08-18,,,False
+E00839,Niamh G.,Male,50-59,Permanent,2021-10-10,,,False
+E00840,David H.,Female,30-39,Permanent,2017-02-09,2024-10-17,Resignation,False
+E00841,Rahul I.,Female,30-39,Permanent,2021-11-24,,,False
+E00842,Ciara J.,Male,40-49,Permanent,2012-12-05,,,False
+E00843,David K.,Female,40-49,Permanent,2015-12-17,,,False
+E00844,Ana L.,Male,30-39,Permanent,2022-08-17,,,False
+E00845,Grace M.,Male,50-59,Permanent,2020-11-10,,,False
+E00846,Priya N.,Male,40-49,Permanent,2018-09-04,,,False
+E00847,Ana O.,Female,40-49,Permanent,2023-08-05,,,False
+E00848,Liam P.,Male,60+,Permanent,2013-02-05,2025-09-07,Resignation,False
+E00849,Rahul Q.,Female,40-49,Permanent,2000-12-12,2024-03-31,End of contract,False
+E00850,Niamh R.,Female,40-49,Permanent,2020-12-26,,,False
+E00851,Tomasz S.,Female,40-49,Permanent,2021-12-18,2024-04-22,Resignation,False
+E00852,Ana T.,Female,30-39,Permanent,2016-10-17,,,False
+E00853,Rahul U.,Female,40-49,Permanent,2023-03-27,,,False
+E00854,John V.,Male,40-49,Permanent,2023-04-05,,,False
+E00855,John W.,Female,30-39,Permanent,2018-07-17,,,False
+E00856,Ciara X.,Female,<30,Permanent,2016-06-01,,,False
+E00857,Grace Y.,Female,40-49,Permanent,2021-11-28,,,False
+E00858,Rahul Z.,Female,30-39,Permanent,2022-09-14,,,False
+E00859,Mary A.,Male,<30,Permanent,2017-12-15,,,False
+E00860,John B.,Female,40-49,Permanent,2023-10-10,,,False
+E00861,Grace C.,Female,<30,Permanent,2017-09-27,2024-08-05,Transfer to other health body,False
+E00862,Niamh D.,Female,30-39,Permanent,2022-12-09,,,False
+E00863,Priya E.,Female,40-49,Permanent,1997-01-31,2024-05-01,Resignation,False
+E00864,Patrick F.,Female,30-39,Permanent,2022-09-30,,,False
+E00865,Tomasz G.,Male,<30,Permanent,2021-07-12,,,False
+E00866,Ciaran H.,Female,50-59,Permanent,1990-07-22,2024-10-01,Resignation,False
+E00867,Ana I.,Female,30-39,Permanent,2019-06-09,,,False
+E00868,Niamh J.,Female,40-49,Permanent,2015-11-05,,,False
+E00869,Rahul K.,Female,50-59,Permanent,2022-01-09,,,False
+E00870,Liam L.,Female,30-39,Permanent,2014-11-24,,,False
+E00871,Sean M.,Female,30-39,Permanent,2019-06-22,,,False
+E00872,Sean N.,Female,30-39,Permanent,2017-08-05,,,False
+E00873,David O.,Male,<30,Permanent,2015-08-02,,,False
+E00874,Sean P.,Female,30-39,Permanent,2019-05-16,,,False
+E00875,Niamh Q.,Female,40-49,Permanent,2021-10-19,,,False
+E00876,Patrick R.,Male,40-49,Permanent,2004-11-25,2024-01-28,Resignation,False
+E00877,Sinead S.,Female,30-39,Permanent,2007-11-30,,,False
+E00878,Emma T.,Female,<30,Permanent,2021-01-13,,,False
+E00879,Emma U.,Female,30-39,Permanent,2023-12-28,,,False
+E00880,Conor V.,Male,50-59,Permanent,2018-02-07,,,False
+E00881,Sinead W.,Female,30-39,Permanent,2013-08-02,,,False
+E00882,Mary X.,Female,30-39,Permanent,2016-08-30,,,False
+E00883,David Y.,Female,50-59,Permanent,2021-02-09,,,False
+E00884,Rahul Z.,Female,30-39,Permanent,2014-06-09,,,False
+E00885,Mary A.,Female,60+,Permanent,2015-05-12,2024-01-31,Resignation,False
+E00886,Rahul B.,Female,40-49,Permanent,2020-10-17,2025-03-24,Resignation,False
+E00887,Mary C.,Female,60+,Permanent,2021-12-24,2026-01-14,Retirement,False
+E00888,Mark D.,Male,<30,Permanent,2018-06-02,,,False
+E00889,Aoife E.,Female,40-49,Permanent,2021-12-20,,,False
+E00890,Sinead F.,Female,30-39,Permanent,2011-12-03,,,False
+E00891,Mary G.,Female,40-49,Permanent,2000-12-25,2024-01-25,Resignation,False
+E00892,Ana H.,Female,50-59,Permanent,2017-01-19,2025-07-06,End of contract,False
+E00893,Sean I.,Female,60+,Permanent,2009-12-22,2026-06-20,Retirement,False
+E00894,Liam J.,Female,40-49,Permanent,2016-09-12,2026-06-18,Resignation,False
+E00895,Ciara K.,Female,60+,Permanent,2023-04-12,2026-08-01,Retirement,False
+E00896,Grace L.,Female,30-39,Permanent,2019-01-29,2026-05-04,Resignation,False
+E00897,Priya M.,Female,60+,Permanent,2020-06-08,2024-02-08,Retirement,False
+E00898,Mary N.,Female,50-59,Permanent,2014-11-18,2024-04-17,Resignation,False
+E00899,Ana O.,Male,30-39,Permanent,2022-11-10,2025-07-30,End of contract,False
+E00900,Emma P.,Male,50-59,Permanent,2022-02-16,,,False
+E00901,Priya Q.,Female,30-39,Permanent,2017-11-20,,,False
+E00902,Ciara R.,Male,40-49,Permanent,2015-11-21,,,False
+E00903,Sinead S.,Female,50-59,Permanent,2022-06-03,2024-08-28,Resignation,False
+E00904,Ciara T.,Female,40-49,Permanent,2021-08-16,,,False
+E00905,Ciaran U.,Male,<30,Permanent,2012-07-26,,,False
+E00906,Sinead V.,Female,60+,Permanent,2023-07-10,,,False
+E00907,Rahul W.,Female,30-39,Permanent,2023-04-08,2026-07-25,Resignation,False
+E00908,Priya X.,Female,50-59,Permanent,2009-03-26,2024-03-01,Resignation,False
+E00909,Sarah Y.,Male,40-49,Permanent,2019-01-22,,,False
+E00910,Conor Z.,Female,30-39,Permanent,2021-11-25,2026-02-09,End of contract,False
+E00911,Ciara A.,Male,50-59,Permanent,2018-02-27,2026-05-16,Resignation,False
+E00912,Sean B.,Female,30-39,Permanent,2017-02-13,2024-05-28,Resignation,False
+E00913,Sean C.,Female,50-59,Permanent,2006-07-08,2024-02-19,Resignation,False
+E00914,Priya D.,Female,30-39,Permanent,2017-12-04,,,False
+E00915,John E.,Female,60+,Permanent,2012-04-04,2024-03-25,Resignation,False
+E00916,Rahul F.,Female,50-59,Permanent,2010-08-24,2025-03-06,Resignation,False
+E00917,John G.,Female,60+,Permanent,2017-06-28,2025-09-27,Retirement,False
+E00918,David H.,Female,<30,Permanent,2019-12-03,2025-06-27,Resignation,False
+E00919,Priya I.,Female,60+,Permanent,2021-09-14,2024-07-29,Retirement,False
+E00920,Grace J.,Female,40-49,Permanent,2010-01-03,2024-08-04,Resignation,False
+E00921,Ciara K.,Female,40-49,Permanent,2019-06-01,,,False
+E00922,Sean L.,Female,40-49,Permanent,2016-07-20,,,False
+E00923,Tomasz M.,Male,<30,Permanent,2009-05-10,2025-10-04,End of contract,False
+E00924,Rahul N.,Female,30-39,Permanent,2017-07-25,2026-07-02,Resignation,False
+E00925,Niamh O.,Female,40-49,Permanent,2019-08-12,,,False
+E00926,Sinead P.,Female,40-49,Permanent,2012-01-15,2025-04-23,End of contract,False
+E00927,Rahul Q.,Female,30-39,Permanent,2022-04-03,2025-07-29,Resignation,False
+E00928,Grace R.,Female,40-49,Permanent,2020-09-22,2024-07-03,Resignation,False
+E00929,Conor S.,Female,50-59,Permanent,2009-07-16,2024-07-06,Resignation,False
+E00930,Conor T.,Male,30-39,Permanent,2007-08-01,2024-03-01,End of contract,False
+E00931,Priya U.,Female,40-49,Permanent,2023-09-25,2025-07-18,End of contract,False
+E00932,Priya V.,Female,50-59,Permanent,2022-04-19,,,False
+E00933,David W.,Female,40-49,Permanent,2020-11-05,,,False
+E00934,Conor X.,Male,40-49,Permanent,2015-10-27,,,False
+E00935,Liam Y.,Female,40-49,Permanent,2020-01-26,,,False
+E00936,Aoife Z.,Male,30-39,Permanent,2015-09-06,,,False
+E00937,Niamh A.,Female,30-39,Permanent,2013-11-29,,,False
+E00938,Ana B.,Female,30-39,Permanent,2023-12-17,,,False
+E00939,Patrick C.,Female,30-39,Permanent,2002-12-19,2025-03-25,Resignation,False
+E00940,Liam D.,Female,30-39,Permanent,2023-11-10,2024-03-27,Transfer to other health body,False
+E00941,Tomasz E.,Female,50-59,Permanent,2022-02-22,,,False
+E00942,Tomasz F.,Female,30-39,Permanent,2011-12-19,2025-08-11,End of contract,False
+E00943,Ana G.,Female,30-39,Permanent,2002-02-11,2024-04-03,Resignation,False
+E00944,Patrick H.,Female,50-59,Permanent,2022-06-27,,,False
+E00945,Sarah I.,Male,<30,Permanent,2015-09-28,,,False
+E00946,Tomasz J.,Female,30-39,Permanent,2020-04-25,,,False
+E00947,Rahul K.,Male,<30,Permanent,2011-10-10,,,False
+E00948,Mark L.,Female,<30,Permanent,2013-12-28,,,False
+E00949,Patrick M.,Female,30-39,Permanent,2013-12-11,,,False
+E00950,Sinead N.,Female,50-59,Permanent,2022-05-03,2025-05-12,Resignation,False
+E00951,John O.,Female,<30,Permanent,2016-11-10,,,False
+E00952,Patrick P.,Female,30-39,Permanent,2018-09-08,,,False
+E00953,Mary Q.,Male,30-39,Permanent,2019-07-13,,,False
+E00954,Liam R.,Male,60+,Permanent,1999-02-13,2024-01-29,Dismissal,False
+E00955,Mary S.,Female,<30,Permanent,2011-06-07,,,False
+E00956,Patrick T.,Female,40-49,Permanent,2021-04-18,,,False
+E00957,Liam U.,Female,40-49,Permanent,2015-10-10,2024-01-21,Resignation,False
+E00958,David V.,Male,<30,Permanent,2018-10-16,2026-09-20,Transfer to other health body,False
+E00959,Mark W.,Male,40-49,Permanent,2012-11-12,,,False
+E00960,Patrick X.,Female,50-59,Permanent,2013-07-03,,,False
+E00961,Ciara Y.,Female,30-39,Permanent,2023-11-03,2024-05-28,Resignation,False
+E00962,Aoife Z.,Female,40-49,Permanent,2017-06-11,,,False
+E00963,John A.,Female,30-39,Permanent,2021-09-04,,,False
+E00964,Aoife B.,Male,50-59,Permanent,2020-12-31,2026-07-28,Resignation,False
+E00965,Patrick C.,Female,40-49,Permanent,2020-04-15,,,False
+E00966,John D.,Female,30-39,Permanent,2021-04-05,2024-04-03,Transfer to other health body,False
+E00967,Emma E.,Female,40-49,Permanent,2017-03-15,2025-02-01,Transfer to other health body,False
+E00968,Mary F.,Female,50-59,Permanent,2019-08-29,2025-01-22,End of contract,False
+E00969,David G.,Male,30-39,Permanent,2021-11-11,,,False
+E00970,Ana H.,Female,50-59,Permanent,2023-09-09,,,False
+E00971,Patrick I.,Female,40-49,Permanent,2009-03-02,,,False
+E00972,Mary J.,Female,40-49,Permanent,2019-11-01,,,False
+E00973,Sinead K.,Female,30-39,Permanent,2016-06-08,2024-10-01,Resignation,False
+E00974,Sinead L.,Female,60+,Permanent,2023-01-09,,,False
+E00975,Emma M.,Female,40-49,Permanent,2022-10-31,,,False
+E00976,Mary N.,Female,40-49,Permanent,2021-12-20,,,False
+E00977,John O.,Male,<30,Permanent,2016-10-05,2024-12-18,Resignation,False
+E00978,Priya P.,Female,30-39,Permanent,2021-08-27,,,False
+E00979,Ana Q.,Female,40-49,Permanent,2019-11-28,,,False
+E00980,Sarah R.,Female,30-39,Permanent,2020-12-15,,,False
+E00981,Conor S.,Male,30-39,Permanent,2022-08-02,,,False
+E00982,Liam T.,Female,50-59,Permanent,2021-01-26,,,False
+E00983,David U.,Male,40-49,Permanent,2019-10-13,,,False
+E00984,Tomasz V.,Female,50-59,Permanent,2022-05-24,2024-05-21,Retirement,False
+E00985,Priya W.,Female,50-59,Permanent,2015-01-08,,,False
+E00986,Niamh X.,Female,30-39,Permanent,2019-02-10,2025-07-08,End of contract,False
+E00987,Sarah Y.,Female,50-59,Permanent,2022-12-04,,,False
+E00988,Emma Z.,Female,40-49,Permanent,2022-03-22,,,False
+E00989,Sean A.,Female,40-49,Permanent,2019-09-24,,,False
+E00990,Niamh B.,Female,50-59,Permanent,2017-04-19,,,False
+E00991,Priya C.,Female,60+,Permanent,2016-09-15,2026-03-07,Retirement,False
+E00992,Conor D.,Female,40-49,Permanent,2023-12-22,,,False
+E00993,Priya E.,Female,50-59,Permanent,2021-03-25,,,False
+E00994,Sean F.,Male,<30,Permanent,2005-02-05,,,False
+E00995,Sean G.,Male,50-59,Permanent,2021-01-30,,,False
+E00996,Niamh H.,Female,30-39,Permanent,2023-11-03,,,False
+E00997,Sinead I.,Female,<30,Permanent,2020-06-03,,,False
+E00998,Ciaran J.,Female,30-39,Permanent,2015-09-25,,,False
+E00999,Ana K.,Female,40-49,Permanent,2018-01-31,2026-05-19,Resignation,False
+E01000,Grace L.,Female,60+,Permanent,2009-04-21,2024-06-09,Retirement,False
+E01001,Sean M.,Male,40-49,Permanent,2001-09-04,2024-01-13,End of contract,False
+E01002,Ana N.,Female,40-49,Permanent,2022-08-31,,,False
+E01003,Ciaran O.,Female,60+,Permanent,2021-04-12,2024-11-16,Resignation,False
+E01004,John P.,Female,30-39,Permanent,2022-07-10,,,False
+E01005,Niamh Q.,Female,30-39,Permanent,2002-03-21,2025-08-05,Resignation,False
+E01006,Aoife R.,Male,<30,Permanent,2009-12-26,2026-08-20,Resignation,False
+E01007,Patrick S.,Male,40-49,Permanent,2018-08-19,2024-07-10,Resignation,False
+E01008,Rahul T.,Female,50-59,Permanent,2023-05-20,,,False
+E01009,John U.,Female,50-59,Permanent,2005-08-05,2024-05-18,Resignation,False
+E01010,Niamh V.,Female,30-39,Permanent,2019-01-15,2026-06-22,Resignation,False
+E01011,Rahul W.,Female,<30,Permanent,2010-10-02,2025-06-29,Death in service,False
+E01012,Sean X.,Female,30-39,Permanent,2019-04-11,2024-01-16,Resignation,False
+E01013,Aoife Y.,Male,40-49,Permanent,2021-10-16,2025-07-17,Resignation,False
+E01014,Tomasz Z.,Male,50-59,Permanent,2018-03-03,2025-10-09,Retirement,False
+E01015,Aoife A.,Female,40-49,Permanent,2015-10-07,2026-08-05,Resignation,False
+E01016,Liam B.,Female,30-39,Permanent,2014-08-21,2025-02-07,Resignation,False
+E01017,Mark C.,Female,30-39,Permanent,2017-04-08,2025-08-08,Resignation,False
+E01018,John D.,Female,40-49,Permanent,2013-07-13,2024-02-03,Transfer to other health body,False
+E01019,Rahul E.,Male,50-59,Permanent,2017-10-31,2024-06-13,Resignation,False
+E01020,Ciaran F.,Female,30-39,Permanent,2020-10-12,,,False
+E01021,Niamh G.,Female,60+,Permanent,2020-06-24,2024-03-13,Retirement,False
+E01022,Sean H.,Female,<30,Permanent,2022-04-10,,,False
+E01023,Sinead I.,Female,40-49,Permanent,2013-09-13,,,False
+E01024,Sinead J.,Female,40-49,Permanent,2015-02-27,2024-06-09,Resignation,False
+E01025,Ciara K.,Female,50-59,Permanent,2007-09-16,2025-12-27,Retirement,False
+E01026,Ana L.,Female,30-39,Permanent,2019-05-18,,,False
+E01027,Patrick M.,Female,30-39,Permanent,2021-01-26,,,False
+E01028,Mary N.,Female,40-49,Permanent,2021-08-16,2024-10-01,Resignation,False
+E01029,John O.,Female,30-39,Permanent,2018-08-28,,,False
+E01030,Tomasz P.,Female,60+,Permanent,2015-01-08,2025-02-23,Retirement,False
+E01031,Mary Q.,Female,50-59,Permanent,2019-06-23,2025-05-27,Resignation,False
+E01032,Aoife R.,Female,50-59,Permanent,2019-05-29,2025-09-15,Resignation,False
+E01033,John S.,Female,50-59,Permanent,2010-07-16,2024-08-28,Death in service,False
+E01034,Ciaran T.,Female,50-59,Permanent,2017-02-23,2025-09-13,Retirement,False
+E01035,Ciara U.,Female,40-49,Permanent,2021-02-15,2024-04-06,Resignation,False
+E01036,David V.,Male,40-49,Permanent,2019-02-17,,,False
+E01037,Ciaran W.,Female,40-49,Permanent,2013-11-29,,,False
+E01038,Aoife X.,Female,30-39,Permanent,2023-04-16,,,False
+E01039,Patrick Y.,Female,30-39,Permanent,2020-04-18,,,False
+E01040,Conor Z.,Female,40-49,Permanent,2020-01-27,,,False
+E01041,Aoife A.,Female,50-59,Permanent,2023-07-28,,,False
+E01042,Sean B.,Female,<30,Permanent,2022-05-24,2026-06-11,End of contract,False
+E01043,Sean C.,Male,40-49,Permanent,2020-01-26,,,False
+E01044,Ciara D.,Female,40-49,Permanent,2019-04-05,,,False
+E01045,Grace E.,Female,<30,Permanent,2019-03-25,2024-07-23,Resignation,False
+E01046,John F.,Female,30-39,Permanent,2008-08-18,,,False
+E01047,Conor G.,Female,40-49,Permanent,2010-06-01,,,False
+E01048,Priya H.,Female,30-39,Permanent,2019-11-28,,,False
+E01049,Conor I.,Female,50-59,Permanent,2013-05-14,2024-06-18,Resignation,False
+E01050,Priya J.,Female,<30,Permanent,2021-04-02,,,False
+E01051,Ciara K.,Female,30-39,Permanent,2022-04-01,2024-06-21,Resignation,False
+E01052,Ciara L.,Female,30-39,Permanent,2022-03-28,2025-10-16,Transfer to other health body,False
+E01053,Ciaran M.,Female,30-39,Permanent,2016-02-14,,,False
+E01054,Grace N.,Female,40-49,Permanent,2015-10-20,,,False
+E01055,Mark O.,Male,40-49,Permanent,2017-02-21,,,False
+E01056,Niamh P.,Female,<30,Permanent,2021-10-17,,,False
+E01057,David Q.,Female,30-39,Permanent,2019-08-23,,,False
+E01058,John R.,Female,50-59,Permanent,2022-08-20,2026-07-27,End of contract,False
+E01059,David S.,Female,50-59,Permanent,2017-11-28,,,False
+E01060,Mark T.,Male,40-49,Permanent,2018-04-20,,,False
+E01061,Ciara U.,Female,30-39,Permanent,2021-03-07,,,False
+E01062,Sinead V.,Female,60+,Permanent,2010-10-28,2024-07-03,Retirement,False
+E01063,Sinead W.,Female,50-59,Permanent,1997-09-20,2024-09-21,Retirement,False
+E01064,Niamh X.,Male,40-49,Permanent,2016-12-29,,,False
+E01065,John Y.,Female,30-39,Permanent,2018-07-11,,,False
+E01066,Liam Z.,Male,30-39,Permanent,2021-05-28,,,False
+E01067,David A.,Female,40-49,Permanent,2018-01-28,,,False
+E01068,Priya B.,Female,30-39,Permanent,2007-10-14,,,False
+E01069,Tomasz C.,Female,50-59,Permanent,2020-02-01,,,False
+E01070,John D.,Female,40-49,Permanent,2018-11-05,,,False
+E01071,John E.,Male,30-39,Permanent,2014-11-16,,,False
+E01072,Emma F.,Female,50-59,Permanent,2001-10-23,2024-02-10,Resignation,False
+E01073,David G.,Female,30-39,Permanent,2017-08-19,,,False
+E01074,Sinead H.,Female,<30,Permanent,1987-05-26,2026-02-24,Resignation,False
+E01075,Conor I.,Female,40-49,Permanent,2019-09-03,2025-08-22,Resignation,False
+E01076,Mary J.,Female,60+,Permanent,2021-04-14,2025-10-21,End of contract,False
+E01077,John K.,Male,50-59,Permanent,2020-04-03,,,False
+E01078,John L.,Female,40-49,Permanent,2023-10-04,2024-10-30,Resignation,False
+E01079,Conor M.,Male,50-59,Permanent,2008-09-23,2024-08-15,Retirement,False
+E01080,Sean N.,Female,30-39,Permanent,2005-09-04,,,False
+E01081,Aoife O.,Female,30-39,Permanent,2023-12-23,,,False
+E01082,David P.,Male,30-39,Permanent,2013-12-09,,,False
+E01083,Patrick Q.,Male,40-49,Permanent,2022-08-18,,,False
+E01084,Aoife R.,Female,30-39,Permanent,2010-07-16,2026-01-27,Career break,False
+E01085,Sean S.,Male,50-59,Permanent,2017-01-14,2024-08-11,End of contract,False
+E01086,Sean T.,Female,60+,Permanent,2023-12-30,2024-02-28,Retirement,False
+E01087,Aoife U.,Male,30-39,Permanent,2017-11-25,,,False
+E01088,Priya V.,Female,40-49,Permanent,2023-07-24,,,False
+E01089,Ciara W.,Female,50-59,Permanent,2017-11-17,2024-03-05,Resignation,False
+E01090,Sinead X.,Female,40-49,Permanent,2018-08-12,,,False
+E01091,David Y.,Female,40-49,Permanent,2021-02-16,2026-08-04,Resignation,False
+E01092,Grace Z.,Male,40-49,Permanent,2014-04-15,,,False
+E01093,Niamh A.,Male,40-49,Permanent,2018-10-07,,,False
+E01094,Ana B.,Female,30-39,Permanent,2016-09-27,,,False
+E01095,Sean C.,Female,30-39,Permanent,2022-05-07,,,False
+E01096,Grace D.,Female,30-39,Permanent,2014-11-07,2025-06-05,Resignation,False
+E01097,Niamh E.,Female,40-49,Permanent,2021-07-08,,,False
+E01098,Tomasz F.,Female,60+,Permanent,2017-03-24,2025-06-26,Retirement,False
+E01099,Ciara G.,Female,40-49,Permanent,2022-05-08,2024-05-30,Resignation,False
+E01100,Grace H.,Female,<30,Permanent,2021-03-07,,,False
+E01101,Patrick I.,Male,30-39,Permanent,1996-12-21,2024-01-20,Resignation,False
+E01102,Rahul J.,Female,30-39,Permanent,2017-05-15,,,False
+E01103,Patrick K.,Female,40-49,Permanent,2017-08-12,,,False
+E01104,Conor L.,Male,<30,Permanent,2022-03-01,2024-01-22,Resignation,False
+E01105,Priya M.,Female,30-39,Permanent,2017-09-10,,,False
+E01106,David N.,Female,30-39,Permanent,2021-08-09,,,False
+E01107,Ana O.,Female,<30,Permanent,2014-06-26,,,False
+E01108,Conor P.,Female,<30,Permanent,2010-06-26,2024-01-01,Resignation,False
+E01109,Priya Q.,Female,50-59,Permanent,2017-10-09,,,False
+E01110,Mark R.,Female,30-39,Permanent,2001-06-15,,,False
+E01111,Aoife S.,Female,30-39,Permanent,2014-05-01,,,False
+E01112,Emma T.,Female,60+,Permanent,2016-04-24,2025-04-12,Retirement,False
+E01113,David U.,Female,50-59,Permanent,2013-01-11,2024-04-10,Resignation,False
+E01114,Ciara V.,Female,40-49,Permanent,2014-03-28,,,False
+E01115,Ciaran W.,Female,30-39,Permanent,2002-01-24,2026-04-06,Resignation,False
+E01116,Ciaran X.,Female,40-49,Permanent,2019-12-16,2024-05-29,Resignation,False
+E01117,Niamh Y.,Female,<30,Permanent,2022-09-22,,,False
+E01118,Sarah Z.,Female,50-59,Permanent,2013-09-25,2024-09-20,Resignation,False
+E01119,Mary A.,Female,<30,Permanent,2021-11-28,,,False
+E01120,Ana B.,Male,<30,Permanent,2013-11-06,2025-11-04,Resignation,False
+E01121,Sean C.,Female,<30,Permanent,2021-05-14,,,False
+E01122,Emma D.,Female,40-49,Permanent,2018-12-05,,,False
+E01123,Mary E.,Female,40-49,Permanent,2023-02-13,,,False
+E01124,Ciaran F.,Female,50-59,Permanent,2022-03-30,,,False
+E01125,Rahul G.,Male,40-49,Permanent,2023-12-26,,,False
+E01126,John H.,Female,30-39,Permanent,2015-01-14,,,False
+E01127,Tomasz I.,Female,<30,Permanent,2011-12-09,,,False
+E01128,Sean J.,Female,30-39,Permanent,2010-05-02,2025-10-27,Resignation,False
+E01129,Aoife K.,Female,30-39,Permanent,2023-08-25,2025-06-02,Resignation,False
+E01130,Grace L.,Male,40-49,Permanent,2019-05-08,,,False
+E01131,Liam M.,Female,40-49,Permanent,2020-09-26,2025-07-31,Resignation,False
+E01132,Ciaran N.,Female,30-39,Permanent,2021-03-27,2025-07-12,Resignation,False
+E01133,Sarah O.,Male,40-49,Permanent,2019-01-29,2025-08-26,Resignation,False
+E01134,David P.,Female,40-49,Permanent,2005-11-12,2025-05-21,Resignation,False
+E01135,Grace Q.,Female,40-49,Permanent,2000-04-29,2025-01-29,End of contract,False
+E01136,Mary R.,Female,30-39,Permanent,2021-02-26,,,False
+E01137,Aoife S.,Female,40-49,Permanent,2023-04-15,2026-08-02,Resignation,False
+E01138,Niamh T.,Female,40-49,Permanent,2015-12-22,2025-07-17,End of contract,False
+E01139,Priya U.,Male,60+,Permanent,2021-11-14,2024-04-07,Resignation,False
+E01140,Conor V.,Male,50-59,Permanent,2018-06-30,2024-07-16,Resignation,False
+E01141,Sinead W.,Male,50-59,Permanent,2016-08-03,2024-10-02,Resignation,False
+E01142,Priya X.,Female,40-49,Permanent,2020-04-25,2024-06-05,Dismissal,False
+E01143,Priya Y.,Female,50-59,Permanent,1993-05-28,2024-12-27,Resignation,False
+E01144,Sean Z.,Male,30-39,Permanent,2022-09-26,,,False
+E01145,Tomasz A.,Male,30-39,Permanent,2022-10-13,,,False
+E01146,Ana B.,Female,30-39,Permanent,2023-09-03,2026-01-15,Resignation,False
+E01147,John C.,Female,30-39,Permanent,2020-11-04,,,False
+E01148,Ciaran D.,Female,60+,Permanent,2019-02-11,2025-01-06,Retirement,False
+E01149,David E.,Female,30-39,Permanent,2004-06-03,2024-08-18,Transfer to other health body,False
+E01150,Liam F.,Female,40-49,Permanent,2012-02-23,2024-12-08,Resignation,False
+E01151,Mark G.,Male,40-49,Permanent,2018-11-07,,,False
+E01152,Emma H.,Female,50-59,Permanent,2023-12-13,,,False
+E01153,Sarah I.,Female,30-39,Permanent,2014-11-15,,,False
+E01154,Emma J.,Female,40-49,Permanent,2023-02-18,,,False
+E01155,Mark K.,Female,40-49,Permanent,2022-08-11,,,False
+E01156,Liam L.,Male,30-39,Permanent,2016-11-28,2025-07-19,End of contract,False
+E01157,Ciara M.,Female,50-59,Permanent,2021-04-16,2025-05-04,Retirement,False
+E01158,Liam N.,Female,30-39,Permanent,2015-04-05,2026-05-10,Resignation,False
+E01159,Ciaran O.,Female,<30,Permanent,2012-10-25,,,False
+E01160,Ana P.,Male,30-39,Permanent,2023-09-04,,,False
+E01161,Mark Q.,Female,50-59,Permanent,2019-12-12,2024-10-30,Resignation,False
+E01162,Ana R.,Male,50-59,Permanent,2018-07-22,,,False
+E01163,Grace S.,Male,40-49,Permanent,2021-05-16,,,False
+E01164,Conor T.,Male,60+,Permanent,2021-07-06,2026-03-26,Retirement,False
+E01165,Ana U.,Female,40-49,Permanent,2021-12-16,,,False
+E01166,Conor V.,Female,50-59,Permanent,2023-10-07,,,False
+E01167,David W.,Male,30-39,Permanent,2023-10-28,,,False
+E01168,John X.,Female,30-39,Permanent,2014-12-05,,,False
+E01169,Mark Y.,Female,60+,Permanent,2019-11-10,2024-12-06,Retirement,False
+E01170,Sean Z.,Female,40-49,Permanent,2017-07-29,,,False
+E01171,Liam A.,Male,30-39,Permanent,2016-06-26,,,False
+E01172,John B.,Female,30-39,Permanent,2016-11-13,,,False
+E01173,Mary C.,Female,30-39,Permanent,2018-07-17,,,False
+E01174,Mark D.,Female,40-49,Permanent,2019-11-03,,,False
+E01175,Grace E.,Female,40-49,Permanent,2023-09-26,,,False
+E01176,Mary F.,Female,<30,Permanent,2023-11-03,,,False
+E01177,Ana G.,Male,<30,Permanent,2020-08-12,,,False
+E01178,Patrick H.,Male,30-39,Permanent,2014-02-23,,,False
+E01179,Sarah I.,Female,40-49,Permanent,2022-02-15,2024-02-02,Resignation,False
+E01180,Sean J.,Male,40-49,Permanent,2018-01-12,,,False
+E01181,David K.,Female,50-59,Permanent,2007-04-18,2025-02-08,Resignation,False
+E01182,Liam L.,Female,30-39,Permanent,2023-07-05,,,False
+E01183,Mary M.,Female,40-49,Permanent,2022-03-21,,,False
+E01184,Sean N.,Female,30-39,Permanent,2023-03-25,,,False
+E01185,Rahul O.,Male,40-49,Permanent,2012-07-10,2025-09-02,Resignation,False
+E01186,Mark P.,Male,30-39,Permanent,2016-09-22,,,False
+E01187,Patrick Q.,Female,30-39,Permanent,2016-12-28,,,False
+E01188,Niamh R.,Female,30-39,Permanent,2023-03-29,,,False
+E01189,David S.,Female,50-59,Permanent,2021-04-30,,,False
+E01190,Ciaran T.,Female,40-49,Permanent,2023-11-18,,,False
+E01191,Ana U.,Female,40-49,Permanent,2019-09-13,2024-01-20,Resignation,False
+E01192,Niamh V.,Male,40-49,Permanent,2020-10-04,,,False
+E01193,John W.,Female,30-39,Permanent,2003-11-03,,,False
+E01194,Patrick X.,Female,50-59,Permanent,2016-10-28,,,False
+E01195,Sarah Y.,Female,40-49,Permanent,2020-11-05,,,False
+E01196,Mary Z.,Female,50-59,Permanent,2011-04-17,2024-05-06,Resignation,False
+E01197,Liam A.,Female,50-59,Permanent,2021-01-19,2025-09-20,Retirement,False
+E01198,Ciaran B.,Female,40-49,Permanent,2021-10-24,,,False
+E01199,Sean C.,Female,40-49,Permanent,2017-02-02,2025-03-17,Resignation,False
+E01200,Priya D.,Female,30-39,Permanent,2010-11-06,,,False
+E01201,Sean E.,Male,<30,Permanent,2023-10-29,,,False
+E01202,David F.,Female,30-39,Permanent,2023-07-11,2024-01-09,Resignation,False
+E01203,Ciara G.,Female,40-49,Permanent,2014-03-18,2025-02-22,Transfer to other health body,False
+E01204,Niamh H.,Female,30-39,Permanent,2020-04-08,,,False
+E01205,Emma I.,Male,<30,Permanent,2010-09-04,2024-09-09,End of contract,False
+E01206,Emma J.,Female,50-59,Permanent,2016-02-05,,,False
+E01207,Niamh K.,Female,50-59,Permanent,2012-04-17,2025-02-01,Retirement,False
+E01208,Priya L.,Female,60+,Permanent,2017-10-12,2024-01-22,Resignation,False
+E01209,Aoife M.,Female,30-39,Permanent,2022-10-21,,,False
+E01210,Grace N.,Female,40-49,Permanent,2020-04-23,,,False
+E01211,Aoife O.,Female,<30,Permanent,2021-10-24,,,False
+E01212,Ciara P.,Male,40-49,Permanent,2023-06-04,2024-12-15,Transfer to other health body,False
+E01213,Patrick Q.,Female,40-49,Permanent,1980-08-29,2024-03-22,Resignation,False
+E01214,Priya R.,Female,<30,Permanent,2020-04-05,2024-07-15,Resignation,False
+E01215,Liam S.,Female,30-39,Permanent,2018-07-30,,,False
+E01216,Conor T.,Female,30-39,Permanent,2017-10-18,2026-10-28,Resignation,False
+E01217,Grace U.,Female,40-49,Permanent,2022-05-29,2025-08-26,Resignation,False
+E01218,John V.,Male,30-39,Permanent,2015-12-19,,,False
+E01219,David W.,Female,<30,Permanent,2023-04-22,2024-04-06,Transfer to other health body,False
+E01220,Sinead X.,Male,40-49,Permanent,2023-05-03,,,False
+E01221,Sean Y.,Female,40-49,Permanent,2012-05-22,,,False
+E01222,Sarah Z.,Female,30-39,Permanent,1994-11-21,2025-03-29,Resignation,False
+E01223,Liam A.,Female,40-49,Permanent,2022-02-07,,,False
+E01224,Priya B.,Female,40-49,Permanent,2020-12-04,,,False
+E01225,Ciara C.,Male,60+,Permanent,2009-06-19,2024-04-11,End of contract,False
+E01226,David D.,Male,<30,Permanent,2020-02-12,,,False
+E01227,Rahul E.,Female,30-39,Permanent,2012-09-21,,,False
+E01228,Grace F.,Male,30-39,Permanent,2021-03-01,,,False
+E01229,Ana G.,Male,40-49,Permanent,2023-09-25,,,False
+E01230,John H.,Female,40-49,Permanent,2020-01-19,,,False
+E01231,Aoife I.,Female,60+,Permanent,2012-10-21,2024-11-13,Retirement,False
+E01232,Rahul J.,Female,30-39,Permanent,2022-10-08,,,False
+E01233,Aoife K.,Female,30-39,Permanent,2021-04-23,,,False
+E01234,Sinead L.,Female,50-59,Permanent,2023-08-22,2025-12-14,Retirement,False
+E01235,Mary M.,Female,50-59,Permanent,2020-10-30,2024-09-23,Resignation,False
+E01236,Ciaran N.,Female,<30,Permanent,2015-02-20,,,False
+E01237,Mark O.,Female,40-49,Permanent,2023-11-05,,,False
+E01238,Sinead P.,Female,40-49,Permanent,2017-05-13,2025-01-31,Resignation,False
+E01239,Mary Q.,Male,30-39,Permanent,2016-11-12,2026-08-01,Resignation,False
+E01240,Mark R.,Female,30-39,Permanent,2012-02-12,,,False
+E01241,Mary S.,Female,40-49,Permanent,2005-08-11,2024-10-05,Transfer to other health body,False
+E01242,Grace T.,Female,50-59,Permanent,2010-07-24,2024-02-28,End of contract,False
+E01243,Priya U.,Female,30-39,Permanent,2022-03-01,,,False
+E01244,Ciaran V.,Female,<30,Permanent,2022-12-25,2026-04-10,End of contract,False
+E01245,David W.,Female,30-39,Permanent,2020-07-31,,,False
+E01246,Tomasz X.,Female,<30,Permanent,2008-01-21,2024-04-15,Resignation,False
+E01247,David Y.,Male,40-49,Permanent,2016-06-15,2024-07-20,End of contract,False
+E01248,Emma Z.,Female,<30,Permanent,2014-07-19,,,False
+E01249,Grace A.,Female,40-49,Permanent,2011-01-02,,,False
+E01250,Ciaran B.,Male,30-39,Permanent,2021-03-15,,,False
+E01251,Grace C.,Female,40-49,Permanent,2003-07-07,2024-09-23,Resignation,False
+E01252,Sean D.,Female,40-49,Permanent,2014-05-15,2025-03-12,Transfer to other health body,False
+E01253,Mary E.,Female,<30,Permanent,2021-03-24,2024-08-31,Resignation,False
+E01254,Patrick F.,Female,30-39,Permanent,2017-07-23,,,False
+E01255,Ciaran G.,Male,40-49,Permanent,2023-12-01,,,False
+E01256,Niamh H.,Male,<30,Permanent,2011-08-03,2025-10-26,Resignation,False
+E01257,Liam I.,Female,60+,Permanent,2018-06-08,2024-03-17,End of contract,False
+E01258,Niamh J.,Female,30-39,Permanent,2019-09-04,2025-04-12,Resignation,False
+E01259,Priya K.,Female,<30,Permanent,2011-12-02,,,False
+E01260,David L.,Female,40-49,Permanent,2017-10-13,2025-04-03,Resignation,False
+E01261,Aoife M.,Female,40-49,Permanent,2018-07-15,,,False
+E01262,Sarah N.,Female,30-39,Permanent,2007-02-06,2025-08-27,Resignation,False
+E01263,John O.,Male,40-49,Permanent,2008-09-30,,,False
+E01264,Patrick P.,Male,30-39,Permanent,2012-02-25,,,False
+E01265,Rahul Q.,Female,60+,Permanent,2006-06-07,2024-08-24,Retirement,False
+E01266,Patrick R.,Male,30-39,Permanent,2022-11-16,,,False
+E01267,Conor S.,Female,30-39,Permanent,2022-10-14,,,False
+E01268,Sinead T.,Female,50-59,Permanent,2020-06-24,2026-08-25,Resignation,False
+E01269,Rahul U.,Male,50-59,Permanent,2020-02-08,,,False
+E01270,Priya V.,Male,<30,Permanent,2021-05-17,,,False
+E01271,Sinead W.,Female,40-49,Permanent,2014-09-15,,,False
+E01272,Niamh X.,Male,40-49,Permanent,2016-11-28,,,False
+E01273,Liam Y.,Female,40-49,Permanent,2017-12-08,,,False
+E01274,Niamh Z.,Female,30-39,Permanent,2021-05-03,,,False
+E01275,Sinead A.,Male,50-59,Permanent,2012-05-22,2025-04-16,Resignation,False
+E01276,Rahul B.,Male,60+,Permanent,2012-08-06,2025-02-16,Retirement,False
+E01277,Patrick C.,Female,50-59,Permanent,2021-11-29,,,False
+E01278,Ciaran D.,Female,40-49,Permanent,2019-06-09,,,False
+E01279,Niamh E.,Female,30-39,Permanent,2013-02-28,,,False
+E01280,Mary F.,Female,30-39,Permanent,2018-03-09,,,False
+E01281,Mark G.,Female,30-39,Permanent,2017-01-09,,,False
+E01282,Conor H.,Male,40-49,Permanent,2010-08-17,,,False
+E01283,Ciara I.,Male,40-49,Permanent,2016-09-06,,,False
+E01284,Ciaran J.,Female,50-59,Permanent,2022-12-15,,,False
+E01285,Aoife K.,Female,<30,Permanent,2015-11-11,,,False
+E01286,Aoife L.,Female,40-49,Permanent,2014-08-23,2025-07-25,Resignation,False
+E01287,Emma M.,Female,30-39,Permanent,2023-06-21,,,False
+E01288,Mary N.,Female,50-59,Permanent,2018-02-24,2026-02-04,Resignation,False
+E01289,Conor O.,Female,50-59,Permanent,2018-09-01,,,False
+E01290,Conor P.,Male,60+,Permanent,2021-06-13,2024-04-19,Resignation,False
+E01291,Rahul Q.,Female,30-39,Permanent,2022-12-08,2025-10-24,Resignation,False
+E01292,Grace R.,Female,<30,Permanent,2013-04-16,,,False
+E01293,Mary S.,Female,30-39,Permanent,2021-07-21,,,False
+E01294,Sarah T.,Female,<30,Permanent,2016-06-25,,,False
+E01295,Ana U.,Male,40-49,Permanent,2022-08-20,,,False
+E01296,Ana V.,Female,<30,Permanent,2023-10-30,,,False
+E01297,Emma W.,Female,30-39,Permanent,2019-09-01,2026-08-20,Resignation,False
+E01298,John X.,Male,30-39,Permanent,2014-09-30,,,False
+E01299,Sean Y.,Female,40-49,Permanent,2022-07-01,,,False
+E01300,John Z.,Female,30-39,Permanent,2021-05-16,,,False
+E01301,Aoife A.,Female,50-59,Permanent,2019-08-17,,,False
+E01302,Conor B.,Female,60+,Permanent,2022-07-22,2025-03-12,Retirement,False
+E01303,Rahul C.,Female,40-49,Permanent,2018-11-01,2026-04-26,End of contract,False
+E01304,Mark D.,Male,50-59,Permanent,2009-05-09,2024-12-14,Resignation,False
+E01305,Mary E.,Female,30-39,Permanent,2016-12-07,,,False
+E01306,Niamh F.,Male,30-39,Permanent,2010-04-03,,,False
+E01307,Tomasz G.,Female,30-39,Permanent,2019-09-18,,,False
+E01308,Sinead H.,Female,40-49,Permanent,2014-10-05,,,False
+E01309,Priya I.,Female,60+,Permanent,1997-10-21,2024-03-16,Retirement,False
+E01310,Mark J.,Female,<30,Permanent,2016-11-22,,,False
+E01311,Conor K.,Female,40-49,Permanent,2014-04-09,2024-08-16,Transfer to other health body,False
+E01312,Sarah L.,Female,30-39,Permanent,2017-10-19,,,False
+E01313,David M.,Male,<30,Permanent,2020-01-11,,,False
+E01314,Sinead N.,Female,40-49,Permanent,2002-05-01,2024-01-24,Resignation,False
+E01315,Tomasz O.,Female,<30,Permanent,2022-10-13,,,False
+E01316,Niamh P.,Female,30-39,Permanent,2021-06-21,,,False
+E01317,Aoife Q.,Female,<30,Permanent,2021-08-06,2025-04-27,Resignation,False
+E01318,Priya R.,Female,40-49,Permanent,2018-04-03,,,False
+E01319,Priya S.,Male,30-39,Permanent,2020-08-19,,,False
+E01320,Sean T.,Male,30-39,Permanent,2020-11-19,2025-12-28,Resignation,False
+E01321,Sean U.,Female,60+,Permanent,1989-07-01,2024-01-21,Retirement,False
+E01322,Sarah V.,Male,40-49,Permanent,2014-03-14,,,False
+E01323,Mary W.,Female,40-49,Permanent,2020-02-18,2025-10-08,Resignation,False
+E01324,Grace X.,Male,<30,Permanent,2019-01-29,,,False
+E01325,Liam Y.,Female,40-49,Permanent,2016-07-06,2024-02-11,Resignation,False
+E01326,Liam Z.,Male,30-39,Permanent,2020-04-25,,,False
+E01327,Sean A.,Female,40-49,Permanent,2009-06-24,2024-06-20,Resignation,False
+E01328,Sarah B.,Female,40-49,Permanent,2023-01-16,,,False
+E01329,Sean C.,Female,30-39,Permanent,2021-05-27,2024-02-02,End of contract,False
+E01330,Priya D.,Female,50-59,Permanent,2015-06-16,,,False
+E01331,Aoife E.,Female,40-49,Permanent,2022-03-21,,,False
+E01332,Grace F.,Female,50-59,Permanent,2004-06-11,2024-01-16,End of contract,False
+E01333,Grace G.,Female,<30,Permanent,2023-12-27,2024-02-24,Resignation,False
+E01334,Conor H.,Female,50-59,Permanent,2023-05-18,,,False
+E01335,Mark I.,Male,40-49,Permanent,2009-06-23,,,False
+E01336,David J.,Female,<30,Permanent,2021-03-15,,,False
+E01337,Liam K.,Male,40-49,Permanent,2019-03-12,,,False
+E01338,Tomasz L.,Female,60+,Permanent,2018-04-29,2024-03-25,Retirement,False
+E01339,Sinead M.,Female,40-49,Permanent,2016-08-05,,,False
+E01340,Priya N.,Male,40-49,Permanent,2016-05-11,,,False
+E01341,Niamh O.,Female,30-39,Permanent,2023-05-19,,,False
+E01342,Priya P.,Female,30-39,Permanent,2019-09-01,2025-08-03,End of contract,False
+E01343,Mark Q.,Male,50-59,Permanent,2023-11-24,,,False
+E01344,Conor R.,Female,<30,Permanent,2017-10-29,2026-06-19,Resignation,False
+E01345,John S.,Female,30-39,Permanent,2020-05-26,,,False
+E01346,Rahul T.,Female,<30,Permanent,2023-07-18,,,False
+E01347,Tomasz U.,Female,40-49,Permanent,2020-06-18,2024-11-11,Resignation,False
+E01348,Ciara V.,Female,40-49,Permanent,2021-11-01,,,False
+E01349,Mary W.,Female,<30,Permanent,2020-06-22,2025-08-22,Resignation,False
+E01350,Liam X.,Female,<30,Permanent,2021-03-15,,,False
+E01351,Priya Y.,Male,40-49,Permanent,2022-04-25,2026-10-23,Resignation,False
+E01352,Mark Z.,Female,50-59,Permanent,2021-12-30,,,False
+E01353,Ana A.,Female,<30,Permanent,2017-03-09,2025-05-28,End of contract,False
+E01354,Ana B.,Male,50-59,Permanent,1990-03-30,2024-12-30,Resignation,False
+E01355,Sarah C.,Female,30-39,Permanent,2018-01-25,,,False
+E01356,Ciaran D.,Male,40-49,Permanent,2016-09-06,,,False
+E01357,Ciara E.,Female,40-49,Permanent,2019-12-02,2026-07-06,Resignation,False
+E01358,Liam F.,Female,<30,Permanent,2012-06-16,,,False
+E01359,Mark G.,Female,50-59,Permanent,2021-02-18,,,False
+E01360,Emma H.,Male,40-49,Permanent,2021-09-17,,,False
+E01361,Ciaran I.,Female,40-49,Permanent,2009-03-31,,,False
+E01362,Tomasz J.,Male,<30,Permanent,2017-03-08,,,False
+E01363,Ciara K.,Female,30-39,Permanent,2022-02-24,2025-12-26,Resignation,False
+E01364,Sinead L.,Female,50-59,Permanent,2021-11-06,,,False
+E01365,Sean M.,Female,40-49,Permanent,2021-02-20,2024-06-08,End of contract,False
+E01366,Liam N.,Female,30-39,Permanent,2010-06-16,,,False
+E01367,Ciara O.,Female,40-49,Permanent,2023-07-30,,,False
+E01368,Aoife P.,Female,40-49,Permanent,2023-01-23,,,False
+E01369,Priya Q.,Female,30-39,Permanent,2021-07-24,,,False
+E01370,John R.,Female,40-49,Permanent,2018-09-17,,,False
+E01371,Patrick S.,Female,60+,Permanent,2004-03-02,2024-06-13,End of contract,False
+E01372,Aoife T.,Female,40-49,Permanent,2013-02-10,2026-04-04,Resignation,False
+E01373,Priya U.,Female,30-39,Permanent,2017-11-21,,,False
+E01374,Ana V.,Female,30-39,Permanent,2008-01-27,,,False
+E01375,Ana W.,Male,40-49,Permanent,2020-04-13,2024-11-17,Resignation,False
+E01376,Aoife X.,Female,50-59,Permanent,2016-05-31,2025-07-31,Resignation,False
+E01377,Priya Y.,Male,40-49,Permanent,2020-06-08,,,False
+E01378,Aoife Z.,Male,50-59,Permanent,2017-05-06,,,False
+E01379,Ana A.,Female,40-49,Permanent,2022-12-29,,,False
+E01380,Mark B.,Male,<30,Permanent,2022-05-25,2025-03-07,Resignation,False
+E01381,Aoife C.,Male,50-59,Permanent,2012-01-28,2024-04-19,Transfer to other health body,False
+E01382,Tomasz D.,Female,<30,Permanent,2018-06-04,2024-05-26,Resignation,False
+E01383,Conor E.,Female,50-59,Permanent,2016-04-07,,,False
+E01384,John F.,Female,40-49,Permanent,2020-12-09,,,False
+E01385,Ana G.,Female,50-59,Permanent,2005-04-29,2024-09-13,End of contract,False
+E01386,David H.,Female,30-39,Permanent,2015-04-19,2024-08-25,Resignation,False
+E01387,Sarah I.,Female,30-39,Permanent,2008-08-24,,,False
+E01388,Sinead J.,Female,40-49,Permanent,2014-03-04,,,False
+E01389,Ana K.,Female,30-39,Permanent,2010-03-19,,,False
+E01390,Conor L.,Male,60+,Permanent,2015-01-07,2024-05-13,Resignation,False
+E01391,David M.,Female,<30,Permanent,2014-01-16,2025-07-14,Resignation,False
+E01392,Ana N.,Female,40-49,Permanent,2021-11-20,,,False
+E01393,Ciara O.,Female,60+,Permanent,2023-02-10,2025-02-23,Transfer to other health body,False
+E01394,Rahul P.,Female,30-39,Permanent,2016-04-22,,,False
+E01395,David Q.,Female,50-59,Permanent,2023-12-23,,,False
+E01396,Conor R.,Female,50-59,Permanent,2021-10-07,,,False
+E01397,Ciara S.,Female,50-59,Permanent,2015-05-10,2025-06-24,Resignation,False
+E01398,Tomasz T.,Female,30-39,Permanent,2017-07-06,,,False
+E01399,Patrick U.,Male,40-49,Permanent,2018-09-22,2026-06-23,Resignation,False
+E01400,Tomasz V.,Female,40-49,Permanent,2020-08-01,,,False
+E01401,Niamh W.,Female,50-59,Permanent,2019-01-03,,,False
+E01402,Mary X.,Female,40-49,Permanent,2016-01-10,,,False
+E01403,Emma Y.,Female,<30,Permanent,2017-04-28,,,False
+E01404,John Z.,Female,30-39,Permanent,2015-06-11,,,False
+E01405,Mary A.,Female,40-49,Permanent,2014-05-09,2026-06-21,Resignation,False
+E01406,Rahul B.,Female,<30,Permanent,2019-08-31,2025-11-17,Transfer to other health body,False
+E01407,Priya C.,Female,40-49,Permanent,2019-02-15,,,False
+E01408,Grace D.,Female,30-39,Permanent,2014-01-22,,,False
+E01409,Ciaran E.,Female,30-39,Permanent,1986-03-06,2024-03-13,End of contract,False
+E01410,Mark F.,Male,30-39,Permanent,2023-07-06,,,False
+E01411,Grace G.,Male,40-49,Permanent,2013-09-19,,,False
+E01412,Aoife H.,Female,<30,Permanent,2005-02-03,2026-02-03,Resignation,False
+E01413,Tomasz I.,Female,30-39,Permanent,2018-04-10,,,False
+E01414,Priya J.,Male,<30,Permanent,2023-06-17,,,False
+E01415,Niamh K.,Female,50-59,Permanent,2013-06-08,2024-01-22,Transfer to other health body,False
+E01416,Ciaran L.,Female,40-49,Permanent,2023-08-24,,,False
+E01417,John M.,Female,40-49,Permanent,2016-05-05,,,False
+E01418,Grace N.,Female,40-49,Permanent,2017-08-15,,,False
+E01419,Sinead O.,Male,40-49,Permanent,2021-01-02,,,False
+E01420,Rahul P.,Female,40-49,Permanent,2017-06-03,,,False
+E01421,Rahul Q.,Female,50-59,Permanent,2014-04-09,2026-08-14,Resignation,False
+E01422,Patrick R.,Female,30-39,Permanent,2016-12-02,2025-11-06,End of contract,False
+E01423,Sarah S.,Female,60+,Permanent,2004-06-19,2024-02-03,Retirement,False
+E01424,Sean T.,Female,40-49,Permanent,2013-07-30,,,False
+E01425,Ciaran U.,Female,30-39,Permanent,2019-12-05,2025-01-15,Resignation,False
+E01426,Rahul V.,Male,40-49,Permanent,2001-08-07,2024-05-16,Resignation,False
+E01427,Rahul W.,Male,40-49,Permanent,2023-12-23,,,False
+E01428,John X.,Female,30-39,Permanent,2023-04-14,2024-11-12,Resignation,False
+E01429,Patrick Y.,Female,40-49,Permanent,2013-04-12,,,False
+E01430,Emma Z.,Male,40-49,Permanent,2020-09-02,,,False
+E01431,Niamh A.,Female,40-49,Permanent,2020-01-08,,,False
+E01432,David B.,Female,50-59,Permanent,2018-05-11,2025-07-23,Resignation,False
+E01433,Niamh C.,Male,50-59,Permanent,2023-04-11,,,False
+E01434,Sean D.,Female,30-39,Permanent,2017-01-21,,,False
+E01435,Sean E.,Female,40-49,Permanent,2014-12-03,,,False
+E01436,Emma F.,Female,40-49,Permanent,2017-08-31,2024-07-21,Resignation,False
+E01437,Sarah G.,Female,40-49,Permanent,2003-04-04,2024-01-25,Transfer to other health body,False
+E01438,Liam H.,Female,40-49,Permanent,2020-09-03,,,False
+E01439,John I.,Female,30-39,Permanent,2019-03-16,,,False
+E01440,Priya J.,Male,30-39,Permanent,2023-03-14,,,False
+E01441,John K.,Female,30-39,Permanent,2021-03-19,2025-07-17,Resignation,False
+E01442,Aoife L.,Female,50-59,Permanent,1993-04-17,2024-01-01,Resignation,False
+E01443,Sinead M.,Female,30-39,Permanent,2011-09-17,,,False
+E01444,Tomasz N.,Female,30-39,Permanent,2015-06-09,,,False
+E01445,Mark O.,Female,40-49,Permanent,2022-12-15,2025-03-04,Resignation,False
+E01446,Niamh P.,Female,30-39,Permanent,2020-01-27,,,False
+E01447,Emma Q.,Female,30-39,Permanent,2011-08-05,2024-05-04,Transfer to other health body,False
+E01448,Ana R.,Female,<30,Permanent,2022-01-14,,,False
+E01449,Grace S.,Male,<30,Permanent,2023-04-07,2026-04-27,Resignation,False
+E01450,Sean T.,Female,30-39,Permanent,2015-05-17,,,False
+E01451,David U.,Female,40-49,Permanent,2018-05-03,2026-04-24,Resignation,False
+E01452,Mark V.,Female,50-59,Permanent,2023-08-01,2024-04-20,Retirement,False
+E01453,John W.,Female,40-49,Permanent,2022-06-03,2024-06-25,End of contract,False
+E01454,Ciara X.,Female,<30,Permanent,2021-09-28,,,False
+E01455,Priya Y.,Female,<30,Permanent,2018-03-08,,,False
+E01456,John Z.,Female,40-49,Permanent,2019-10-19,,,False
+E01457,John A.,Male,30-39,Permanent,2016-09-21,,,False
+E01458,John B.,Female,50-59,Permanent,2019-09-08,2024-01-17,Resignation,False
+E01459,Mark C.,Female,30-39,Permanent,2022-05-20,,,False
+E01460,Mary D.,Male,60+,Permanent,2009-02-23,2026-09-12,Retirement,False
+E01461,David E.,Female,30-39,Permanent,2018-12-04,,,False
+E01462,Mark F.,Female,50-59,Permanent,2020-08-18,,,False
+E01463,Emma G.,Female,30-39,Permanent,2020-02-20,,,False
+E01464,Sinead H.,Female,40-49,Permanent,2021-10-21,,,False
+E01465,Mary I.,Female,40-49,Permanent,2020-03-07,2025-02-15,Resignation,False
+E01466,Liam J.,Female,50-59,Permanent,2020-12-18,,,False
+E01467,Conor K.,Female,<30,Permanent,2017-10-16,,,False
+E01468,Tomasz L.,Male,40-49,Permanent,2022-05-23,2026-08-09,Resignation,False
+E01469,Grace M.,Female,50-59,Permanent,2019-11-24,,,False
+E01470,Patrick N.,Female,40-49,Permanent,2020-04-10,,,False
+E01471,Liam O.,Female,60+,Permanent,2023-03-17,2026-03-27,Retirement,False
+E01472,Mary P.,Female,30-39,Permanent,2022-05-26,,,False
+E01473,John Q.,Female,30-39,Permanent,2022-06-19,,,False
+E01474,Priya R.,Female,30-39,Permanent,2023-10-13,2024-04-25,Resignation,False
+E01475,Tomasz S.,Female,40-49,Permanent,2010-12-30,,,False
+E01476,Mark T.,Female,50-59,Permanent,2023-02-12,,,False
+E01477,John U.,Female,30-39,Permanent,2002-05-18,,,False
+E01478,Emma V.,Female,50-59,Permanent,2012-09-02,,,False
+E01479,Liam W.,Female,50-59,Permanent,2022-03-04,,,False
+E01480,Mary X.,Female,50-59,Permanent,2012-03-25,2024-05-09,Resignation,False
+E01481,Priya Y.,Female,50-59,Permanent,2021-01-05,2024-02-05,Resignation,False
+E01482,Priya Z.,Female,30-39,Permanent,2023-02-25,,,False
+E01483,John A.,Female,40-49,Permanent,2022-09-19,,,False
+E01484,Mark B.,Female,30-39,Permanent,2020-09-09,,,False
+E01485,Tomasz C.,Female,40-49,Permanent,2019-09-01,,,False
+E01486,Niamh D.,Female,40-49,Permanent,2017-06-01,,,False
+E01487,David E.,Male,40-49,Permanent,2002-12-16,2024-09-18,Transfer to other health body,False
+E01488,Niamh F.,Female,30-39,Permanent,2023-09-04,,,False
+E01489,Sean G.,Female,40-49,Permanent,2017-04-20,,,False
+E01490,Tomasz H.,Female,30-39,Permanent,2023-10-30,,,False
+E01491,Mark I.,Female,40-49,Permanent,2015-08-10,,,False
+E01492,Liam J.,Female,60+,Permanent,2021-09-18,2024-06-25,Retirement,False
+E01493,Aoife K.,Female,40-49,Permanent,2022-07-01,2024-01-05,Resignation,False
+E01494,Sean L.,Female,<30,Permanent,2020-05-06,,,False
+E01495,Ciara M.,Female,40-49,Permanent,2019-10-07,2024-06-14,Resignation,False
+E01496,John N.,Female,30-39,Permanent,2022-07-19,,,False
+E01497,Sinead O.,Female,<30,Permanent,2006-07-08,,,False
+E01498,Sinead P.,Female,40-49,Permanent,2022-05-03,,,False
+E01499,Sarah Q.,Female,40-49,Permanent,2008-12-10,,,False
+E01500,Rahul R.,Female,50-59,Permanent,2017-05-18,2026-02-25,Retirement,False
+E01501,Mary S.,Female,40-49,Permanent,2022-03-07,,,False
+E01502,Rahul T.,Female,50-59,Permanent,2017-09-27,,,False
+E01503,Conor U.,Female,30-39,Permanent,2001-04-16,,,False
+E01504,Sinead V.,Male,50-59,Permanent,2016-08-14,2025-02-14,Retirement,False
+E01505,Emma W.,Female,50-59,Permanent,2022-01-18,2026-09-29,Retirement,False
+E01506,John X.,Female,50-59,Permanent,2023-06-07,,,False
+E01507,David Y.,Female,30-39,Permanent,2018-03-14,,,False
+E01508,Emma Z.,Female,30-39,Permanent,2004-04-26,,,False
+E01509,Ana A.,Female,40-49,Permanent,2014-09-28,,,False
+E01510,Ana B.,Male,30-39,Permanent,2018-05-24,,,False
+E01511,Ana C.,Female,<30,Permanent,2022-11-18,2025-02-07,Resignation,False
+E01512,Mary D.,Female,50-59,Permanent,2007-08-27,2024-01-29,Resignation,False
+E01513,Rahul E.,Male,<30,Permanent,2022-04-02,,,False
+E01514,Rahul F.,Female,30-39,Permanent,2021-09-23,2024-01-29,Resignation,False
+E01515,Grace G.,Female,30-39,Permanent,2016-11-03,2024-05-20,Resignation,False
+E01516,Ana H.,Female,30-39,Permanent,2022-06-04,2024-08-16,Transfer to other health body,False
+E01517,Rahul I.,Female,30-39,Permanent,2018-11-10,,,False
+E01518,David J.,Male,40-49,Permanent,1991-09-30,2024-12-10,Resignation,False
+E01519,Sean K.,Female,60+,Permanent,1990-09-13,2024-12-04,Retirement,False
+E01520,Ciaran L.,Male,30-39,Permanent,2000-02-08,,,False
+E01521,David M.,Female,30-39,Permanent,2021-11-03,2026-04-19,Resignation,False
+E01522,Ana N.,Male,50-59,Permanent,2020-08-24,,,False
+E01523,Rahul O.,Female,<30,Permanent,2016-12-26,2024-12-18,Resignation,False
+E01524,Patrick P.,Female,30-39,Permanent,2020-08-06,,,False
+E01525,Grace Q.,Female,30-39,Permanent,2021-10-12,,,False
+E01526,Aoife R.,Female,40-49,Permanent,2020-10-24,,,False
+E01527,David S.,Female,40-49,Permanent,2018-06-24,,,False
+E01528,Sean T.,Female,60+,Permanent,2013-04-30,2025-04-07,Retirement,False
+E01529,Conor U.,Female,30-39,Permanent,2017-01-24,,,False
+E01530,Sinead V.,Female,40-49,Permanent,2020-07-31,,,False
+E01531,Rahul W.,Female,<30,Permanent,2019-02-14,2025-08-04,Transfer to other health body,False
+E01532,Mark X.,Female,30-39,Permanent,2018-06-06,2026-01-02,End of contract,False
+E01533,Ciara Y.,Male,40-49,Permanent,2018-04-20,,,False
+E01534,Rahul Z.,Female,40-49,Permanent,2020-03-26,,,False
+E01535,Priya A.,Female,40-49,Permanent,2022-04-25,,,False
+E01536,John B.,Female,<30,Permanent,2023-08-17,2024-08-14,Resignation,False
+E01537,Liam C.,Male,40-49,Permanent,2014-09-17,,,False
+E01538,Tomasz D.,Female,60+,Permanent,2016-04-10,2024-07-08,Resignation,False
+E01539,Rahul E.,Female,30-39,Permanent,2018-01-12,2024-12-04,Resignation,False
+E01540,Niamh F.,Male,30-39,Permanent,2019-04-15,,,False
+E01541,Conor G.,Female,50-59,Permanent,2017-04-14,,,False
+E01542,Emma H.,Female,<30,Permanent,2005-05-17,,,False
+E01543,David I.,Female,30-39,Permanent,2011-08-05,,,False
+E01544,John J.,Male,30-39,Permanent,2019-07-29,,,False
+E01545,Grace K.,Female,50-59,Permanent,2016-11-27,,,False
+E01546,Niamh L.,Female,30-39,Permanent,2020-04-05,2026-04-17,Transfer to other health body,False
+E01547,Rahul M.,Female,60+,Permanent,2018-01-28,2024-11-07,Retirement,False
+E01548,Sean N.,Male,40-49,Permanent,2011-11-24,,,False
+E01549,John O.,Male,<30,Permanent,2023-11-07,,,False
+E01550,Patrick P.,Female,40-49,Permanent,2022-08-07,,,False
+E01551,Ciaran Q.,Female,40-49,Permanent,2020-04-19,2026-01-22,Resignation,False
+E01552,Emma R.,Female,40-49,Permanent,2023-06-13,2025-10-09,Resignation,False
+E01553,Sinead S.,Female,30-39,Permanent,1992-07-27,2024-03-06,Resignation,False
+E01554,Priya T.,Female,40-49,Permanent,2022-01-09,,,False
+E01555,Tomasz U.,Female,60+,Permanent,2020-05-20,2025-03-21,End of contract,False
+E01556,David V.,Female,40-49,Permanent,2019-02-10,2026-04-07,End of contract,False
+E01557,Tomasz W.,Female,50-59,Permanent,2020-09-06,2024-05-19,Resignation,False
+E01558,Grace X.,Female,50-59,Permanent,2023-09-14,,,False
+E01559,Grace Y.,Female,40-49,Permanent,1962-09-05,2024-12-25,Transfer to other health body,False
+E01560,Patrick Z.,Female,<30,Permanent,2020-05-13,,,False
+E01561,Aoife A.,Female,<30,Permanent,2017-05-09,,,False
+E01562,Liam B.,Female,40-49,Permanent,2015-08-21,,,False
+E01563,David C.,Male,40-49,Permanent,2013-01-20,,,False
+E01564,Mark D.,Male,50-59,Permanent,1992-06-18,2024-07-14,Retirement,False
+E01565,Mark E.,Female,40-49,Permanent,2014-05-23,2025-09-09,Resignation,False
+E01566,Mark F.,Female,50-59,Permanent,2023-10-01,,,False
+E01567,Sean G.,Male,40-49,Permanent,2023-01-20,,,False
+E01568,Mary H.,Female,50-59,Permanent,2003-11-02,2024-02-25,Transfer to other health body,False
+E01569,Liam I.,Female,40-49,Permanent,2015-10-23,,,False
+E01570,Sinead J.,Female,50-59,Permanent,2018-05-29,2025-02-27,Resignation,False
+E01571,Tomasz K.,Female,30-39,Permanent,2009-09-15,,,False
+E01572,John L.,Male,30-39,Permanent,2012-09-13,,,False
+E01573,David M.,Female,40-49,Permanent,2022-02-21,,,False
+E01574,Priya N.,Female,<30,Permanent,2023-01-04,,,False
+E01575,John O.,Female,<30,Permanent,2016-01-27,,,False
+E01576,Patrick P.,Female,60+,Permanent,2021-10-28,2026-10-06,Retirement,False
+E01577,David Q.,Male,30-39,Permanent,2014-06-23,,,False
+E01578,Mary R.,Male,30-39,Permanent,2020-06-12,,,False
+E01579,John S.,Male,50-59,Permanent,2021-02-02,,,False
+E01580,Emma T.,Female,60+,Permanent,2019-08-19,2024-02-20,Resignation,False
+E01581,Liam U.,Female,30-39,Permanent,2019-09-08,2024-09-27,End of contract,False
+E01582,Sean V.,Female,30-39,Permanent,2021-11-02,,,False
+E01583,Tomasz W.,Female,50-59,Permanent,2023-04-06,,,False
+E01584,Niamh X.,Female,50-59,Permanent,2020-12-12,,,False
+E01585,Grace Y.,Female,30-39,Permanent,2023-10-07,,,False
+E01586,Conor Z.,Female,30-39,Permanent,2014-11-26,,,False
+E01587,Liam A.,Female,40-49,Permanent,2019-03-14,,,False
+E01588,Emma B.,Female,50-59,Permanent,2020-01-21,,,False
+E01589,Ana C.,Female,30-39,Permanent,2015-10-06,,,False
+E01590,Niamh D.,Female,40-49,Permanent,2012-03-01,,,False
+E01591,Mark E.,Female,50-59,Permanent,2022-11-09,2025-07-21,Resignation,False
+E01592,Ana F.,Female,<30,Permanent,2021-05-09,,,False
+E01593,Emma G.,Female,50-59,Permanent,2022-12-15,2026-04-25,Resignation,False
+E01594,Conor H.,Male,40-49,Permanent,2001-02-19,2024-01-15,Transfer to other health body,False
+E01595,Patrick I.,Female,50-59,Permanent,2008-01-17,2024-03-27,Resignation,False
+E01596,Mark J.,Female,30-39,Permanent,2023-01-07,,,False
+E01597,Mary K.,Female,40-49,Permanent,2020-09-07,2026-08-24,End of contract,False
+E01598,Sarah L.,Female,40-49,Permanent,2023-08-24,2025-04-15,Transfer to other health body,False
+E01599,Patrick M.,Female,40-49,Permanent,2011-01-30,2024-08-25,End of contract,False
+E01600,Conor N.,Female,50-59,Permanent,2023-07-18,,,False
+E01601,Emma O.,Female,50-59,Permanent,2019-05-03,2025-07-19,End of contract,False
+E01602,Conor P.,Female,50-59,Permanent,2019-05-15,2025-06-12,Resignation,False
+E01603,Conor Q.,Female,<30,Permanent,2022-03-26,,,False
+E01604,Sinead R.,Female,50-59,Permanent,2019-08-17,,,False
+E01605,Liam S.,Female,40-49,Permanent,2023-05-12,,,False
+E01606,Aoife T.,Female,50-59,Permanent,2022-04-07,,,False
+E01607,Patrick U.,Male,40-49,Permanent,2023-08-16,2024-07-01,Resignation,False
+E01608,Ciaran V.,Female,30-39,Permanent,2020-07-11,,,False
+E01609,Mary W.,Male,40-49,Permanent,2021-01-31,,,False
+E01610,Sean X.,Female,<30,Permanent,2008-06-13,,,False
+E01611,Sarah Y.,Female,<30,Permanent,2023-05-19,2024-03-19,Resignation,False
+E01612,Tomasz Z.,Female,<30,Permanent,2021-09-30,2024-06-12,Resignation,False
+E01613,Priya A.,Female,30-39,Permanent,2023-06-15,,,False
+E01614,Conor B.,Female,50-59,Permanent,1994-06-27,2024-03-20,Retirement,False
+E01615,Mary C.,Female,40-49,Permanent,2005-03-18,2024-11-29,Resignation,False
+E01616,Emma D.,Female,50-59,Permanent,2011-09-12,2025-09-30,Retirement,False
+E01617,Sinead E.,Female,40-49,Permanent,2022-12-09,,,False
+E01618,John F.,Female,<30,Permanent,2022-03-29,,,False
+E01619,Liam G.,Male,30-39,Permanent,2016-08-08,,,False
+E01620,Aoife H.,Female,40-49,Permanent,1999-08-09,2024-01-05,Resignation,False
+E01621,Niamh I.,Female,40-49,Permanent,2017-02-13,,,False
+E01622,John J.,Male,30-39,Permanent,2021-05-13,,,False
+E01623,Emma K.,Female,40-49,Permanent,2023-08-24,2025-07-11,Resignation,False
+E01624,David L.,Female,40-49,Permanent,2020-05-21,,,False
+E01625,Mark M.,Female,30-39,Permanent,2023-05-30,,,False
+E01626,Sinead N.,Female,<30,Permanent,2005-04-01,,,False
+E01627,Ciara O.,Male,40-49,Permanent,2017-10-07,2024-04-02,Resignation,False
+E01628,Sarah P.,Female,<30,Permanent,2020-09-04,,,False
+E01629,Niamh Q.,Male,40-49,Permanent,2020-11-28,,,False
+E01630,Ciara R.,Male,30-39,Permanent,2023-05-11,2024-10-23,Transfer to other health body,False
+E01631,Tomasz S.,Male,40-49,Permanent,2019-05-22,,,False
+E01632,Sinead T.,Male,50-59,Permanent,2021-07-02,2025-09-19,Resignation,False
+E01633,Conor U.,Female,<30,Permanent,2020-01-04,2024-12-02,Resignation,False
+E01634,Sarah V.,Female,30-39,Permanent,2015-05-06,,,False
+E01635,Sinead W.,Female,30-39,Permanent,2011-05-22,,,False
+E01636,Sarah X.,Male,50-59,Permanent,2019-10-12,2025-04-12,Transfer to other health body,False
+E01637,Emma Y.,Female,30-39,Permanent,2021-07-29,,,False
+E01638,Ana Z.,Female,40-49,Permanent,2002-08-11,2025-01-17,Transfer to other health body,False
+E01639,Ciaran A.,Female,<30,Permanent,2019-06-01,,,False
+E01640,Tomasz B.,Female,40-49,Permanent,2021-06-29,2025-03-02,End of contract,False
+E01641,John C.,Female,60+,Permanent,1996-01-28,2024-04-23,Retirement,False
+E01642,Ciara D.,Female,<30,Permanent,2023-05-14,,,False
+E01643,Sinead E.,Female,40-49,Permanent,2022-07-28,2025-02-28,Career break,False
+E01644,Mary F.,Female,30-39,Permanent,2023-03-13,,,False
+E01645,Conor G.,Female,40-49,Permanent,2023-01-27,,,False
+E01646,Emma H.,Female,30-39,Permanent,2008-11-16,,,False
+E01647,Conor I.,Female,30-39,Permanent,2018-01-25,2026-05-17,Transfer to other health body,False
+E01648,Mark J.,Female,40-49,Permanent,2021-06-04,,,False
+E01649,Aoife K.,Female,30-39,Permanent,2022-12-01,,,False
+E01650,Tomasz L.,Female,30-39,Permanent,2018-09-01,2025-07-20,End of contract,False
+E01651,John M.,Female,<30,Permanent,2019-10-18,,,False
+E01652,Priya N.,Female,30-39,Permanent,2022-08-21,,,False
+E01653,Emma O.,Female,40-49,Permanent,2011-11-14,2024-06-07,Resignation,False
+E01654,Tomasz P.,Female,40-49,Permanent,2014-06-14,,,False
+E01655,Mary Q.,Male,30-39,Permanent,2022-10-26,,,False
+E01656,Rahul R.,Female,50-59,Permanent,2019-06-18,,,False
+E01657,Rahul S.,Female,30-39,Permanent,2021-11-18,,,False
+E01658,Grace T.,Female,30-39,Permanent,2016-04-04,,,False
+E01659,Aoife U.,Female,60+,Permanent,2016-06-08,2024-01-25,Retirement,False
+E01660,Niamh V.,Female,30-39,Permanent,2021-10-06,2024-01-15,Resignation,False
+E01661,Ciaran W.,Male,50-59,Permanent,2013-07-04,,,False
+E01662,Liam X.,Female,40-49,Permanent,2011-12-30,,,False
+E01663,David Y.,Female,30-39,Permanent,2020-08-23,2024-11-15,Transfer to other health body,False
+E01664,David Z.,Female,<30,Permanent,2022-07-09,,,False
+E01665,Rahul A.,Male,60+,Permanent,2019-03-18,2024-05-17,Retirement,False
+E01666,John B.,Female,40-49,Permanent,2017-11-30,,,False
+E01667,Emma C.,Female,30-39,Permanent,2015-10-15,2026-05-20,Resignation,False
+E01668,Priya D.,Male,<30,Permanent,2019-07-07,,,False
+E01669,Mary E.,Male,40-49,Permanent,2019-10-03,,,False
+E01670,Emma F.,Female,<30,Permanent,2021-01-15,,,False
+E01671,Sean G.,Female,30-39,Permanent,2018-09-24,2024-04-02,Transfer to other health body,False
+E01672,Mary H.,Male,30-39,Permanent,2017-02-10,2024-02-06,Resignation,False
+E01673,David I.,Female,<30,Permanent,2018-11-01,,,False
+E01674,Ana J.,Female,60+,Permanent,2017-12-07,2024-10-11,End of contract,False
+E01675,Ciaran K.,Female,60+,Permanent,2005-12-24,2024-05-25,Retirement,False
+E01676,Ciaran L.,Female,40-49,Permanent,2018-05-11,,,False
+E01677,Sinead M.,Female,30-39,Permanent,2023-11-04,2025-12-23,End of contract,False
+E01678,Niamh N.,Female,60+,Permanent,2021-04-10,2025-09-13,Retirement,False
+E01679,Ana O.,Female,<30,Permanent,1994-04-10,,,False
+E01680,John P.,Female,30-39,Permanent,2017-12-05,,,False
+E01681,Ciaran Q.,Male,<30,Permanent,2021-03-31,,,False
+E01682,John R.,Female,40-49,Permanent,2003-08-20,2024-07-26,Transfer to other health body,False
+E01683,David S.,Female,40-49,Permanent,2014-09-16,,,False
+E01684,Liam T.,Female,<30,Permanent,2007-01-06,,,False
+E01685,Mark U.,Female,40-49,Permanent,2023-06-05,,,False
+E01686,Mark V.,Female,40-49,Permanent,2022-02-16,,,False
+E01687,Ciaran W.,Female,30-39,Permanent,2014-10-28,2026-06-10,Resignation,False
+E01688,Liam X.,Female,<30,Permanent,2023-03-05,2024-07-04,Resignation,False
+E01689,David Y.,Male,30-39,Permanent,2005-02-04,,,False
+E01690,Ciara Z.,Female,40-49,Permanent,2014-04-26,,,False
+E01691,Ciara A.,Female,30-39,Permanent,2021-11-13,2026-05-21,Dismissal,False
+E01692,Tomasz B.,Female,40-49,Permanent,2017-09-24,2025-06-13,Resignation,False
+E01693,Tomasz C.,Female,40-49,Permanent,2022-05-16,,,False
+E01694,Mark D.,Male,<30,Permanent,2003-10-04,,,False
+E01695,Mark E.,Male,30-39,Permanent,2011-09-04,2025-03-27,End of contract,False
+E01696,Conor F.,Female,<30,Permanent,2017-01-03,,,False
+E01697,Patrick G.,Female,40-49,Permanent,2003-08-06,,,False
+E01698,Grace H.,Female,40-49,Permanent,2021-12-30,,,False
+E01699,Ciaran I.,Female,<30,Permanent,2023-11-01,2026-02-02,Resignation,False
+E01700,Niamh J.,Female,30-39,Permanent,2012-11-10,,,False
+E01701,Sean K.,Female,60+,Permanent,2018-08-23,2026-07-12,Retirement,False
+E01702,Ciara L.,Female,60+,Permanent,2023-01-31,2024-12-23,Retirement,False
+E01703,Emma M.,Female,30-39,Permanent,2017-02-12,,,False
+E01704,Grace N.,Female,30-39,Permanent,2018-09-26,2024-07-23,End of contract,False
+E01705,Ciaran O.,Female,<30,Permanent,2023-04-21,2025-03-02,End of contract,False
+E01706,Priya P.,Male,30-39,Permanent,2004-11-19,,,False
+E01707,Priya Q.,Female,30-39,Permanent,2021-09-05,,,False
+E01708,Mark R.,Female,30-39,Permanent,2022-11-16,,,False
+E01709,John S.,Female,<30,Permanent,2015-01-29,,,False
+E01710,Sarah T.,Female,40-49,Permanent,2013-09-18,2025-06-22,Transfer to other health body,False
+E01711,Emma U.,Male,30-39,Permanent,2020-10-25,2024-06-12,Resignation,False
+E01712,Sarah V.,Female,60+,Permanent,2018-10-14,2024-02-02,Dismissal,False
+E01713,Niamh W.,Female,60+,Permanent,2015-05-14,2024-08-14,Resignation,False
+E01714,Sinead X.,Female,50-59,Permanent,2023-11-08,,,False
+E01715,Tomasz Y.,Male,40-49,Permanent,2018-11-06,,,False
+E01716,Liam Z.,Female,<30,Permanent,2012-04-27,,,False
+E01717,Sean A.,Male,40-49,Permanent,2008-03-16,,,False
+E01718,Niamh B.,Female,30-39,Permanent,2013-07-28,2025-02-21,Resignation,False
+E01719,Liam C.,Female,40-49,Permanent,2012-10-22,2025-05-23,Career break,False
+E01720,Sean D.,Female,30-39,Permanent,2023-02-27,,,False
+E01721,Emma E.,Female,30-39,Permanent,2019-11-20,,,False
+E01722,Grace F.,Male,30-39,Permanent,2021-04-29,2024-01-31,Resignation,False
+E01723,Grace G.,Male,<30,Permanent,1983-11-29,2024-10-26,Resignation,False
+E01724,Conor H.,Female,30-39,Permanent,2023-09-19,2025-06-14,End of contract,False
+E01725,Grace I.,Male,40-49,Permanent,2005-08-24,2024-09-28,End of contract,False
+E01726,Aoife J.,Male,50-59,Permanent,2016-09-07,,,False
+E01727,Sarah K.,Male,30-39,Permanent,2011-01-15,,,False
+E01728,Rahul L.,Female,30-39,Permanent,2012-07-13,2025-09-22,Resignation,False
+E01729,Rahul M.,Female,40-49,Permanent,2021-07-23,,,False
+E01730,Priya N.,Female,50-59,Permanent,2023-02-23,,,False
+E01731,Mark O.,Male,50-59,Permanent,2023-12-14,,,False
+E01732,Sarah P.,Female,<30,Permanent,2023-05-01,,,False
+E01733,Sarah Q.,Female,30-39,Permanent,2023-07-27,2025-10-13,Resignation,False
+E01734,Mary R.,Female,30-39,Permanent,2010-07-01,2024-08-04,Career break,False
+E01735,David S.,Female,40-49,Permanent,2023-07-20,,,False
+E01736,Liam T.,Male,40-49,Permanent,2021-09-18,,,False
+E01737,Tomasz U.,Female,30-39,Permanent,2014-09-05,2024-01-29,Resignation,False
+E01738,Grace V.,Female,40-49,Permanent,2017-07-30,2025-08-12,End of contract,False
+E01739,John W.,Female,40-49,Permanent,2023-06-19,2025-02-19,Resignation,False
+E01740,Ana X.,Male,30-39,Permanent,2021-10-21,,,False
+E01741,David Y.,Male,50-59,Permanent,2021-05-13,,,False
+E01742,Rahul Z.,Female,50-59,Permanent,2017-05-02,2026-04-25,Resignation,False
+E01743,Rahul A.,Female,30-39,Permanent,2021-11-22,,,False
+E01744,Liam B.,Female,40-49,Permanent,2021-08-02,,,False
+E01745,Emma C.,Male,30-39,Permanent,2018-04-18,,,False
+E01746,Liam D.,Female,50-59,Permanent,2015-01-11,,,False
+E01747,Emma E.,Female,40-49,Permanent,2018-04-11,,,False
+E01748,Niamh F.,Female,30-39,Permanent,2011-01-16,2026-04-22,Resignation,False
+E01749,Mark G.,Female,40-49,Permanent,2018-11-29,2024-05-24,Resignation,False
+E01750,Conor H.,Female,30-39,Permanent,2016-12-16,,,False
+E01751,Mark I.,Female,50-59,Permanent,2020-11-03,,,False
+E01752,Conor J.,Female,30-39,Permanent,2020-08-28,,,False
+E01753,Priya K.,Female,30-39,Permanent,2023-07-16,,,False
+E01754,Mark L.,Female,30-39,Permanent,2023-01-19,2024-04-22,Resignation,False
+E01755,Ciaran M.,Female,30-39,Permanent,2014-02-02,,,False
+E01756,Ana N.,Female,30-39,Permanent,2022-10-19,2024-05-30,Resignation,False
+E01757,Sean O.,Female,30-39,Permanent,2023-03-09,,,False
+E01758,Ana P.,Female,30-39,Permanent,2023-11-26,,,False
+E01759,Sinead Q.,Female,50-59,Permanent,2022-12-16,,,False
+E01760,Grace R.,Female,30-39,Permanent,2017-08-21,2025-09-09,Transfer to other health body,False
+E01761,Niamh S.,Female,40-49,Permanent,2023-04-18,,,False
+E01762,John T.,Male,40-49,Permanent,2019-03-20,,,False
+E01763,Patrick U.,Female,40-49,Permanent,2023-08-19,,,False
+E01764,Patrick V.,Female,30-39,Permanent,2004-03-10,2026-08-05,Resignation,False
+E01765,Sarah W.,Male,40-49,Permanent,2022-05-25,2024-03-05,Resignation,False
+E01766,Liam X.,Male,40-49,Permanent,2020-02-07,,,False
+E01767,John Y.,Male,50-59,Permanent,2018-07-02,2026-06-01,Resignation,False
+E01768,Conor Z.,Male,40-49,Permanent,2015-01-09,2026-10-01,Transfer to other health body,False
+E01769,Ciaran A.,Female,40-49,Permanent,2020-12-23,2024-12-02,Resignation,False
+E01770,Tomasz B.,Female,30-39,Permanent,2020-04-27,,,False
+E01771,Aoife C.,Female,40-49,Permanent,2023-11-25,,,False
+E01772,Liam D.,Female,50-59,Permanent,2022-03-01,,,False
+E01773,Ana E.,Female,40-49,Permanent,2022-01-31,,,False
+E01774,Aoife F.,Male,30-39,Permanent,2011-05-09,,,False
+E01775,Mary G.,Male,40-49,Permanent,2023-01-22,2024-08-27,Resignation,False
+E01776,Aoife H.,Male,30-39,Permanent,1996-12-25,2026-09-19,Resignation,False
+E01777,Ciaran I.,Female,<30,Permanent,2022-10-28,,,False
+E01778,Liam J.,Female,40-49,Permanent,2019-06-01,,,False
+E01779,Ciaran K.,Female,40-49,Permanent,2022-08-06,,,False
+E01780,Conor L.,Female,<30,Permanent,2016-07-31,,,False
+E01781,Ciara M.,Female,50-59,Permanent,2010-01-28,2024-02-19,Career break,False
+E01782,Sarah N.,Male,30-39,Permanent,2019-04-17,,,False
+E01783,Sarah O.,Male,50-59,Permanent,1994-12-21,2024-03-01,Transfer to other health body,False
+E01784,Priya P.,Female,<30,Permanent,2022-11-06,,,False
+E01785,David Q.,Male,30-39,Permanent,2021-09-20,,,False
+E01786,Priya R.,Female,50-59,Permanent,2010-01-10,2024-05-29,Transfer to other health body,False
+E01787,Sinead S.,Female,50-59,Permanent,2022-03-17,2025-05-02,Resignation,False
+E01788,Niamh T.,Male,<30,Permanent,2023-05-04,,,False
+E01789,Niamh U.,Female,50-59,Permanent,2011-09-30,2025-10-17,Resignation,False
+E01790,Tomasz V.,Female,40-49,Permanent,2009-08-23,2024-10-21,Resignation,False
+E01791,Emma W.,Female,50-59,Permanent,2010-09-07,2024-04-24,Dismissal,False
+E01792,Mary X.,Female,40-49,Permanent,2021-07-26,,,False
+E01793,Sean Y.,Female,30-39,Permanent,2017-11-11,,,False
+E01794,Sean Z.,Female,40-49,Permanent,2020-01-25,,,False
+E01795,David A.,Female,40-49,Permanent,2023-09-13,2024-07-09,Resignation,False
+E01796,Rahul B.,Male,50-59,Permanent,2020-01-26,2024-07-24,Retirement,False
+E01797,Emma C.,Female,40-49,Permanent,2018-08-23,,,False
+E01798,Rahul D.,Female,60+,Permanent,2018-12-16,2024-03-12,Retirement,False
+E01799,Priya E.,Male,40-49,Permanent,2010-11-04,2025-12-02,Resignation,False
+E01800,Sinead F.,Female,<30,Permanent,2023-12-11,,,False
+E01801,Sean G.,Female,50-59,Permanent,2005-12-22,2024-03-13,Transfer to other health body,False
+E01802,Sinead H.,Female,60+,Permanent,2022-04-20,2024-12-24,Retirement,False
+E01803,Grace I.,Female,40-49,Permanent,2022-06-03,,,False
+E01804,Niamh J.,Female,40-49,Permanent,2002-08-24,2024-12-15,Resignation,False
+E01805,Mark K.,Female,50-59,Permanent,2010-10-03,2025-02-26,Career break,False
+E01806,Emma L.,Female,<30,Permanent,2019-09-01,2025-07-02,Resignation,False
+E01807,Tomasz M.,Female,<30,Permanent,2020-07-15,,,False
+E01808,Mary N.,Female,<30,Permanent,2020-11-02,2025-02-05,End of contract,False
+E01809,Sinead O.,Female,40-49,Permanent,2023-08-17,,,False
+E01810,John P.,Female,40-49,Permanent,2019-01-05,2024-07-10,Resignation,False
+E01811,Ana Q.,Female,30-39,Permanent,2007-10-24,2026-08-13,Resignation,False
+E01812,Sinead R.,Female,40-49,Permanent,2015-05-27,,,False
+E01813,Grace S.,Female,40-49,Permanent,2023-07-14,,,False
+E01814,Emma T.,Female,30-39,Permanent,2023-03-20,,,False
+E01815,Patrick U.,Female,<30,Permanent,2008-04-13,,,False
+E01816,Grace V.,Male,<30,Permanent,2023-04-13,,,False
+E01817,Ciara W.,Female,40-49,Permanent,2018-05-01,,,False
+E01818,Aoife X.,Female,30-39,Permanent,2019-11-08,,,False
+E01819,Liam Y.,Male,40-49,Permanent,2022-08-29,,,False
+E01820,Sarah Z.,Female,30-39,Permanent,2023-12-24,,,False
+E01821,David A.,Female,30-39,Permanent,2019-03-22,2024-06-15,Resignation,False
+E01822,Ana B.,Male,<30,Permanent,2017-07-12,,,False
+E01823,Patrick C.,Female,30-39,Permanent,2020-06-28,,,False
+E01824,Conor D.,Female,30-39,Permanent,2022-02-18,,,False
+E01825,Priya E.,Female,30-39,Permanent,2023-12-31,,,False
+E01826,Ciaran F.,Male,<30,Permanent,2024-01-01,,,False
+E01827,Niamh G.,Female,30-39,Permanent,2024-01-29,,,False
+E01828,Grace H.,Female,60+,Permanent,2024-01-22,2024-02-04,Retirement,False
+E01829,Niamh I.,Female,50-59,Permanent,2024-01-29,2025-09-16,Retirement,False
+E01830,Conor J.,Female,30-39,Permanent,2024-01-27,,,False
+E01831,Sean K.,Female,<30,Permanent,2024-01-09,,,False
+E01832,Rahul L.,Female,<30,Permanent,2023-12-04,,,False
+E01833,Aoife M.,Male,<30,Permanent,2024-01-20,,,False
+E01834,John N.,Female,<30,Permanent,2024-01-01,,,False
+E01835,Patrick O.,Male,30-39,Permanent,2023-12-04,,,False
+E01836,Conor P.,Female,30-39,Permanent,2023-12-12,,,False
+E01837,Rahul Q.,Female,30-39,Permanent,2023-12-18,,,False
+E01838,Mark R.,Female,<30,Permanent,2023-10-29,,,False
+E01839,Mary S.,Female,30-39,Permanent,2023-11-14,,,False
+E01840,Sarah T.,Female,30-39,Permanent,2023-12-31,,,False
+E01841,John U.,Male,30-39,Permanent,2024-01-07,2025-12-15,Resignation,False
+E01842,Liam V.,Female,<30,Permanent,2023-12-01,,,False
+E01843,Mary W.,Female,60+,Permanent,2024-01-03,2025-11-05,Retirement,False
+E01844,Patrick X.,Female,<30,Permanent,2023-11-13,,,False
+E01845,Sinead Y.,Female,<30,Temporary,2023-11-26,2025-04-06,Resignation,False
+E01846,Patrick Z.,Female,40-49,Permanent,2024-01-14,,,False
+E01847,Sarah A.,Female,30-39,Permanent,2024-01-19,,,False
+E01848,Mark B.,Female,30-39,Permanent,2023-11-27,,,False
+E01849,John C.,Female,<30,Permanent,2024-01-23,,,False
+E01850,Aoife D.,Male,<30,Permanent,2024-01-25,2026-05-29,Resignation,False
+E01851,John E.,Female,30-39,Permanent,2024-01-12,2024-02-24,Resignation,False
+E01852,Niamh F.,Female,<30,Permanent,2024-01-12,,,False
+E01853,Emma G.,Female,30-39,Permanent,2024-01-02,2024-11-11,Resignation,False
+E01854,Conor H.,Female,30-39,Permanent,2024-01-22,2026-06-21,Resignation,False
+E01855,Conor I.,Female,40-49,Permanent,2023-12-01,,,False
+E01856,Ciaran J.,Female,<30,Permanent,2024-01-17,,,False
+E01857,Mary K.,Male,30-39,Temporary,2023-12-18,,,False
+E01858,Rahul L.,Male,<30,Permanent,2024-01-31,2024-09-14,Resignation,False
+E01859,Ciaran M.,Female,<30,Permanent,2024-01-25,,,False
+E01860,Sean N.,Female,60+,Permanent,2023-12-10,2024-07-26,Retirement,False
+E01861,John O.,Female,30-39,Permanent,2024-01-18,,,False
+E01862,Sarah P.,Female,<30,Temporary,2024-01-27,2026-01-23,Resignation,False
+E01863,Priya Q.,Female,30-39,Permanent,2023-12-23,2024-04-08,Resignation,False
+E01864,Ana R.,Female,30-39,Permanent,2023-12-30,,,False
+E01865,Niamh S.,Female,30-39,Permanent,2024-01-08,2026-05-27,Resignation,False
+E01866,Mary T.,Female,30-39,Permanent,2023-11-29,,,False
+E01867,David U.,Female,<30,Permanent,2024-01-07,2024-03-03,Transfer to other health body,False
+E01868,Patrick V.,Female,30-39,Permanent,2023-11-22,2026-06-04,Resignation,False
+E01869,Tomasz W.,Female,30-39,Temporary,2024-01-11,,,False
+E01870,Ciaran X.,Female,30-39,Permanent,2024-01-10,2025-09-05,End of contract,False
+E01871,Ciara Y.,Female,<30,Permanent,2023-12-05,2026-02-24,Resignation,False
+E01872,Sinead Z.,Female,40-49,Temporary,2024-01-16,2024-08-21,End of contract,True
+E01873,Mary A.,Female,50-59,Temporary,2024-01-20,2024-10-16,End of contract,True
+E01874,Grace B.,Female,30-39,Temporary,2024-01-20,2025-05-03,End of contract,True
+E01875,Liam C.,Female,30-39,Temporary,2024-01-04,,,True
+E01876,Patrick D.,Male,40-49,Temporary,2024-01-07,2024-05-23,End of contract,True
+E01877,Rahul E.,Female,30-39,Temporary,2024-01-30,2024-08-04,End of contract,True
+E01878,Tomasz F.,Female,<30,Temporary,2024-02-25,2025-12-31,End of contract,False
+E01879,Conor G.,Female,40-49,Permanent,2024-02-19,2024-06-19,Resignation,False
+E01880,Grace H.,Female,60+,Permanent,2024-02-17,2024-12-05,Retirement,False
+E01881,Sean I.,Female,<30,Permanent,2024-02-14,,,False
+E01882,John J.,Female,<30,Permanent,2024-02-21,,,False
+E01883,John K.,Female,30-39,Permanent,2024-02-28,,,False
+E01884,Priya L.,Female,<30,Permanent,2024-02-05,2025-06-19,Resignation,False
+E01885,Niamh M.,Female,<30,Temporary,2024-02-27,2024-03-11,Resignation,False
+E01886,Grace N.,Female,<30,Permanent,2024-02-03,,,False
+E01887,Priya O.,Female,<30,Permanent,2024-02-18,,,False
+E01888,Ciaran P.,Female,<30,Permanent,2024-02-01,,,False
+E01889,Conor Q.,Female,30-39,Temporary,2024-02-20,,,False
+E01890,Liam R.,Female,50-59,Permanent,2024-02-01,,,False
+E01891,Patrick S.,Male,30-39,Permanent,2024-02-01,,,False
+E01892,Mary T.,Female,30-39,Permanent,2024-02-14,2026-01-23,Resignation,False
+E01893,Mark U.,Female,30-39,Permanent,2024-02-07,,,False
+E01894,Priya V.,Female,30-39,Permanent,2024-02-01,,,False
+E01895,Mary W.,Female,30-39,Temporary,2024-02-02,,,False
+E01896,Ciara X.,Female,<30,Permanent,2024-02-13,,,False
+E01897,Mark Y.,Female,<30,Permanent,2024-02-07,,,False
+E01898,Ciaran Z.,Female,30-39,Permanent,2024-02-29,,,False
+E01899,Ciara A.,Female,40-49,Temporary,2024-02-01,2025-09-12,End of contract,True
+E01900,Grace B.,Female,50-59,Temporary,2024-02-23,2024-10-06,End of contract,True
+E01901,Priya C.,Female,<30,Permanent,2024-03-18,2025-06-10,Death in service,False
+E01902,Niamh D.,Male,60+,Permanent,2024-03-09,2024-07-31,Retirement,False
+E01903,Mark E.,Female,30-39,Permanent,2024-03-31,,,False
+E01904,Ciaran F.,Female,<30,Permanent,2024-03-17,2026-04-17,End of contract,False
+E01905,Emma G.,Male,50-59,Permanent,2024-03-29,2024-07-09,Resignation,False
+E01906,Patrick H.,Female,30-39,Permanent,2024-03-24,2025-01-31,Resignation,False
+E01907,Conor I.,Male,30-39,Permanent,2024-03-29,,,False
+E01908,Niamh J.,Female,50-59,Temporary,2024-03-08,2025-10-02,Retirement,False
+E01909,Conor K.,Male,60+,Permanent,2024-03-25,2026-08-14,Retirement,False
+E01910,Conor L.,Female,<30,Permanent,2024-03-02,,,False
+E01911,Sinead M.,Female,<30,Permanent,2024-03-03,2024-12-20,Resignation,False
+E01912,David N.,Female,<30,Permanent,2024-03-21,,,False
+E01913,John O.,Female,<30,Permanent,2024-03-09,,,False
+E01914,Sean P.,Female,30-39,Permanent,2024-03-15,2024-07-07,Career break,False
+E01915,John Q.,Male,30-39,Temporary,2024-03-19,2025-09-06,Resignation,False
+E01916,Mark R.,Female,30-39,Permanent,2024-03-30,,,False
+E01917,Sean S.,Female,30-39,Permanent,2024-03-11,,,False
+E01918,Ana T.,Female,<30,Permanent,2024-03-03,2025-05-09,End of contract,False
+E01919,Priya U.,Female,<30,Permanent,2024-03-12,,,False
+E01920,Emma V.,Male,40-49,Temporary,2024-03-22,2026-03-01,Resignation,False
+E01921,Conor W.,Female,40-49,Permanent,2024-03-17,,,False
+E01922,Sinead X.,Female,<30,Permanent,2024-04-07,2025-03-12,Resignation,False
+E01923,Aoife Y.,Female,30-39,Permanent,2024-04-10,2024-10-18,Resignation,False
+E01924,Emma Z.,Female,40-49,Permanent,2024-04-01,,,False
+E01925,Niamh A.,Female,<30,Permanent,2024-04-12,,,False
+E01926,Ciaran B.,Male,30-39,Permanent,2024-04-12,,,False
+E01927,Sinead C.,Female,30-39,Permanent,2024-04-27,2024-09-17,Transfer to other health body,False
+E01928,Sarah D.,Male,<30,Permanent,2024-04-16,,,False
+E01929,Priya E.,Female,30-39,Permanent,2024-04-17,,,False
+E01930,Sean F.,Female,<30,Permanent,2024-04-21,,,False
+E01931,Sinead G.,Female,40-49,Permanent,2024-04-20,,,False
+E01932,David H.,Female,30-39,Permanent,2024-04-17,,,False
+E01933,Niamh I.,Female,<30,Permanent,2024-04-01,,,False
+E01934,Ciara J.,Female,60+,Permanent,2024-04-13,2026-02-17,Retirement,False
+E01935,Sinead K.,Female,30-39,Permanent,2024-04-05,,,False
+E01936,Niamh L.,Female,<30,Permanent,2024-04-04,,,False
+E01937,Niamh M.,Female,<30,Temporary,2024-04-08,,,False
+E01938,John N.,Female,30-39,Permanent,2024-04-14,,,False
+E01939,Ciaran O.,Female,<30,Permanent,2024-04-15,,,False
+E01940,Aoife P.,Female,<30,Permanent,2024-04-15,,,False
+E01941,Conor Q.,Female,30-39,Permanent,2024-04-28,,,False
+E01942,Emma R.,Female,30-39,Permanent,2024-04-26,,,False
+E01943,Ciara S.,Male,40-49,Permanent,2024-04-20,,,False
+E01944,Priya T.,Male,40-49,Permanent,2024-04-26,2026-08-13,Resignation,False
+E01945,David U.,Female,30-39,Temporary,2024-05-15,,,False
+E01946,Liam V.,Female,30-39,Permanent,2024-05-30,,,False
+E01947,Ciara W.,Female,<30,Temporary,2024-05-01,2024-07-20,Resignation,False
+E01948,Sean X.,Female,30-39,Permanent,2024-05-09,2026-09-17,Resignation,False
+E01949,Ana Y.,Male,30-39,Permanent,2024-05-31,,,False
+E01950,Niamh Z.,Female,<30,Permanent,2024-05-05,,,False
+E01951,Conor A.,Female,40-49,Temporary,2024-05-20,2025-11-02,Resignation,False
+E01952,Conor B.,Male,30-39,Permanent,2024-05-25,2024-06-08,End of contract,False
+E01953,Aoife C.,Female,60+,Permanent,2024-05-03,2026-04-23,Retirement,False
+E01954,Grace D.,Female,30-39,Permanent,2024-05-31,,,False
+E01955,Tomasz E.,Female,<30,Permanent,2024-05-24,2025-03-20,Resignation,False
+E01956,Ciara F.,Male,<30,Permanent,2024-05-18,,,False
+E01957,Ciara G.,Female,40-49,Permanent,2024-05-24,,,False
+E01958,Sean H.,Female,30-39,Temporary,2024-05-19,2025-05-08,Resignation,False
+E01959,Liam I.,Female,<30,Permanent,2024-06-21,,,False
+E01960,Ciaran J.,Female,30-39,Permanent,2024-06-07,,,False
+E01961,Patrick K.,Female,<30,Permanent,2024-06-06,2025-08-02,End of contract,False
+E01962,Liam L.,Female,30-39,Permanent,2024-06-10,,,False
+E01963,Ciara M.,Female,30-39,Permanent,2024-06-14,,,False
+E01964,John N.,Female,<30,Temporary,2024-06-29,,,False
+E01965,Tomasz O.,Female,30-39,Permanent,2024-06-14,2025-12-01,End of contract,False
+E01966,Mark P.,Female,40-49,Permanent,2024-06-02,,,False
+E01967,Emma Q.,Female,<30,Permanent,2024-06-26,,,False
+E01968,Tomasz R.,Female,30-39,Permanent,2024-06-25,,,False
+E01969,Ana S.,Female,40-49,Permanent,2024-06-13,2025-05-21,End of contract,False
+E01970,Mary T.,Female,30-39,Permanent,2024-06-23,,,False
+E01971,Emma U.,Female,<30,Permanent,2024-06-14,,,False
+E01972,Conor V.,Female,30-39,Temporary,2024-06-18,,,False
+E01973,Sinead W.,Female,30-39,Temporary,2024-06-05,2025-05-20,End of contract,True
+E01974,Liam X.,Female,30-39,Temporary,2024-06-16,2025-08-20,End of contract,True
+E01975,Emma Y.,Male,40-49,Temporary,2024-06-02,2024-10-15,End of contract,True
+E01976,Conor Z.,Female,40-49,Temporary,2024-06-26,,,True
+E01977,Aoife A.,Male,30-39,Permanent,2024-07-24,2026-07-16,Resignation,False
+E01978,Niamh B.,Male,<30,Permanent,2024-07-13,,,False
+E01979,Rahul C.,Female,<30,Permanent,2024-07-30,,,False
+E01980,Liam D.,Female,<30,Permanent,2024-07-16,,,False
+E01981,Priya E.,Female,<30,Permanent,2024-07-16,2026-05-30,Resignation,False
+E01982,Grace F.,Female,<30,Permanent,2024-07-23,,,False
+E01983,Patrick G.,Male,30-39,Temporary,2024-07-31,2026-09-15,Resignation,False
+E01984,Sarah H.,Female,30-39,Permanent,2024-07-04,,,False
+E01985,Sarah I.,Female,<30,Permanent,2024-07-19,,,False
+E01986,Ciaran J.,Female,40-49,Permanent,2024-07-13,2026-03-31,Transfer to other health body,False
+E01987,Ana K.,Female,<30,Permanent,2024-07-07,,,False
+E01988,Grace L.,Female,30-39,Temporary,2024-07-03,2026-05-21,Resignation,False
+E01989,Sarah M.,Female,<30,Permanent,2024-07-11,,,False
+E01990,Priya N.,Female,40-49,Permanent,2024-07-23,2026-06-20,Transfer to other health body,False
+E01991,David O.,Female,30-39,Permanent,2024-07-10,,,False
+E01992,Emma P.,Female,40-49,Permanent,2024-07-02,2026-02-22,Resignation,False
+E01993,Emma Q.,Female,30-39,Permanent,2024-07-15,2026-06-27,Career break,False
+E01994,Aoife R.,Female,40-49,Permanent,2024-07-08,,,False
+E01995,Sinead S.,Male,30-39,Temporary,2024-07-22,2025-05-07,Resignation,False
+E01996,Ciara T.,Male,<30,Permanent,2024-07-19,,,False
+E01997,Ciaran U.,Female,<30,Permanent,2024-07-15,,,False
+E01998,Sarah V.,Female,30-39,Permanent,2024-07-01,2025-01-31,Resignation,False
+E01999,Patrick W.,Female,50-59,Permanent,2024-07-03,2025-03-04,End of contract,False
+E02000,Priya X.,Female,40-49,Permanent,2024-07-19,,,False
+E02001,John Y.,Female,<30,Temporary,2024-07-22,,,False
+E02002,David Z.,Male,<30,Permanent,2024-07-25,,,False
+E02003,Aoife A.,Male,40-49,Temporary,2024-07-20,,,False
+E02004,Emma B.,Female,30-39,Permanent,2024-07-08,,,False
+E02005,David C.,Male,<30,Permanent,2024-07-30,,,False
+E02006,Patrick D.,Female,30-39,Permanent,2024-07-29,2025-02-25,Resignation,False
+E02007,Aoife E.,Female,30-39,Permanent,2024-07-24,2025-01-12,Resignation,False
+E02008,Tomasz F.,Female,<30,Temporary,2024-07-14,2025-12-11,Resignation,False
+E02009,David G.,Male,30-39,Temporary,2024-07-11,2025-01-12,Resignation,False
+E02010,Priya H.,Female,<30,Permanent,2024-07-19,,,False
+E02011,Sean I.,Female,30-39,Permanent,2024-07-18,,,False
+E02012,Liam J.,Female,<30,Permanent,2024-08-23,2025-06-11,Resignation,False
+E02013,Liam K.,Female,<30,Permanent,2024-08-10,,,False
+E02014,Ciaran L.,Male,<30,Permanent,2024-08-21,,,False
+E02015,Conor M.,Female,<30,Permanent,2024-08-31,,,False
+E02016,Liam N.,Female,30-39,Permanent,2024-08-17,,,False
+E02017,Emma O.,Female,30-39,Permanent,2024-08-08,,,False
+E02018,Sarah P.,Male,<30,Permanent,2024-08-16,,,False
+E02019,Ciaran Q.,Female,30-39,Permanent,2024-08-18,2026-03-28,Resignation,False
+E02020,Patrick R.,Female,<30,Temporary,2024-08-03,,,False
+E02021,Mary S.,Female,40-49,Permanent,2024-08-24,,,False
+E02022,Sinead T.,Female,40-49,Permanent,2024-08-25,,,False
+E02023,Conor U.,Female,40-49,Permanent,2024-08-06,,,False
+E02024,Tomasz V.,Female,40-49,Temporary,2024-08-20,2026-07-18,Resignation,False
+E02025,Aoife W.,Female,30-39,Permanent,2024-08-31,2024-09-08,Career break,False
+E02026,Mary X.,Female,40-49,Permanent,2024-08-22,2026-08-25,Career break,False
+E02027,David Y.,Male,30-39,Permanent,2024-08-17,,,False
+E02028,Sinead Z.,Female,30-39,Permanent,2024-08-06,2026-06-28,Resignation,False
+E02029,David A.,Male,30-39,Permanent,2024-08-19,2025-08-28,Resignation,False
+E02030,Sean B.,Female,50-59,Permanent,2024-08-22,,,False
+E02031,Ciara C.,Male,30-39,Permanent,2024-09-12,,,False
+E02032,Sinead D.,Female,30-39,Temporary,2024-09-04,,,False
+E02033,Ciara E.,Female,30-39,Permanent,2024-09-26,,,False
+E02034,Sarah F.,Female,<30,Temporary,2024-09-04,,,False
+E02035,Emma G.,Male,30-39,Permanent,2024-09-07,,,False
+E02036,Grace H.,Female,30-39,Permanent,2024-09-21,,,False
+E02037,Conor I.,Male,30-39,Temporary,2024-09-22,,,False
+E02038,Niamh J.,Female,40-49,Permanent,2024-09-08,,,False
+E02039,Liam K.,Female,30-39,Permanent,2024-09-03,,,False
+E02040,Aoife L.,Male,40-49,Temporary,2024-09-11,,,False
+E02041,John M.,Male,30-39,Permanent,2024-09-14,,,False
+E02042,Grace N.,Male,30-39,Permanent,2024-09-19,,,False
+E02043,Emma O.,Male,<30,Permanent,2024-09-15,2025-08-11,Resignation,False
+E02044,Emma P.,Female,<30,Permanent,2024-09-03,2026-07-31,Resignation,False
+E02045,Mark Q.,Female,30-39,Permanent,2024-09-11,,,False
+E02046,Patrick R.,Female,<30,Permanent,2024-09-15,,,False
+E02047,John S.,Female,30-39,Permanent,2024-09-07,2025-04-27,End of contract,False
+E02048,Aoife T.,Female,<30,Permanent,2024-09-08,,,False
+E02049,Rahul U.,Female,30-39,Permanent,2024-09-10,,,False
+E02050,Ciaran V.,Male,<30,Permanent,2024-09-13,,,False
+E02051,Niamh W.,Female,30-39,Temporary,2024-09-15,,,False
+E02052,Sean X.,Male,40-49,Temporary,2024-09-25,,,False
+E02053,Mark Y.,Female,30-39,Permanent,2024-09-10,,,False
+E02054,Sean Z.,Female,30-39,Temporary,2024-09-04,,,False
+E02055,Patrick A.,Female,40-49,Permanent,2024-09-11,2026-09-01,Resignation,False
+E02056,Sean B.,Male,<30,Permanent,2024-09-27,,,False
+E02057,Ciara C.,Male,30-39,Permanent,2024-09-03,2024-11-12,Resignation,False
+E02058,Sean D.,Female,30-39,Temporary,2024-09-24,,,False
+E02059,John E.,Female,30-39,Permanent,2024-09-17,,,False
+E02060,Sean F.,Female,<30,Permanent,2024-09-18,2025-11-29,End of contract,False
+E02061,Liam G.,Male,30-39,Permanent,2024-09-25,,,False
+E02062,Priya H.,Female,<30,Permanent,2024-09-20,,,False
+E02063,Patrick I.,Female,50-59,Permanent,2024-10-12,,,False
+E02064,Mary J.,Female,30-39,Permanent,2024-10-23,,,False
+E02065,Aoife K.,Female,60+,Permanent,2024-10-04,2025-08-28,Retirement,False
+E02066,Grace L.,Male,<30,Permanent,2024-10-08,,,False
+E02067,John M.,Male,30-39,Permanent,2024-10-24,,,False
+E02068,Ciara N.,Female,30-39,Temporary,2024-10-23,,,False
+E02069,Sinead O.,Female,30-39,Permanent,2024-10-31,,,False
+E02070,Grace P.,Female,<30,Permanent,2024-10-18,,,False
+E02071,Rahul Q.,Female,<30,Permanent,2024-10-13,,,False
+E02072,Ana R.,Female,40-49,Permanent,2024-10-23,2025-09-18,Resignation,False
+E02073,Ciara S.,Male,30-39,Permanent,2024-10-19,,,False
+E02074,Mark T.,Female,30-39,Permanent,2024-10-09,,,False
+E02075,Conor U.,Female,30-39,Permanent,2024-10-04,,,False
+E02076,Priya V.,Male,50-59,Permanent,2024-10-29,2025-03-10,Retirement,False
+E02077,Sarah W.,Male,40-49,Permanent,2024-10-21,,,False
+E02078,Mark X.,Male,30-39,Permanent,2024-10-31,,,False
+E02079,Tomasz Y.,Female,40-49,Permanent,2024-10-05,,,False
+E02080,Mark Z.,Female,30-39,Temporary,2024-10-18,,,False
+E02081,Ciara A.,Female,40-49,Permanent,2024-10-21,2025-11-05,Resignation,False
+E02082,Mary B.,Female,<30,Permanent,2024-10-11,,,False
+E02083,David C.,Female,30-39,Permanent,2024-10-19,,,False
+E02084,Ana D.,Female,<30,Temporary,2024-10-26,,,False
+E02085,Ciaran E.,Female,<30,Temporary,2024-10-01,,,False
+E02086,Mary F.,Male,<30,Permanent,2024-10-26,,,False
+E02087,Ana G.,Female,50-59,Permanent,2024-10-22,2026-02-26,Retirement,False
+E02088,Ciara H.,Female,<30,Temporary,2024-10-22,,,False
+E02089,Grace I.,Female,60+,Permanent,2024-10-10,2025-12-18,Retirement,False
+E02090,Rahul J.,Male,<30,Permanent,2024-10-27,,,False
+E02091,Rahul K.,Female,30-39,Temporary,2024-10-27,2025-01-04,Resignation,False
+E02092,David L.,Female,30-39,Permanent,2024-10-21,,,False
+E02093,John M.,Female,30-39,Permanent,2024-10-22,,,False
+E02094,Ciara N.,Male,30-39,Permanent,2024-10-16,,,False
+E02095,Emma O.,Male,60+,Permanent,2024-10-26,2025-10-02,Retirement,False
+E02096,Patrick P.,Female,<30,Permanent,2024-10-17,2025-10-14,Transfer to other health body,False
+E02097,Sinead Q.,Female,30-39,Permanent,2024-10-30,2026-07-04,Resignation,False
+E02098,David R.,Female,<30,Temporary,2024-11-18,,,False
+E02099,Ciaran S.,Male,40-49,Temporary,2024-11-09,,,False
+E02100,Aoife T.,Female,<30,Permanent,2024-11-29,,,False
+E02101,Sean U.,Female,<30,Temporary,2024-11-02,,,False
+E02102,Grace V.,Female,30-39,Temporary,2024-11-18,2025-11-10,Resignation,False
+E02103,Rahul W.,Female,30-39,Permanent,2024-11-20,2025-05-15,Transfer to other health body,False
+E02104,Emma X.,Male,30-39,Permanent,2024-11-28,,,False
+E02105,Liam Y.,Female,50-59,Temporary,2024-11-07,2025-03-20,Retirement,False
+E02106,Ana Z.,Male,<30,Permanent,2024-11-28,,,False
+E02107,Sinead A.,Female,<30,Permanent,2024-11-01,2025-09-08,Resignation,False
+E02108,Sinead B.,Female,<30,Temporary,2024-11-22,2026-01-20,Resignation,False
+E02109,Emma C.,Male,<30,Permanent,2024-11-30,,,False
+E02110,Aoife D.,Female,30-39,Permanent,2024-11-06,,,False
+E02111,Ciara E.,Female,40-49,Permanent,2024-11-01,,,False
+E02112,Aoife F.,Male,<30,Temporary,2024-11-08,,,False
+E02113,Tomasz G.,Female,30-39,Permanent,2024-11-25,,,False
+E02114,Tomasz H.,Female,30-39,Temporary,2024-11-13,,,False
+E02115,David I.,Female,<30,Permanent,2024-11-23,,,False
+E02116,Ciara J.,Female,30-39,Permanent,2024-11-03,,,False
+E02117,Niamh K.,Female,30-39,Temporary,2024-11-24,,,False
+E02118,Emma L.,Female,40-49,Permanent,2024-11-24,2025-02-09,Transfer to other health body,False
+E02119,John M.,Female,40-49,Temporary,2024-11-11,2025-10-05,End of contract,True
+E02120,Ciaran N.,Female,40-49,Temporary,2024-11-08,2025-06-02,End of contract,True
+E02121,Priya O.,Female,40-49,Temporary,2024-11-06,2026-03-06,End of contract,True
+E02122,Ciaran P.,Female,50-59,Temporary,2024-11-16,2025-10-30,End of contract,True
+E02123,Tomasz Q.,Female,30-39,Permanent,2024-12-05,,,False
+E02124,Ciara R.,Female,40-49,Permanent,2024-12-22,,,False
+E02125,Sarah S.,Female,50-59,Temporary,2024-12-12,2026-06-03,Retirement,False
+E02126,Sean T.,Female,<30,Permanent,2024-12-20,,,False
+E02127,Grace U.,Female,50-59,Permanent,2024-12-14,,,False
+E02128,Ana V.,Female,40-49,Permanent,2024-12-09,,,False
+E02129,Aoife W.,Male,<30,Permanent,2024-12-23,,,False
+E02130,Emma X.,Female,<30,Temporary,2024-12-25,2025-06-09,Resignation,False
+E02131,Sinead Y.,Female,<30,Temporary,2024-12-26,,,False
+E02132,David Z.,Female,30-39,Permanent,2024-12-28,,,False
+E02133,John A.,Female,30-39,Temporary,2024-12-24,,,False
+E02134,Liam B.,Female,40-49,Permanent,2024-12-28,2025-08-25,Resignation,False
+E02135,Tomasz C.,Female,40-49,Permanent,2024-12-25,,,False
+E02136,Sarah D.,Female,30-39,Permanent,2024-12-19,,,False
+E02137,Ciaran E.,Female,40-49,Permanent,2024-12-09,,,False
+E02138,Emma F.,Female,<30,Temporary,2024-12-09,,,False
+E02139,Mark G.,Female,30-39,Permanent,2024-12-28,,,False
+E02140,Grace H.,Female,40-49,Permanent,2024-12-24,,,False
+E02141,Sean I.,Female,30-39,Permanent,2024-12-25,,,False
+E02142,Rahul J.,Female,30-39,Permanent,2024-12-26,,,False
+E02143,Conor K.,Female,<30,Temporary,2024-12-28,,,False
+E02144,Mark L.,Female,30-39,Permanent,2024-12-14,,,False
+E02145,Niamh M.,Female,40-49,Temporary,2024-12-26,,,False
+E02146,Mark N.,Male,40-49,Temporary,2024-12-15,2025-09-10,Career break,False
+E02147,Ana O.,Male,50-59,Permanent,2024-12-06,2026-07-10,Retirement,False
+E02148,Tomasz P.,Female,40-49,Permanent,2024-12-01,2025-03-26,Resignation,False
+E02149,Sarah Q.,Female,<30,Permanent,2024-12-23,,,False
+E02150,Emma R.,Female,30-39,Permanent,2024-12-12,,,False
+E02151,Ciaran S.,Female,<30,Permanent,2024-12-15,2026-01-03,Resignation,False
+E02152,Rahul T.,Female,30-39,Permanent,2024-12-20,,,False
+E02153,Niamh U.,Female,30-39,Temporary,2024-12-16,2026-02-28,Resignation,False
+E02154,Tomasz V.,Male,30-39,Permanent,2024-12-11,2025-06-08,Resignation,False
+E02155,Conor W.,Female,<30,Temporary,2024-12-17,2025-10-20,End of contract,True
+E02156,Patrick X.,Female,30-39,Temporary,2024-12-07,2025-06-07,End of contract,True
+E02157,Rahul Y.,Female,<30,Temporary,2024-12-31,2025-05-09,End of contract,True
+E02158,Priya Z.,Male,50-59,Temporary,2024-12-08,2025-05-14,End of contract,True
+E02159,Rahul A.,Female,40-49,Temporary,2024-12-22,2026-01-09,End of contract,True
+E02160,Tomasz B.,Female,50-59,Permanent,2025-01-20,2025-06-06,Retirement,False
+E02161,John C.,Female,30-39,Permanent,2025-01-10,,,False
+E02162,Aoife D.,Female,<30,Permanent,2025-01-05,,,False
+E02163,Conor E.,Female,40-49,Permanent,2025-01-31,2026-01-12,Resignation,False
+E02164,Sarah F.,Female,30-39,Temporary,2025-01-05,,,False
+E02165,Ciara G.,Female,<30,Permanent,2025-01-16,,,False
+E02166,Ciara H.,Female,30-39,Permanent,2025-01-09,,,False
+E02167,Rahul I.,Female,30-39,Permanent,2025-01-18,,,False
+E02168,Grace J.,Female,<30,Permanent,2025-01-04,,,False
+E02169,Niamh K.,Female,30-39,Permanent,2025-01-21,,,False
+E02170,John L.,Female,<30,Permanent,2025-01-22,,,False
+E02171,Ciaran M.,Female,<30,Permanent,2025-01-05,2026-04-10,Resignation,False
+E02172,Priya N.,Female,30-39,Permanent,2025-01-08,2025-04-10,Resignation,False
+E02173,Sean O.,Female,<30,Permanent,2025-01-09,2025-06-15,End of contract,False
+E02174,Conor P.,Female,30-39,Permanent,2025-01-27,,,False
+E02175,Tomasz Q.,Male,30-39,Permanent,2025-01-22,,,False
+E02176,Priya R.,Male,40-49,Permanent,2025-01-02,2026-04-01,Resignation,False
+E02177,Aoife S.,Male,40-49,Permanent,2025-01-26,2025-09-19,Resignation,False
+E02178,Aoife T.,Female,<30,Permanent,2025-01-22,,,False
+E02179,Patrick U.,Female,<30,Permanent,2025-01-14,,,False
+E02180,Ciara V.,Female,<30,Permanent,2025-01-18,,,False
+E02181,Tomasz W.,Female,40-49,Temporary,2025-01-20,,,False
+E02182,Aoife X.,Female,30-39,Permanent,2025-01-15,,,False
+E02183,Patrick Y.,Female,40-49,Permanent,2025-01-14,,,False
+E02184,David Z.,Male,30-39,Permanent,2025-01-19,,,False
+E02185,Niamh A.,Male,30-39,Permanent,2025-01-07,,,False
+E02186,Ciara B.,Female,30-39,Temporary,2025-01-21,2025-04-13,Resignation,False
+E02187,Liam C.,Female,<30,Permanent,2025-01-03,,,False
+E02188,Mary D.,Female,<30,Permanent,2025-01-02,,,False
+E02189,Sarah E.,Female,40-49,Permanent,2025-01-18,2025-02-11,Resignation,False
+E02190,Conor F.,Female,<30,Permanent,2025-01-25,2025-09-16,Career break,False
+E02191,Sarah G.,Female,40-49,Temporary,2025-01-29,2025-03-28,End of contract,True
+E02192,Sean H.,Female,30-39,Temporary,2025-01-21,,,True
+E02193,Mary I.,Female,<30,Temporary,2025-01-31,2025-07-26,End of contract,True
+E02194,Ciaran J.,Female,50-59,Temporary,2025-01-16,2025-06-01,End of contract,True
+E02195,Ciara K.,Male,50-59,Temporary,2025-01-19,2026-08-14,End of contract,True
+E02196,Sean L.,Female,<30,Permanent,2025-02-04,,,False
+E02197,Conor M.,Female,30-39,Permanent,2025-02-02,,,False
+E02198,Ana N.,Female,<30,Permanent,2025-02-16,2026-01-09,Resignation,False
+E02199,Sarah O.,Female,30-39,Permanent,2025-02-17,2025-08-08,Resignation,False
+E02200,Patrick P.,Female,30-39,Temporary,2025-02-22,,,False
+E02201,Mary Q.,Female,30-39,Temporary,2025-02-11,,,False
+E02202,Sarah R.,Male,<30,Temporary,2025-02-12,2026-07-03,Resignation,False
+E02203,Sinead S.,Female,<30,Permanent,2025-02-03,2025-03-24,Resignation,False
+E02204,Ana T.,Female,<30,Permanent,2025-02-26,,,False
+E02205,Ana U.,Female,<30,Permanent,2025-02-04,,,False
+E02206,Priya V.,Female,40-49,Permanent,2025-02-15,2025-09-27,Resignation,False
+E02207,Mary W.,Female,40-49,Permanent,2025-02-24,2025-12-22,Resignation,False
+E02208,Grace X.,Female,40-49,Temporary,2025-02-09,2025-10-18,Resignation,False
+E02209,Patrick Y.,Female,30-39,Permanent,2025-02-26,2026-05-06,Resignation,False
+E02210,Liam Z.,Male,30-39,Permanent,2025-02-08,2025-12-19,Resignation,False
+E02211,Patrick A.,Female,<30,Temporary,2025-02-08,,,False
+E02212,Tomasz B.,Female,<30,Permanent,2025-02-22,,,False
+E02213,Sean C.,Female,40-49,Permanent,2025-02-22,,,False
+E02214,Patrick D.,Male,30-39,Permanent,2025-02-09,,,False
+E02215,Grace E.,Female,30-39,Permanent,2025-02-20,,,False
+E02216,John F.,Female,30-39,Temporary,2025-02-04,,,False
+E02217,Sean G.,Female,30-39,Permanent,2025-02-15,,,False
+E02218,Rahul H.,Female,30-39,Permanent,2025-02-27,,,False
+E02219,Priya I.,Male,<30,Permanent,2025-02-11,,,False
+E02220,Grace J.,Female,30-39,Permanent,2025-02-02,,,False
+E02221,Priya K.,Female,<30,Permanent,2025-02-02,,,False
+E02222,Sean L.,Female,<30,Permanent,2025-02-15,,,False
+E02223,Ciara M.,Female,<30,Permanent,2025-02-24,,,False
+E02224,Grace N.,Female,30-39,Permanent,2025-02-26,,,False
+E02225,Ana O.,Female,<30,Permanent,2025-02-09,,,False
+E02226,Rahul P.,Female,40-49,Permanent,2025-02-21,,,False
+E02227,Conor Q.,Female,<30,Permanent,2025-02-09,,,False
+E02228,Ciaran R.,Male,<30,Permanent,2025-02-05,,,False
+E02229,Mary S.,Female,30-39,Permanent,2025-02-15,,,False
+E02230,Conor T.,Female,<30,Permanent,2025-02-22,,,False
+E02231,Rahul U.,Female,40-49,Temporary,2025-02-12,,,False
+E02232,Ana V.,Female,60+,Permanent,2025-02-27,2025-10-15,Retirement,False
+E02233,Mark W.,Female,30-39,Permanent,2025-02-24,,,False
+E02234,Conor X.,Male,40-49,Permanent,2025-02-21,,,False
+E02235,David Y.,Male,30-39,Permanent,2025-02-19,,,False
+E02236,Sarah Z.,Female,30-39,Permanent,2025-02-22,,,False
+E02237,Priya A.,Female,30-39,Temporary,2025-02-08,2026-04-17,Resignation,False
+E02238,Sean B.,Female,30-39,Temporary,2025-02-18,2026-04-24,End of contract,True
+E02239,Emma C.,Female,40-49,Temporary,2025-02-27,2026-08-11,End of contract,True
+E02240,Emma D.,Female,40-49,Temporary,2025-02-13,2025-03-19,End of contract,True
+E02241,Conor E.,Male,<30,Permanent,2025-03-20,2025-05-20,Resignation,False
+E02242,Emma F.,Female,30-39,Permanent,2025-03-29,,,False
+E02243,Emma G.,Female,<30,Permanent,2025-03-01,,,False
+E02244,Sinead H.,Female,<30,Permanent,2025-03-09,2025-04-25,End of contract,False
+E02245,John I.,Female,30-39,Permanent,2025-03-01,,,False
+E02246,Sinead J.,Male,30-39,Permanent,2025-03-13,,,False
+E02247,Sean K.,Female,30-39,Permanent,2025-03-26,,,False
+E02248,Ana L.,Female,60+,Temporary,2025-03-10,2026-10-08,Retirement,False
+E02249,Niamh M.,Male,<30,Permanent,2025-03-11,2025-11-02,Resignation,False
+E02250,Ciara N.,Female,<30,Permanent,2025-03-03,,,False
+E02251,John O.,Female,<30,Permanent,2025-03-06,,,False
+E02252,Mary P.,Male,<30,Permanent,2025-03-29,,,False
+E02253,Tomasz Q.,Male,30-39,Permanent,2025-03-26,,,False
+E02254,Ana R.,Female,<30,Temporary,2025-03-03,,,False
+E02255,Mary S.,Female,40-49,Temporary,2025-03-18,,,False
+E02256,Niamh T.,Female,<30,Permanent,2025-03-23,,,False
+E02257,Niamh U.,Female,<30,Permanent,2025-03-17,,,False
+E02258,Grace V.,Female,<30,Permanent,2025-03-14,,,False
+E02259,Emma W.,Male,<30,Permanent,2025-03-04,,,False
+E02260,Sean X.,Female,<30,Permanent,2025-03-28,,,False
+E02261,Aoife Y.,Male,30-39,Permanent,2025-03-27,,,False
+E02262,Tomasz Z.,Female,30-39,Permanent,2025-03-21,,,False
+E02263,Ana A.,Male,30-39,Permanent,2025-03-26,,,False
+E02264,Mary B.,Female,<30,Permanent,2025-03-14,,,False
+E02265,Aoife C.,Female,<30,Permanent,2025-03-13,,,False
+E02266,Aoife D.,Female,<30,Permanent,2025-03-05,2025-05-12,Resignation,False
+E02267,Sinead E.,Female,50-59,Permanent,2025-03-15,2026-03-21,Retirement,False
+E02268,Patrick F.,Female,<30,Permanent,2025-03-28,,,False
+E02269,Aoife G.,Male,30-39,Permanent,2025-03-19,2026-01-15,Transfer to other health body,False
+E02270,Liam H.,Female,30-39,Permanent,2025-03-12,,,False
+E02271,Niamh I.,Female,30-39,Permanent,2025-03-24,2025-07-05,Resignation,False
+E02272,Liam J.,Female,30-39,Permanent,2025-03-16,,,False
+E02273,Mary K.,Female,<30,Temporary,2025-03-04,,,False
+E02274,Ana L.,Female,<30,Temporary,2025-03-16,,,False
+E02275,John M.,Female,30-39,Permanent,2025-03-14,,,False
+E02276,Sinead N.,Male,<30,Permanent,2025-04-08,,,False
+E02277,Sinead O.,Female,40-49,Permanent,2025-04-02,,,False
+E02278,Patrick P.,Female,<30,Permanent,2025-04-01,,,False
+E02279,Sean Q.,Female,<30,Permanent,2025-04-14,,,False
+E02280,David R.,Female,<30,Permanent,2025-04-06,2026-01-08,Resignation,False
+E02281,Ana S.,Female,<30,Permanent,2025-04-21,,,False
+E02282,Conor T.,Female,<30,Permanent,2025-04-13,2025-06-28,Resignation,False
+E02283,Mary U.,Female,30-39,Permanent,2025-04-21,,,False
+E02284,Grace V.,Female,40-49,Permanent,2025-04-25,2025-06-12,Resignation,False
+E02285,Liam W.,Female,<30,Permanent,2025-04-22,2026-07-29,Resignation,False
+E02286,Mary X.,Female,40-49,Permanent,2025-04-15,,,False
+E02287,Rahul Y.,Female,<30,Permanent,2025-04-14,,,False
+E02288,Priya Z.,Male,<30,Permanent,2025-04-22,,,False
+E02289,Ciaran A.,Male,30-39,Permanent,2025-04-07,,,False
+E02290,Emma B.,Female,<30,Permanent,2025-04-22,,,False
+E02291,Mary C.,Female,30-39,Permanent,2025-04-01,,,False
+E02292,Priya D.,Female,40-49,Permanent,2025-04-20,,,False
+E02293,Mark E.,Female,60+,Permanent,2025-04-28,2026-09-26,Retirement,False
+E02294,David F.,Female,<30,Temporary,2025-04-11,,,False
+E02295,Sean G.,Female,<30,Permanent,2025-04-21,,,False
+E02296,Conor H.,Female,40-49,Permanent,2025-04-19,2026-06-21,Resignation,False
+E02297,Aoife I.,Female,<30,Permanent,2025-04-05,,,False
+E02298,Sarah J.,Female,30-39,Permanent,2025-04-13,,,False
+E02299,Rahul K.,Female,40-49,Permanent,2025-04-26,2026-01-19,End of contract,False
+E02300,Patrick L.,Female,<30,Permanent,2025-04-01,,,False
+E02301,Rahul M.,Female,30-39,Permanent,2025-04-04,,,False
+E02302,Mary N.,Female,40-49,Permanent,2025-04-16,,,False
+E02303,Patrick O.,Female,30-39,Permanent,2025-04-28,,,False
+E02304,Sinead P.,Female,<30,Permanent,2025-04-04,2026-03-15,Resignation,False
+E02305,John Q.,Female,<30,Permanent,2025-04-30,,,False
+E02306,Ciara R.,Male,30-39,Permanent,2025-04-20,,,False
+E02307,Liam S.,Female,30-39,Permanent,2025-04-15,,,False
+E02308,Rahul T.,Male,30-39,Permanent,2025-04-24,,,False
+E02309,Patrick U.,Female,<30,Permanent,2025-04-24,,,False
+E02310,Conor V.,Female,30-39,Permanent,2025-04-18,,,False
+E02311,Mark W.,Female,40-49,Permanent,2025-04-03,,,False
+E02312,Aoife X.,Female,30-39,Permanent,2025-04-04,,,False
+E02313,Sinead Y.,Female,30-39,Permanent,2025-04-02,,,False
+E02314,Ana Z.,Female,<30,Permanent,2025-04-21,,,False
+E02315,Niamh A.,Male,30-39,Permanent,2025-04-02,,,False
+E02316,Sarah B.,Female,60+,Temporary,2025-04-14,2026-08-09,Retirement,False
+E02317,Conor C.,Male,30-39,Permanent,2025-05-13,,,False
+E02318,Sarah D.,Female,30-39,Permanent,2025-05-11,,,False
+E02319,Grace E.,Female,<30,Permanent,2025-05-14,,,False
+E02320,Tomasz F.,Female,40-49,Permanent,2025-05-07,,,False
+E02321,John G.,Male,<30,Temporary,2025-05-19,,,False
+E02322,Liam H.,Female,30-39,Temporary,2025-05-01,,,False
+E02323,Emma I.,Female,<30,Permanent,2025-05-12,,,False
+E02324,John J.,Male,30-39,Permanent,2025-05-11,,,False
+E02325,Tomasz K.,Female,40-49,Permanent,2025-05-15,,,False
+E02326,Emma L.,Female,30-39,Temporary,2025-05-03,2026-06-16,Resignation,False
+E02327,Niamh M.,Female,30-39,Permanent,2025-05-28,2026-06-08,Resignation,False
+E02328,Ciara N.,Female,30-39,Permanent,2025-05-28,,,False
+E02329,Liam O.,Female,40-49,Permanent,2025-05-02,,,False
+E02330,Ciara P.,Male,40-49,Permanent,2025-05-18,2025-08-04,Resignation,False
+E02331,Priya Q.,Female,30-39,Permanent,2025-05-30,,,False
+E02332,Aoife R.,Female,30-39,Permanent,2025-05-05,2025-06-25,Resignation,False
+E02333,Sarah S.,Female,30-39,Permanent,2025-05-03,,,False
+E02334,Liam T.,Female,30-39,Permanent,2025-05-11,,,False
+E02335,Sinead U.,Female,30-39,Permanent,2025-05-07,,,False
+E02336,Sinead V.,Female,40-49,Temporary,2025-05-31,2025-08-22,Resignation,False
+E02337,Aoife W.,Female,30-39,Permanent,2025-05-22,,,False
+E02338,John X.,Female,40-49,Permanent,2025-05-05,2025-09-19,Resignation,False
+E02339,Emma Y.,Male,30-39,Permanent,2025-05-15,2026-05-10,Resignation,False
+E02340,Mary Z.,Female,40-49,Permanent,2025-05-26,,,False
+E02341,Mark A.,Female,<30,Permanent,2025-05-10,,,False
+E02342,Mark B.,Female,30-39,Permanent,2025-05-15,,,False
+E02343,Ana C.,Female,30-39,Permanent,2025-05-31,,,False
+E02344,David D.,Female,40-49,Temporary,2025-05-22,,,False
+E02345,Conor E.,Female,<30,Permanent,2025-05-16,2026-10-16,Resignation,False
+E02346,Sarah F.,Female,30-39,Permanent,2025-05-15,,,False
+E02347,Emma G.,Female,30-39,Temporary,2025-05-16,,,False
+E02348,Mary H.,Female,30-39,Permanent,2025-05-08,,,False
+E02349,Aoife I.,Female,<30,Permanent,2025-05-17,,,False
+E02350,Ana J.,Female,30-39,Permanent,2025-05-12,,,False
+E02351,Niamh K.,Female,40-49,Permanent,2025-05-09,,,False
+E02352,Ciara L.,Female,30-39,Permanent,2025-05-24,,,False
+E02353,Sinead M.,Female,30-39,Permanent,2025-05-18,,,False
+E02354,Aoife N.,Male,40-49,Permanent,2025-05-19,2025-10-07,End of contract,False
+E02355,Niamh O.,Female,30-39,Permanent,2025-05-14,,,False
+E02356,David P.,Female,<30,Permanent,2025-05-02,2026-01-05,End of contract,False
+E02357,Tomasz Q.,Female,<30,Permanent,2025-05-22,,,False
+E02358,Ana R.,Female,<30,Permanent,2025-05-30,2026-07-14,Resignation,False
+E02359,Sean S.,Female,30-39,Permanent,2025-05-11,,,False
+E02360,Ana T.,Female,30-39,Permanent,2025-05-15,,,False
+E02361,Ciaran U.,Female,<30,Permanent,2025-05-04,,,False
+E02362,Ciaran V.,Male,<30,Permanent,2025-05-25,,,False
+E02363,Mary W.,Male,30-39,Permanent,2025-05-26,,,False
+E02364,Mary X.,Female,<30,Permanent,2025-05-16,,,False
+E02365,Patrick Y.,Female,40-49,Permanent,2025-05-31,2025-12-09,End of contract,False
+E02366,Mark Z.,Male,<30,Temporary,2025-05-22,,,False
+E02367,Emma A.,Female,40-49,Permanent,2025-05-13,,,False
+E02368,Aoife B.,Female,60+,Permanent,2025-05-28,2025-10-14,Retirement,False
+E02369,Aoife C.,Female,30-39,Permanent,2025-05-08,,,False
+E02370,Niamh D.,Female,<30,Permanent,2025-05-26,,,False
+E02371,Grace E.,Female,30-39,Permanent,2025-05-16,,,False
+E02372,Tomasz F.,Female,40-49,Temporary,2025-05-29,,,False
+E02373,Conor G.,Female,30-39,Permanent,2025-05-29,,,False
+E02374,Rahul H.,Female,<30,Permanent,2025-05-18,,,False
+E02375,Rahul I.,Female,30-39,Permanent,2025-05-26,,,False
+E02376,Ciara J.,Female,30-39,Permanent,2025-05-07,,,False
+E02377,Niamh K.,Female,<30,Permanent,2025-05-30,,,False
+E02378,Conor L.,Male,40-49,Temporary,2025-05-19,,,False
+E02379,Tomasz M.,Female,<30,Permanent,2025-06-24,,,False
+E02380,John N.,Female,30-39,Temporary,2025-06-10,2026-04-22,Resignation,False
+E02381,Priya O.,Female,<30,Permanent,2025-06-29,,,False
+E02382,Sarah P.,Female,<30,Permanent,2025-06-02,,,False
+E02383,Sarah Q.,Male,<30,Permanent,2025-06-21,,,False
+E02384,Aoife R.,Female,<30,Permanent,2025-06-24,2026-04-27,Resignation,False
+E02385,Ciaran S.,Female,30-39,Permanent,2025-06-10,,,False
+E02386,Patrick T.,Female,60+,Temporary,2025-06-06,2025-09-09,Retirement,False
+E02387,Sean U.,Female,<30,Permanent,2025-06-14,,,False
+E02388,Mark V.,Female,40-49,Permanent,2025-06-02,,,False
+E02389,John W.,Female,30-39,Permanent,2025-06-04,,,False
+E02390,John X.,Male,40-49,Temporary,2025-06-23,2026-03-06,End of contract,False
+E02391,Ciara Y.,Female,<30,Permanent,2025-06-11,,,False
+E02392,Sinead Z.,Female,30-39,Permanent,2025-06-09,,,False
+E02393,Rahul A.,Female,40-49,Temporary,2025-06-02,,,False
+E02394,Conor B.,Female,30-39,Permanent,2025-06-10,,,False
+E02395,Niamh C.,Female,60+,Permanent,2025-06-22,2026-09-16,Retirement,False
+E02396,Emma D.,Female,30-39,Permanent,2025-06-28,,,False
+E02397,Tomasz E.,Female,<30,Permanent,2025-06-12,,,False
+E02398,Ciaran F.,Female,30-39,Permanent,2025-06-09,,,False
+E02399,Ana G.,Female,30-39,Temporary,2025-06-04,,,False
+E02400,Ana H.,Female,<30,Permanent,2025-06-24,,,False
+E02401,Conor I.,Female,40-49,Permanent,2025-06-22,2026-09-07,Resignation,False
+E02402,Conor J.,Male,<30,Permanent,2025-06-07,2025-10-19,Resignation,False
+E02403,Conor K.,Female,30-39,Permanent,2025-06-08,,,False
+E02404,Mary L.,Female,30-39,Permanent,2025-06-07,,,False
+E02405,Ciara M.,Female,30-39,Permanent,2025-06-05,,,False
+E02406,Sean N.,Female,<30,Temporary,2025-06-17,,,False
+E02407,Conor O.,Male,<30,Permanent,2025-06-16,,,False
+E02408,Sean P.,Male,<30,Permanent,2025-06-22,,,False
+E02409,Liam Q.,Female,30-39,Permanent,2025-06-18,,,False
+E02410,Sinead R.,Female,30-39,Permanent,2025-06-01,,,False
+E02411,John S.,Female,<30,Permanent,2025-06-01,,,False
+E02412,Aoife T.,Female,<30,Permanent,2025-06-14,,,False
+E02413,Mary U.,Female,40-49,Permanent,2025-06-19,,,False
+E02414,Patrick V.,Female,<30,Permanent,2025-06-06,,,False
+E02415,Ana W.,Female,30-39,Temporary,2025-06-28,,,False
+E02416,Emma X.,Female,<30,Temporary,2025-06-10,,,False
+E02417,Ana Y.,Female,<30,Permanent,2025-06-23,,,False
+E02418,Sean Z.,Female,<30,Permanent,2025-06-21,,,False
+E02419,Niamh A.,Female,<30,Permanent,2025-06-20,,,False
+E02420,Aoife B.,Female,30-39,Permanent,2025-06-14,,,False
+E02421,Emma C.,Male,<30,Permanent,2025-06-01,,,False
+E02422,Sarah D.,Female,30-39,Permanent,2025-06-25,,,False
+E02423,Sean E.,Female,<30,Permanent,2025-06-10,,,False
+E02424,Aoife F.,Female,40-49,Permanent,2025-06-12,,,False
+E02425,Grace G.,Female,<30,Permanent,2025-06-19,2025-11-29,Transfer to other health body,False
+E02426,Sarah H.,Female,<30,Temporary,2025-07-08,,,False
+E02427,Ciaran I.,Female,40-49,Permanent,2025-07-15,,,False
+E02428,John J.,Male,<30,Permanent,2025-07-04,,,False
+E02429,John K.,Female,30-39,Permanent,2025-07-24,,,False
+E02430,Ciaran L.,Female,30-39,Permanent,2025-07-11,,,False
+E02431,Sean M.,Female,40-49,Permanent,2025-07-25,,,False
+E02432,Sinead N.,Male,<30,Permanent,2025-07-09,2025-11-10,End of contract,False
+E02433,Ciaran O.,Male,<30,Permanent,2025-07-13,,,False
+E02434,Niamh P.,Female,30-39,Permanent,2025-07-07,,,False
+E02435,Priya Q.,Female,30-39,Permanent,2025-07-26,2026-10-16,Resignation,False
+E02436,Niamh R.,Male,30-39,Permanent,2025-07-24,,,False
+E02437,Sarah S.,Female,<30,Temporary,2025-07-06,,,False
+E02438,David T.,Female,<30,Permanent,2025-07-16,,,False
+E02439,Aoife U.,Male,30-39,Permanent,2025-07-15,,,False
+E02440,Sarah V.,Male,40-49,Permanent,2025-07-15,,,False
+E02441,Ciara W.,Male,30-39,Permanent,2025-07-20,2026-02-16,Career break,False
+E02442,Liam X.,Female,30-39,Permanent,2025-07-13,,,False
+E02443,Rahul Y.,Female,<30,Permanent,2025-07-13,,,False
+E02444,Conor Z.,Female,30-39,Permanent,2025-07-27,,,False
+E02445,Sinead A.,Female,30-39,Temporary,2025-07-13,,,False
+E02446,Liam B.,Female,30-39,Permanent,2025-07-16,,,False
+E02447,Ciara C.,Female,<30,Permanent,2025-07-28,2026-09-15,Transfer to other health body,False
+E02448,Emma D.,Female,30-39,Temporary,2025-07-27,,,False
+E02449,Conor E.,Female,30-39,Temporary,2025-07-04,,,False
+E02450,Tomasz F.,Male,30-39,Permanent,2025-07-08,,,False
+E02451,Niamh G.,Female,<30,Permanent,2025-07-06,2026-06-05,Resignation,False
+E02452,Tomasz H.,Female,30-39,Permanent,2025-07-24,2026-02-18,Resignation,False
+E02453,Emma I.,Female,30-39,Permanent,2025-07-02,,,False
+E02454,Sinead J.,Male,30-39,Permanent,2025-07-17,,,False
+E02455,Liam K.,Female,30-39,Permanent,2025-07-17,,,False
+E02456,Liam L.,Female,<30,Temporary,2025-07-04,2026-07-21,Resignation,False
+E02457,Niamh M.,Female,30-39,Permanent,2025-07-21,,,False
+E02458,Grace N.,Female,<30,Permanent,2025-07-31,,,False
+E02459,Grace O.,Female,<30,Permanent,2025-07-04,2025-09-04,Resignation,False
+E02460,Niamh P.,Female,30-39,Permanent,2025-07-11,,,False
+E02461,Tomasz Q.,Female,30-39,Permanent,2025-07-03,,,False
+E02462,Grace R.,Female,<30,Permanent,2025-07-20,,,False
+E02463,David S.,Female,<30,Permanent,2025-07-08,,,False
+E02464,Ciara T.,Female,40-49,Permanent,2025-07-04,2025-09-15,Resignation,False
+E02465,Grace U.,Female,30-39,Permanent,2025-08-05,,,False
+E02466,Conor V.,Female,30-39,Permanent,2025-08-03,2025-10-29,Resignation,False
+E02467,Sinead W.,Female,30-39,Permanent,2025-08-09,2026-04-06,Resignation,False
+E02468,Conor X.,Male,30-39,Permanent,2025-08-11,,,False
+E02469,Priya Y.,Female,30-39,Permanent,2025-08-02,,,False
+E02470,Mary Z.,Female,60+,Permanent,2025-08-15,2026-08-11,Retirement,False
+E02471,Grace A.,Female,30-39,Permanent,2025-08-01,,,False
+E02472,Mary B.,Female,30-39,Permanent,2025-08-02,,,False
+E02473,Sarah C.,Female,30-39,Permanent,2025-08-23,2026-10-01,Transfer to other health body,False
+E02474,Aoife D.,Male,30-39,Permanent,2025-08-13,,,False
+E02475,Sean E.,Female,30-39,Permanent,2025-08-09,,,False
+E02476,Patrick F.,Female,<30,Permanent,2025-08-07,,,False
+E02477,Tomasz G.,Female,<30,Permanent,2025-08-04,2026-07-22,Resignation,False
+E02478,Sarah H.,Female,30-39,Permanent,2025-08-26,,,False
+E02479,Priya I.,Female,<30,Permanent,2025-08-31,,,False
+E02480,Ana J.,Female,30-39,Permanent,2025-08-23,,,False
+E02481,Ciaran K.,Female,30-39,Permanent,2025-08-17,,,False
+E02482,Sean L.,Female,<30,Temporary,2025-08-09,,,False
+E02483,Ana M.,Female,<30,Permanent,2025-08-29,,,False
+E02484,Mark N.,Female,<30,Permanent,2025-08-15,,,False
+E02485,Niamh O.,Female,40-49,Temporary,2025-08-29,,,False
+E02486,Ciaran P.,Female,30-39,Permanent,2025-09-15,,,False
+E02487,Sinead Q.,Female,<30,Temporary,2025-09-17,,,False
+E02488,Liam R.,Female,30-39,Permanent,2025-09-03,,,False
+E02489,Patrick S.,Female,30-39,Permanent,2025-09-16,,,False
+E02490,Ciaran T.,Female,30-39,Permanent,2025-09-28,2026-06-30,Resignation,False
+E02491,Rahul U.,Female,<30,Permanent,2025-09-07,,,False
+E02492,Grace V.,Female,30-39,Permanent,2025-09-27,,,False
+E02493,Ciara W.,Female,<30,Permanent,2025-09-10,,,False
+E02494,Rahul X.,Female,<30,Permanent,2025-09-26,,,False
+E02495,Tomasz Y.,Female,40-49,Permanent,2025-09-16,,,False
+E02496,Sean Z.,Male,30-39,Permanent,2025-09-18,,,False
+E02497,Priya A.,Female,<30,Permanent,2025-09-04,2026-06-07,Transfer to other health body,False
+E02498,Sinead B.,Female,<30,Permanent,2025-09-16,,,False
+E02499,Emma C.,Female,<30,Temporary,2025-09-15,,,False
+E02500,Conor D.,Female,30-39,Permanent,2025-09-25,,,False
+E02501,Sinead E.,Female,<30,Permanent,2025-09-29,,,False
+E02502,Niamh F.,Female,30-39,Permanent,2025-09-30,,,False
+E02503,Sarah G.,Female,30-39,Temporary,2025-09-06,,,False
+E02504,Mary H.,Female,<30,Temporary,2025-09-09,,,False
+E02505,Emma I.,Female,<30,Permanent,2025-09-14,,,False
+E02506,Aoife J.,Female,30-39,Permanent,2025-09-29,,,False
+E02507,Mary K.,Female,30-39,Temporary,2025-09-11,2026-08-13,End of contract,True
+E02508,Ciara L.,Female,40-49,Temporary,2025-09-08,,,True
+E02509,Mark M.,Female,30-39,Temporary,2025-09-14,2026-10-28,End of contract,True
+E02510,Emma N.,Male,30-39,Temporary,2025-09-10,2025-10-18,End of contract,True
+E02511,Aoife O.,Female,50-59,Temporary,2025-09-22,2026-05-09,End of contract,True
+E02512,Ciaran P.,Female,30-39,Temporary,2025-09-27,,,True
+E02513,Grace Q.,Female,<30,Temporary,2025-09-11,2026-03-27,End of contract,True
+E02514,Ana R.,Female,30-39,Permanent,2025-10-31,,,False
+E02515,Ciaran S.,Female,<30,Permanent,2025-10-22,,,False
+E02516,Priya T.,Female,30-39,Permanent,2025-10-09,,,False
+E02517,Niamh U.,Female,30-39,Permanent,2025-10-04,,,False
+E02518,Conor V.,Male,30-39,Temporary,2025-10-11,2026-03-03,Resignation,False
+E02519,Conor W.,Female,30-39,Permanent,2025-10-01,,,False
+E02520,Sinead X.,Male,<30,Permanent,2025-10-22,2026-06-08,Resignation,False
+E02521,John Y.,Female,<30,Permanent,2025-10-08,,,False
+E02522,Patrick Z.,Male,30-39,Permanent,2025-10-08,,,False
+E02523,Patrick A.,Male,30-39,Permanent,2025-10-31,,,False
+E02524,Sean B.,Female,30-39,Permanent,2025-10-22,2026-04-16,Resignation,False
+E02525,Ciaran C.,Female,60+,Permanent,2025-10-23,2026-08-28,Retirement,False
+E02526,Niamh D.,Female,<30,Permanent,2025-10-18,,,False
+E02527,Niamh E.,Female,30-39,Permanent,2025-10-23,,,False
+E02528,Conor F.,Female,30-39,Permanent,2025-10-10,,,False
+E02529,Mark G.,Female,30-39,Permanent,2025-10-17,,,False
+E02530,Niamh H.,Female,<30,Permanent,2025-10-03,,,False
+E02531,Ciaran I.,Female,<30,Permanent,2025-10-01,,,False
+E02532,Patrick J.,Female,30-39,Permanent,2025-10-26,2026-05-25,End of contract,False
+E02533,Liam K.,Female,<30,Permanent,2025-10-31,,,False
+E02534,Emma L.,Female,30-39,Permanent,2025-10-24,,,False
+E02535,Mark M.,Male,<30,Permanent,2025-10-13,,,False
+E02536,Aoife N.,Female,50-59,Permanent,2025-10-31,,,False
+E02537,Mark O.,Female,40-49,Permanent,2025-10-15,,,False
+E02538,Sinead P.,Female,40-49,Permanent,2025-10-02,,,False
+E02539,Ana Q.,Male,30-39,Temporary,2025-10-04,,,False
+E02540,Ana R.,Female,<30,Permanent,2025-10-20,,,False
+E02541,Tomasz S.,Female,<30,Permanent,2025-10-28,,,False
+E02542,John T.,Female,<30,Permanent,2025-10-29,,,False
+E02543,Ana U.,Female,<30,Permanent,2025-10-19,,,False
+E02544,Grace V.,Female,40-49,Permanent,2025-10-08,,,False
+E02545,Liam W.,Female,<30,Permanent,2025-10-18,,,False
+E02546,Grace X.,Female,<30,Permanent,2025-10-27,,,False
+E02547,David Y.,Female,40-49,Permanent,2025-10-16,,,False
+E02548,Priya Z.,Female,30-39,Permanent,2025-10-19,2026-07-31,Resignation,False
+E02549,Sinead A.,Female,<30,Permanent,2025-11-20,,,False
+E02550,Rahul B.,Female,30-39,Permanent,2025-11-01,,,False
+E02551,Ciara C.,Male,60+,Permanent,2025-11-23,2026-09-29,Retirement,False
+E02552,David D.,Male,40-49,Permanent,2025-11-05,,,False
+E02553,Mark E.,Female,30-39,Temporary,2025-11-06,2026-07-03,End of contract,False
+E02554,Tomasz F.,Female,30-39,Permanent,2025-11-27,2026-07-09,Resignation,False
+E02555,Liam G.,Male,30-39,Temporary,2025-11-02,,,False
+E02556,Mark H.,Female,<30,Temporary,2025-11-16,,,False
+E02557,Aoife I.,Female,40-49,Permanent,2025-11-01,,,False
+E02558,Priya J.,Female,30-39,Permanent,2025-11-09,,,False
+E02559,David K.,Female,40-49,Permanent,2025-11-18,,,False
+E02560,Conor L.,Female,30-39,Permanent,2025-11-29,,,False
+E02561,Sean M.,Male,30-39,Permanent,2025-11-30,2026-03-12,Resignation,False
+E02562,Conor N.,Female,30-39,Permanent,2025-11-21,2026-03-05,End of contract,False
+E02563,Emma O.,Female,30-39,Permanent,2025-11-30,,,False
+E02564,Liam P.,Female,<30,Permanent,2025-11-04,,,False
+E02565,Sinead Q.,Female,30-39,Permanent,2025-11-14,,,False
+E02566,John R.,Female,30-39,Temporary,2025-11-16,,,False
+E02567,Ciara S.,Female,<30,Permanent,2025-11-20,,,False
+E02568,Sean T.,Female,<30,Permanent,2025-11-13,,,False
+E02569,Liam U.,Female,<30,Permanent,2025-11-02,,,False
+E02570,Ciaran V.,Female,<30,Permanent,2025-11-18,,,False
+E02571,David W.,Female,<30,Permanent,2025-11-18,,,False
+E02572,Liam X.,Female,<30,Permanent,2025-11-15,,,False
+E02573,Conor Y.,Female,<30,Permanent,2025-11-13,,,False
+E02574,Sinead Z.,Female,30-39,Permanent,2025-11-27,,,False
+E02575,Patrick A.,Male,30-39,Permanent,2025-12-01,,,False
+E02576,Tomasz B.,Female,<30,Permanent,2025-12-24,,,False
+E02577,John C.,Male,40-49,Permanent,2025-12-07,,,False
+E02578,Grace D.,Female,30-39,Permanent,2025-12-18,,,False
+E02579,Sinead E.,Female,30-39,Permanent,2025-12-04,,,False
+E02580,Mary F.,Male,30-39,Permanent,2025-12-12,2026-08-23,Resignation,False
+E02581,John G.,Male,<30,Permanent,2025-12-18,2026-06-15,End of contract,False
+E02582,Emma H.,Female,30-39,Permanent,2025-12-26,2026-08-02,Resignation,False
+E02583,Sarah I.,Female,30-39,Temporary,2025-12-16,2026-06-11,Transfer to other health body,False
+E02584,Grace J.,Male,30-39,Permanent,2025-12-27,2026-06-14,Resignation,False
+E02585,Sarah K.,Female,<30,Permanent,2025-12-02,,,False
+E02586,Sean L.,Female,30-39,Permanent,2025-12-27,,,False
+E02587,Patrick M.,Female,60+,Temporary,2025-12-05,2026-04-26,Retirement,False
+E02588,Sinead N.,Female,<30,Permanent,2025-12-31,2026-06-15,Resignation,False
+E02589,David O.,Female,30-39,Permanent,2025-12-23,,,False
+E02590,Sinead P.,Female,30-39,Permanent,2025-12-02,,,False
+E02591,John Q.,Male,40-49,Permanent,2025-12-12,,,False
+E02592,Sarah R.,Male,40-49,Temporary,2025-12-04,,,False
+E02593,Conor S.,Female,30-39,Permanent,2025-12-26,2026-07-12,Resignation,False
+E02594,Aoife T.,Female,30-39,Permanent,2025-12-16,,,False
+E02595,Sinead U.,Female,30-39,Permanent,2025-12-14,2026-03-01,Resignation,False
+E02596,Ciaran V.,Female,30-39,Permanent,2025-12-03,,,False
+E02597,Niamh W.,Male,40-49,Permanent,2025-12-21,,,False
+E02598,Emma X.,Female,<30,Permanent,2025-12-23,,,False
+E02599,Mark Y.,Male,30-39,Permanent,2025-12-19,,,False
+E02600,Rahul Z.,Female,30-39,Permanent,2025-12-20,,,False
+E02601,David A.,Female,<30,Permanent,2025-12-28,,,False
+E02602,Grace B.,Male,40-49,Temporary,2025-12-12,2026-01-31,End of contract,True
+E02603,Conor C.,Female,30-39,Temporary,2025-12-17,,,True
+E02604,Ana D.,Male,30-39,Temporary,2025-12-20,,,True
+E02605,Niamh E.,Male,<30,Temporary,2025-12-11,2026-07-25,End of contract,True
+E02606,Tomasz F.,Male,30-39,Temporary,2025-12-22,,,True
+E02607,Mark G.,Female,30-39,Temporary,2025-12-26,,,True
+E02608,Aoife H.,Male,40-49,Temporary,2025-12-14,,,True
+E02609,Aoife I.,Female,<30,Permanent,2026-01-10,,,False
+E02610,John J.,Male,<30,Permanent,2026-01-25,2026-08-30,Resignation,False
+E02611,Mary K.,Female,30-39,Permanent,2026-01-24,2026-06-04,Resignation,False
+E02612,Sean L.,Male,<30,Permanent,2026-01-04,,,False
+E02613,Ana M.,Female,<30,Permanent,2026-01-23,,,False
+E02614,Ciaran N.,Female,50-59,Permanent,2026-01-04,2026-06-13,Retirement,False
+E02615,David O.,Male,30-39,Temporary,2026-01-18,,,False
+E02616,Liam P.,Female,<30,Permanent,2026-01-14,,,False
+E02617,Emma Q.,Female,30-39,Permanent,2026-01-26,,,False
+E02618,Niamh R.,Female,30-39,Permanent,2026-01-16,,,False
+E02619,Sarah S.,Female,30-39,Temporary,2026-01-22,,,False
+E02620,Patrick T.,Female,<30,Permanent,2026-01-14,,,False
+E02621,Sarah U.,Female,<30,Permanent,2026-01-11,,,False
+E02622,John V.,Female,30-39,Permanent,2026-01-23,,,False
+E02623,Emma W.,Female,30-39,Temporary,2026-01-11,,,False
+E02624,Ana X.,Male,30-39,Permanent,2026-01-28,,,False
+E02625,Niamh Y.,Male,30-39,Permanent,2026-01-14,,,False
+E02626,Sinead Z.,Female,<30,Permanent,2026-01-15,2026-08-13,End of contract,False
+E02627,Liam A.,Male,<30,Permanent,2026-01-10,,,False
+E02628,Sinead B.,Female,30-39,Permanent,2026-01-02,,,False
+E02629,Priya C.,Female,40-49,Permanent,2026-01-25,,,False
+E02630,Priya D.,Female,40-49,Temporary,2026-01-27,,,False
+E02631,Patrick E.,Female,<30,Permanent,2026-01-14,,,False
+E02632,Patrick F.,Female,<30,Permanent,2026-01-03,,,False
+E02633,Sean G.,Female,30-39,Permanent,2026-01-01,,,False
+E02634,Sean H.,Male,30-39,Permanent,2026-01-08,,,False
+E02635,Mark I.,Female,<30,Permanent,2026-01-11,,,False
+E02636,Niamh J.,Female,<30,Permanent,2026-01-25,,,False
+E02637,Emma K.,Male,30-39,Permanent,2026-01-19,,,False
+E02638,Ciara L.,Female,<30,Temporary,2026-01-10,,,True
+E02639,Mary M.,Female,40-49,Temporary,2026-01-12,2026-07-28,End of contract,True
+E02640,Grace N.,Female,40-49,Temporary,2026-01-04,2026-08-06,End of contract,True
+E02641,Niamh O.,Male,50-59,Temporary,2026-01-04,,,True
+E02642,Niamh P.,Female,50-59,Temporary,2026-01-25,2026-04-19,End of contract,True
+E02643,Ana Q.,Female,<30,Permanent,2026-02-01,,,False
+E02644,Niamh R.,Male,30-39,Permanent,2026-02-18,2026-08-17,End of contract,False
+E02645,John S.,Female,40-49,Permanent,2026-02-27,,,False
+E02646,Patrick T.,Male,<30,Permanent,2026-02-25,,,False
+E02647,Conor U.,Female,30-39,Permanent,2026-02-07,,,False
+E02648,Ana V.,Female,30-39,Permanent,2026-02-28,,,False
+E02649,Rahul W.,Female,<30,Permanent,2026-02-05,,,False
+E02650,Ciaran X.,Male,<30,Permanent,2026-02-10,,,False
+E02651,Rahul Y.,Female,<30,Permanent,2026-02-07,2026-03-26,Resignation,False
+E02652,Mary Z.,Female,<30,Permanent,2026-02-26,,,False
+E02653,Sean A.,Female,30-39,Permanent,2026-02-02,2026-09-29,Resignation,False
+E02654,Ciara B.,Female,40-49,Permanent,2026-02-25,,,False
+E02655,Ana C.,Female,40-49,Permanent,2026-02-25,,,False
+E02656,Ciara D.,Male,<30,Temporary,2026-02-09,,,False
+E02657,Grace E.,Female,<30,Permanent,2026-02-05,,,False
+E02658,Aoife F.,Male,30-39,Temporary,2026-02-13,,,False
+E02659,Emma G.,Female,30-39,Permanent,2026-02-14,,,False
+E02660,Rahul H.,Female,<30,Permanent,2026-02-01,,,False
+E02661,John I.,Female,<30,Permanent,2026-02-08,,,False
+E02662,Liam J.,Female,30-39,Permanent,2026-02-01,,,False
+E02663,Liam K.,Female,30-39,Permanent,2026-02-13,,,False
+E02664,Niamh L.,Female,30-39,Permanent,2026-02-10,,,False
+E02665,Sinead M.,Female,30-39,Permanent,2026-02-20,,,False
+E02666,Tomasz N.,Male,30-39,Permanent,2026-02-18,,,False
+E02667,David O.,Female,<30,Permanent,2026-02-20,,,False
+E02668,Sarah P.,Female,30-39,Permanent,2026-02-18,,,False
+E02669,Mary Q.,Female,<30,Temporary,2026-02-01,,,False
+E02670,Ciaran R.,Male,40-49,Temporary,2026-02-12,,,False
+E02671,Sean S.,Female,30-39,Permanent,2026-02-18,,,False
+E02672,Grace T.,Female,30-39,Permanent,2026-02-04,,,False
+E02673,Mary U.,Female,<30,Temporary,2026-02-11,,,False
+E02674,Ciaran V.,Female,<30,Temporary,2026-02-26,,,False
+E02675,Tomasz W.,Male,30-39,Temporary,2026-02-12,,,False
+E02676,David X.,Female,30-39,Temporary,2026-02-25,2026-06-11,End of contract,True
+E02677,John Y.,Male,60+,Temporary,2026-02-16,,,True
+E02678,Rahul Z.,Female,<30,Permanent,2026-03-18,,,False
+E02679,Ciara A.,Female,40-49,Permanent,2026-03-24,,,False
+E02680,Rahul B.,Male,<30,Permanent,2026-03-29,,,False
+E02681,Grace C.,Female,30-39,Permanent,2026-03-12,,,False
+E02682,Sarah D.,Female,30-39,Permanent,2026-03-20,,,False
+E02683,Rahul E.,Female,<30,Permanent,2026-03-05,,,False
+E02684,Mark F.,Female,30-39,Permanent,2026-03-07,,,False
+E02685,Ciara G.,Female,30-39,Permanent,2026-03-21,,,False
+E02686,Mary H.,Female,40-49,Permanent,2026-03-04,,,False
+E02687,Patrick I.,Male,30-39,Temporary,2026-03-31,,,False
+E02688,Sinead J.,Female,30-39,Permanent,2026-03-05,,,False
+E02689,Sinead K.,Female,30-39,Permanent,2026-03-07,,,False
+E02690,Mary L.,Female,<30,Permanent,2026-03-28,,,False
+E02691,Mary M.,Female,30-39,Permanent,2026-03-26,,,False
+E02692,Mary N.,Female,<30,Permanent,2026-03-17,,,False
+E02693,Mark O.,Male,30-39,Permanent,2026-03-29,,,False
+E02694,Conor P.,Male,<30,Permanent,2026-03-27,,,False
+E02695,Priya Q.,Female,30-39,Temporary,2026-03-08,,,False
+E02696,Ciaran R.,Female,30-39,Permanent,2026-03-21,,,False
+E02697,Liam S.,Male,<30,Permanent,2026-03-20,,,False
+E02698,Grace T.,Female,<30,Permanent,2026-03-21,,,False
+E02699,Ana U.,Female,30-39,Permanent,2026-03-25,,,False
+E02700,David V.,Female,<30,Permanent,2026-03-27,,,False
+E02701,Emma W.,Female,<30,Temporary,2026-03-14,,,False
+E02702,Ciara X.,Female,<30,Permanent,2026-03-21,,,False
+E02703,Ciaran Y.,Female,<30,Permanent,2026-03-23,,,False
+E02704,Rahul Z.,Female,<30,Permanent,2026-03-26,,,False
+E02705,Ciaran A.,Female,<30,Permanent,2026-03-26,,,False
+E02706,John B.,Male,<30,Permanent,2026-04-06,2026-05-20,Resignation,False
+E02707,Sinead C.,Female,<30,Permanent,2026-04-05,,,False
+E02708,Grace D.,Female,30-39,Permanent,2026-04-14,2026-07-12,Resignation,False
+E02709,Mary E.,Female,60+,Permanent,2026-04-09,2026-07-20,Retirement,False
+E02710,Ciaran F.,Male,30-39,Permanent,2026-04-05,,,False
+E02711,Sarah G.,Female,40-49,Permanent,2026-04-27,,,False
+E02712,Priya H.,Female,30-39,Permanent,2026-04-10,,,False
+E02713,Niamh I.,Female,<30,Permanent,2026-04-07,2026-10-03,End of contract,False
+E02714,Niamh J.,Female,30-39,Permanent,2026-04-24,,,False
+E02715,Mary K.,Male,<30,Permanent,2026-04-13,,,False
+E02716,Liam L.,Male,<30,Permanent,2026-04-25,,,False
+E02717,Ciara M.,Female,30-39,Permanent,2026-04-20,,,False
+E02718,Grace N.,Female,<30,Permanent,2026-04-23,,,False
+E02719,Sean O.,Female,40-49,Permanent,2026-04-30,2026-09-14,Resignation,False
+E02720,David P.,Male,40-49,Permanent,2026-04-29,,,False
+E02721,Aoife Q.,Female,30-39,Permanent,2026-04-15,,,False
+E02722,Mark R.,Male,<30,Permanent,2026-04-10,,,False
+E02723,John S.,Male,<30,Permanent,2026-04-24,,,False
+E02724,Mark T.,Female,30-39,Permanent,2026-04-05,,,False
+E02725,Ciaran U.,Female,<30,Permanent,2026-04-27,,,False
+E02726,Aoife V.,Female,40-49,Permanent,2026-04-30,,,False
+E02727,Aoife W.,Female,40-49,Temporary,2026-04-25,,,False
+E02728,David X.,Male,<30,Permanent,2026-04-12,,,False
+E02729,David Y.,Male,30-39,Permanent,2026-04-12,,,False
+E02730,Ana Z.,Female,<30,Temporary,2026-04-20,,,False
+E02731,Grace A.,Male,<30,Temporary,2026-04-03,2026-08-18,End of contract,True
+E02732,Rahul B.,Male,30-39,Temporary,2026-04-27,,,True
+E02733,David C.,Female,30-39,Temporary,2026-04-10,2026-10-11,End of contract,True
+E02734,Grace D.,Female,<30,Temporary,2026-05-30,,,False
+E02735,Sinead E.,Female,<30,Permanent,2026-05-09,2026-07-29,Career break,False
+E02736,Ciaran F.,Female,<30,Permanent,2026-05-14,,,False
+E02737,Rahul G.,Female,30-39,Temporary,2026-05-12,2026-07-28,Resignation,False
+E02738,Mary H.,Female,<30,Permanent,2026-05-18,,,False
+E02739,Sinead I.,Female,<30,Permanent,2026-05-27,,,False
+E02740,John J.,Male,<30,Permanent,2026-05-11,2026-08-29,End of contract,False
+E02741,Ciara K.,Female,30-39,Permanent,2026-05-15,,,False
+E02742,Liam L.,Female,<30,Temporary,2026-05-02,,,False
+E02743,Grace M.,Female,<30,Permanent,2026-05-07,,,False
+E02744,Mary N.,Female,30-39,Permanent,2026-05-28,,,False
+E02745,Liam O.,Female,40-49,Permanent,2026-05-16,,,False
+E02746,Mary P.,Female,<30,Permanent,2026-05-19,,,False
+E02747,Sinead Q.,Male,<30,Permanent,2026-05-24,,,False
+E02748,John R.,Female,30-39,Permanent,2026-05-11,,,False
+E02749,Conor S.,Male,<30,Temporary,2026-05-24,,,False
+E02750,Ana T.,Female,<30,Permanent,2026-05-11,,,False
+E02751,Aoife U.,Female,40-49,Permanent,2026-05-21,,,False
+E02752,Sarah V.,Female,30-39,Permanent,2026-05-28,,,False
+E02753,Patrick W.,Female,30-39,Temporary,2026-05-23,,,False
+E02754,Liam X.,Male,50-59,Permanent,2026-05-15,,,False
+E02755,Aoife Y.,Female,<30,Permanent,2026-05-15,,,False
+E02756,Ciara Z.,Female,<30,Permanent,2026-05-14,,,False
+E02757,Aoife A.,Female,<30,Permanent,2026-05-16,,,False
+E02758,Rahul B.,Female,50-59,Temporary,2026-05-26,,,True
+E02759,Conor C.,Female,30-39,Temporary,2026-05-07,,,True
+E02760,Ciara D.,Female,<30,Temporary,2026-05-18,2026-07-14,End of contract,True
+E02761,Patrick E.,Female,30-39,Temporary,2026-06-08,,,False
+E02762,Ciaran F.,Female,<30,Permanent,2026-06-22,,,False
+E02763,Niamh G.,Male,<30,Temporary,2026-06-25,,,False
+E02764,Grace H.,Female,60+,Permanent,2026-06-07,2026-07-21,Retirement,False
+E02765,Mary I.,Male,<30,Permanent,2026-06-28,,,False
+E02766,Patrick J.,Female,30-39,Permanent,2026-06-08,,,False
+E02767,Ana K.,Female,40-49,Permanent,2026-06-01,,,False
+E02768,Patrick L.,Female,<30,Permanent,2026-06-12,2026-09-21,Resignation,False
+E02769,Conor M.,Female,40-49,Temporary,2026-06-28,,,False
+E02770,Sarah N.,Female,<30,Permanent,2026-06-03,,,False
+E02771,Aoife O.,Female,30-39,Permanent,2026-06-03,,,False
+E02772,Grace P.,Female,50-59,Permanent,2026-06-24,,,False
+E02773,Ana Q.,Female,<30,Permanent,2026-06-28,,,False
+E02774,John R.,Female,<30,Permanent,2026-06-25,,,False
+E02775,David S.,Female,30-39,Permanent,2026-06-17,,,False
+E02776,Aoife T.,Female,30-39,Permanent,2026-06-21,,,False
+E02777,Tomasz U.,Female,<30,Permanent,2026-06-28,,,False
+E02778,Grace V.,Female,<30,Temporary,2026-06-16,,,False
+E02779,David W.,Female,<30,Permanent,2026-06-22,,,False
+E02780,Sinead X.,Female,<30,Permanent,2026-06-14,,,False
+E02781,Rahul Y.,Female,30-39,Temporary,2026-06-21,,,False
+E02782,Ana Z.,Female,30-39,Permanent,2026-06-20,,,False
+E02783,Patrick A.,Male,30-39,Permanent,2026-06-04,,,False
+E02784,Emma B.,Female,30-39,Permanent,2026-06-01,,,False
+E02785,Tomasz C.,Female,40-49,Permanent,2026-06-05,,,False
+E02786,Patrick D.,Female,30-39,Permanent,2026-06-27,,,False
+E02787,Sarah E.,Female,<30,Permanent,2026-06-19,,,False
+E02788,Mark F.,Female,<30,Permanent,2026-06-22,,,False
+E02789,Sinead G.,Female,30-39,Temporary,2026-06-26,,,True
+E02790,Sarah H.,Female,30-39,Temporary,2026-06-13,,,True
+E02791,Sinead I.,Female,30-39,Temporary,2026-07-14,,,False
+E02792,Conor J.,Male,<30,Temporary,2026-07-22,2026-10-29,Transfer to other health body,False
+E02793,Mark K.,Female,40-49,Permanent,2026-07-11,,,False
+E02794,Ana L.,Male,30-39,Permanent,2026-07-21,,,False
+E02795,Patrick M.,Female,40-49,Permanent,2026-07-01,,,False
+E02796,Emma N.,Female,40-49,Permanent,2026-07-20,,,False
+E02797,Mark O.,Female,30-39,Permanent,2026-07-12,,,False
+E02798,John P.,Female,30-39,Permanent,2026-07-27,,,False
+E02799,Tomasz Q.,Female,<30,Permanent,2026-07-11,,,False
+E02800,Sarah R.,Female,<30,Permanent,2026-07-15,,,False
+E02801,Sarah S.,Male,30-39,Permanent,2026-07-17,,,False
+E02802,Conor T.,Female,<30,Temporary,2026-07-14,,,False
+E02803,Ciara U.,Female,<30,Permanent,2026-07-11,2026-08-05,Resignation,False
+E02804,Rahul V.,Female,30-39,Permanent,2026-07-19,,,False
+E02805,Priya W.,Female,<30,Permanent,2026-07-03,,,False
+E02806,Patrick X.,Male,30-39,Permanent,2026-07-06,2026-08-12,Resignation,False
+E02807,Emma Y.,Female,<30,Permanent,2026-07-24,,,False
+E02808,Grace Z.,Female,30-39,Permanent,2026-07-07,,,False
+E02809,Sean A.,Female,30-39,Temporary,2026-07-31,,,False
+E02810,Sean B.,Female,30-39,Permanent,2026-07-24,,,False
+E02811,Patrick C.,Female,<30,Permanent,2026-07-26,,,False
+E02812,Rahul D.,Female,30-39,Permanent,2026-07-19,,,False
+E02813,Mark E.,Female,30-39,Temporary,2026-07-22,,,True
+E02814,Ciaran F.,Male,30-39,Temporary,2026-07-01,,,True
+E02815,Aoife G.,Male,40-49,Temporary,2026-07-12,,,True
+E02816,Sean H.,Female,30-39,Temporary,2026-07-03,,,True
+E02817,Niamh I.,Male,40-49,Temporary,2026-07-07,,,True
+E02818,Priya J.,Female,40-49,Permanent,2026-08-26,,,False
+E02819,Liam K.,Female,<30,Temporary,2026-08-05,,,False
+E02820,Mark L.,Female,40-49,Permanent,2026-08-30,2026-09-19,Resignation,False
+E02821,Emma M.,Female,40-49,Permanent,2026-08-02,,,False
+E02822,Sinead N.,Male,40-49,Permanent,2026-08-30,,,False
+E02823,Sarah O.,Female,<30,Permanent,2026-08-21,,,False
+E02824,John P.,Female,<30,Permanent,2026-08-12,,,False
+E02825,Mary Q.,Male,40-49,Permanent,2026-08-28,,,False
+E02826,Conor R.,Male,40-49,Permanent,2026-08-27,,,False
+E02827,Sean S.,Female,<30,Permanent,2026-08-01,,,False
+E02828,Ciara T.,Female,40-49,Temporary,2026-08-04,,,False
+E02829,Patrick U.,Female,<30,Permanent,2026-08-07,,,False
+E02830,David V.,Female,40-49,Permanent,2026-08-24,,,False
+E02831,Ana W.,Female,30-39,Permanent,2026-08-28,,,False
+E02832,Conor X.,Female,<30,Temporary,2026-08-12,,,False
+E02833,John Y.,Female,30-39,Temporary,2026-08-25,,,False
+E02834,Ciaran Z.,Male,30-39,Permanent,2026-08-25,,,False
+E02835,Mary A.,Male,<30,Permanent,2026-08-30,,,False
+E02836,Conor B.,Female,30-39,Permanent,2026-08-22,,,False
+E02837,Sean C.,Male,30-39,Permanent,2026-08-23,,,False
+E02838,Tomasz D.,Female,30-39,Permanent,2026-08-23,,,False
+E02839,Tomasz E.,Male,<30,Permanent,2026-08-26,,,False
+E02840,Sean F.,Male,<30,Temporary,2026-08-25,,,False
+E02841,Tomasz G.,Female,<30,Permanent,2026-08-09,,,False
+E02842,Mark H.,Male,40-49,Permanent,2026-08-14,,,False
+E02843,Priya I.,Female,<30,Permanent,2026-08-13,,,False
+E02844,Sean J.,Female,30-39,Permanent,2026-08-02,,,False
+E02845,Ciaran K.,Female,<30,Permanent,2026-09-02,,,False
+E02846,David L.,Female,<30,Permanent,2026-09-15,,,False
+E02847,Sinead M.,Female,30-39,Permanent,2026-09-13,,,False
+E02848,Mark N.,Female,<30,Permanent,2026-09-14,,,False
+E02849,Tomasz O.,Male,<30,Permanent,2026-09-03,,,False
+E02850,Liam P.,Female,<30,Permanent,2026-09-15,,,False
+E02851,Aoife Q.,Female,<30,Permanent,2026-09-06,,,False
+E02852,Conor R.,Male,40-49,Permanent,2026-09-27,,,False
+E02853,Ana S.,Female,30-39,Permanent,2026-09-15,,,False
+E02854,Grace T.,Female,<30,Temporary,2026-09-09,,,False
+E02855,Conor U.,Female,<30,Permanent,2026-09-22,,,False
+E02856,Tomasz V.,Male,30-39,Permanent,2026-09-17,,,False
+E02857,Aoife W.,Male,<30,Permanent,2026-09-25,,,False
+E02858,Patrick X.,Male,30-39,Permanent,2026-09-13,,,False
+E02859,Emma Y.,Female,<30,Permanent,2026-09-24,,,False
+E02860,Ciaran Z.,Female,30-39,Permanent,2026-10-15,,,False
+E02861,Mark A.,Female,<30,Permanent,2026-10-14,,,False
+E02862,John B.,Female,30-39,Permanent,2026-10-18,,,False
+E02863,Niamh C.,Male,40-49,Permanent,2026-10-18,,,False
+E02864,Sean D.,Female,30-39,Permanent,2026-10-06,,,False
+E02865,John E.,Female,<30,Temporary,2026-10-22,,,False
+E02866,John F.,Female,<30,Permanent,2026-10-11,,,False
+E02867,Grace G.,Male,<30,Permanent,2026-10-07,,,False
+E02868,Liam H.,Male,30-39,Permanent,2026-10-03,,,False
+E02869,Emma I.,Male,40-49,Permanent,2026-10-19,,,False
+E02870,John J.,Female,30-39,Permanent,2026-10-07,,,False
+E02871,Emma K.,Male,40-49,Permanent,2026-10-23,,,False
+E02872,Mark L.,Male,<30,Permanent,2026-10-11,,,False
+E02873,Grace M.,Female,40-49,Temporary,2026-10-31,,,False
+E02874,John N.,Female,<30,Temporary,2026-10-03,,,False
+E02875,Ciara O.,Female,30-39,Permanent,2026-10-27,,,False
+E02876,Ciaran P.,Female,30-39,Temporary,2026-10-03,,,False
+E02877,Conor Q.,Female,<30,Temporary,2026-10-24,,,False
+E02878,Ciaran R.,Male,<30,Permanent,2026-10-23,,,False
+E02879,Liam S.,Female,<30,Permanent,2026-10-15,,,False
+E02880,Liam T.,Female,30-39,Permanent,2026-10-16,,,False
+E02881,Sean U.,Male,40-49,Permanent,2026-10-26,,,False
+E02882,Patrick V.,Female,30-39,Permanent,2026-10-14,,,False

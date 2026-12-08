@@ -1,0 +1,2048 @@
+EmployeeID,MovementDate,DeptID,GradeCode,WTE,ContractType,MovementType,Reason,Headcount,IsVoluntary
+E01826,2024-01-01,S01-D01,GS01,1.0,Permanent,Starter,New hire,1,False
+E01108,2024-01-01,S02-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01834,2024-01-01,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01442,2024-01-01,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01853,2024-01-02,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01843,2024-01-03,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01875,2024-01-04,S02-D02,PC01,0.5,Temporary,Starter,New hire,1,False
+E00833,2024-01-04,S01-D07,GS03,0.8,Permanent,Leaver,Resignation,1,True
+E01620,2024-01-05,S05-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01493,2024-01-05,S04-D01,MD02,0.5,Permanent,Leaver,Resignation,1,True
+E00770,2024-01-05,S01-D06,MA03,0.8,Permanent,Leaver,Retirement,1,False
+E01876,2024-01-07,S01-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01841,2024-01-07,S02-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E01867,2024-01-07,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E00168,2024-01-07,S01-D02,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E00323,2024-01-08,S01-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01865,2024-01-08,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00718,2024-01-08,S01-D05,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01202,2024-01-09,S02-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E00598,2024-01-09,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E01831,2024-01-09,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E00687,2024-01-10,S01-D05,HS04,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01870,2024-01-10,S06-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E00389,2024-01-10,S01-D03,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E01869,2024-01-11,S06-D03,MA02,1.0,Temporary,Starter,New hire,1,False
+E00683,2024-01-11,S01-D05,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E01852,2024-01-12,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01851,2024-01-12,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E00803,2024-01-12,S01-D07,GS02,1.0,Permanent,Leaver,End of contract,1,False
+E01001,2024-01-13,S02-D02,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E00248,2024-01-13,S01-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00713,2024-01-14,S01-D05,HS04,1.0,Permanent,Leaver,Resignation,1,True
+E01846,2024-01-14,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01660,2024-01-15,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01594,2024-01-15,S04-D02,HS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01332,2024-01-16,S03-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E01012,2024-01-16,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01872,2024-01-16,S01-D02,NM03,0.5,Temporary,Starter,New hire,1,False
+E01458,2024-01-17,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01856,2024-01-17,S03-D02,PC01,0.8,Permanent,Starter,New hire,1,False
+E00402,2024-01-18,S01-D03,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E01861,2024-01-18,S03-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E01847,2024-01-19,S02-D03,GS01,1.0,Permanent,Starter,New hire,1,False
+E01873,2024-01-20,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01833,2024-01-20,S01-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E01874,2024-01-20,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01191,2024-01-20,S02-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01101,2024-01-20,S02-D02,PC01,0.5,Permanent,Leaver,Resignation,1,True
+E00957,2024-01-21,S02-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01321,2024-01-21,S03-D01,NM03,0.5,Permanent,Leaver,Retirement,1,False
+E01828,2024-01-22,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00348,2024-01-22,S01-D02,PC01,0.8,Permanent,Leaver,Resignation,1,True
+E01854,2024-01-22,S03-D01,HS03,1.0,Permanent,Starter,New hire,1,False
+E01208,2024-01-22,S02-D03,PC01,0.6,Permanent,Leaver,Resignation,1,True
+E01104,2024-01-22,S02-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01415,2024-01-22,S03-D02,HS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01849,2024-01-23,S02-D04,HS02,1.0,Permanent,Starter,New hire,1,False
+E01314,2024-01-24,S02-D06,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01437,2024-01-25,S03-D02,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00891,2024-01-25,S01-D08,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01850,2024-01-25,S02-D05,GS01,1.0,Permanent,Starter,New hire,1,False
+E01859,2024-01-25,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01659,2024-01-25,S05-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E01830,2024-01-27,S01-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E01862,2024-01-27,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00060,2024-01-27,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00876,2024-01-28,S01-D08,MA01,1.0,Permanent,Leaver,Resignation,1,True
+E01827,2024-01-29,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01514,2024-01-29,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01829,2024-01-29,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00954,2024-01-29,S02-D01,NM03,0.5,Permanent,Leaver,Dismissal,1,False
+E01737,2024-01-29,S05-D02,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E01512,2024-01-29,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00319,2024-01-30,S01-D02,PC01,0.5,Permanent,Leaver,Transfer to other health body,1,True
+E01877,2024-01-30,S02-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E00739,2024-01-30,S01-D06,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E01858,2024-01-31,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01722,2024-01-31,S05-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00885,2024-01-31,S01-D08,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01899,2024-02-01,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01888,2024-02-01,S02-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E01890,2024-02-01,S02-D04,MA03,0.6,Permanent,Starter,New hire,1,False
+E00229,2024-02-01,S01-D02,NM03,0.6,Permanent,Leaver,Resignation,1,True
+E00237,2024-02-01,S01-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E01891,2024-02-01,S02-D06,MA02,1.0,Permanent,Starter,New hire,1,False
+E01894,2024-02-01,S03-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E01179,2024-02-02,S02-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01712,2024-02-02,S05-D01,GS03,1.0,Permanent,Leaver,Dismissal,1,False
+E00761,2024-02-02,S01-D06,HS03,0.6,Permanent,Leaver,End of contract,1,False
+E01895,2024-02-02,S03-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E01329,2024-02-02,S03-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E01423,2024-02-03,S03-D02,HS02,1.0,Permanent,Leaver,Retirement,1,False
+E01886,2024-02-03,S01-D05,MA03,0.8,Permanent,Starter,New hire,1,False
+E01018,2024-02-03,S02-D02,MD03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01828,2024-02-04,S01-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00484,2024-02-05,S01-D03,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E01481,2024-02-05,S03-D03,MA03,0.6,Permanent,Leaver,Resignation,1,True
+E01884,2024-02-05,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00759,2024-02-06,S01-D06,HS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01672,2024-02-06,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E00046,2024-02-07,S01-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E01893,2024-02-07,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01897,2024-02-07,S05-D01,NM02,1.0,Permanent,Starter,New hire,1,False
+E00897,2024-02-08,S01-D08,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E00354,2024-02-09,S01-D02,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E00212,2024-02-09,S01-D02,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E01072,2024-02-10,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01325,2024-02-11,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00702,2024-02-11,S01-D05,HS04,1.0,Permanent,Leaver,Retirement,1,False
+E01896,2024-02-13,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01892,2024-02-14,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01881,2024-02-14,S01-D01,MA03,0.6,Permanent,Starter,New hire,1,False
+E00429,2024-02-14,S01-D03,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E00404,2024-02-15,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00805,2024-02-17,S01-D07,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E01880,2024-02-17,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E01887,2024-02-18,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00497,2024-02-18,S01-D03,NM03,0.6,Permanent,Leaver,Resignation,1,True
+E01879,2024-02-19,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01781,2024-02-19,S06-D02,MA02,1.0,Permanent,Leaver,Career break,1,True
+E00913,2024-02-19,S02-D01,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E01580,2024-02-20,S04-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01889,2024-02-20,S02-D03,NM03,1.0,Temporary,Starter,New hire,1,False
+E00241,2024-02-21,S01-D02,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E01882,2024-02-21,S01-D02,MD01,0.5,Permanent,Starter,New hire,1,False
+E00250,2024-02-23,S01-D02,NM03,0.5,Permanent,Leaver,End of contract,1,False
+E01900,2024-02-23,S01-D01,PC01,0.8,Temporary,Starter,New hire,1,False
+E01333,2024-02-24,S03-D01,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E01851,2024-02-24,S02-D05,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E01878,2024-02-25,S01-D01,NM03,0.6,Temporary,Starter,New hire,1,False
+E01568,2024-02-25,S04-D02,MD01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00299,2024-02-25,S01-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E00161,2024-02-26,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00632,2024-02-26,S01-D04,NM04,1.0,Permanent,Leaver,End of contract,1,False
+E01885,2024-02-27,S01-D03,NM03,0.8,Temporary,Starter,New hire,1,False
+E01883,2024-02-28,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01242,2024-02-28,S02-D04,HS02,1.0,Permanent,Leaver,End of contract,1,False
+E01086,2024-02-28,S02-D02,NM03,0.5,Permanent,Leaver,Retirement,1,False
+E00746,2024-02-29,S01-D06,HS02,0.8,Permanent,Leaver,Retirement,1,False
+E01898,2024-02-29,S05-D01,PC01,0.5,Permanent,Starter,New hire,1,False
+E00908,2024-03-01,S01-D08,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01783,2024-03-01,S06-D02,MA02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00814,2024-03-01,S01-D07,GS02,1.0,Permanent,Leaver,Death in service,1,False
+E00930,2024-03-01,S02-D01,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E01910,2024-03-02,S02-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E00776,2024-03-02,S01-D07,GS01,1.0,Permanent,Leaver,Retirement,1,False
+E01918,2024-03-03,S06-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E01867,2024-03-03,S05-D01,GS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01911,2024-03-03,S02-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00798,2024-03-03,S01-D07,GS02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00388,2024-03-04,S01-D03,MD01,1.0,Permanent,Leaver,Retirement,1,False
+E01089,2024-03-05,S02-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01765,2024-03-05,S06-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01553,2024-03-06,S04-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01908,2024-03-08,S02-D01,MA03,1.0,Temporary,Starter,New hire,1,False
+E01902,2024-03-09,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E01913,2024-03-09,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01917,2024-03-11,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01885,2024-03-11,S01-D03,NM03,0.8,Temporary,Leaver,Resignation,1,True
+E01798,2024-03-12,S06-D02,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E01919,2024-03-12,S06-D03,MA01,1.0,Permanent,Starter,New hire,1,False
+E01021,2024-03-13,S02-D02,NM02,1.0,Permanent,Leaver,Retirement,1,False
+E00279,2024-03-13,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01801,2024-03-13,S06-D03,MA01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01409,2024-03-13,S03-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E00681,2024-03-15,S01-D05,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E01914,2024-03-15,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E00410,2024-03-16,S01-D03,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E01309,2024-03-16,S02-D06,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E00351,2024-03-16,S01-D02,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E01257,2024-03-17,S02-D05,GS02,1.0,Permanent,Leaver,End of contract,1,False
+E01904,2024-03-17,S01-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E01921,2024-03-17,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01901,2024-03-18,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E01611,2024-03-19,S04-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01915,2024-03-19,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00749,2024-03-19,S01-D06,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E01614,2024-03-20,S04-D02,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E00468,2024-03-21,S01-D03,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E01912,2024-03-21,S02-D04,HS04,0.8,Permanent,Starter,New hire,1,False
+E00616,2024-03-21,S01-D04,NM04,1.0,Permanent,Leaver,Career break,1,True
+E01920,2024-03-22,S03-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E00027,2024-03-22,S01-D01,MD03,0.8,Permanent,Leaver,Resignation,1,True
+E01213,2024-03-22,S02-D03,GS01,0.5,Permanent,Leaver,Resignation,1,True
+E00822,2024-03-23,S01-D07,GS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00634,2024-03-23,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E00041,2024-03-24,S01-D01,NM02,1.0,Permanent,Leaver,End of contract,1,False
+E01906,2024-03-24,S01-D03,NM03,0.6,Permanent,Starter,New hire,1,False
+E00915,2024-03-25,S02-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01909,2024-03-25,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01338,2024-03-25,S03-D01,NM03,0.8,Permanent,Leaver,Retirement,1,False
+E00017,2024-03-26,S01-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00093,2024-03-26,S01-D01,NM03,0.5,Permanent,Leaver,Transfer to other health body,1,True
+E01595,2024-03-27,S04-D02,HS03,1.0,Permanent,Leaver,Resignation,1,True
+E00940,2024-03-27,S02-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01905,2024-03-29,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E01907,2024-03-29,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E01916,2024-03-30,S05-D01,NM02,0.6,Permanent,Starter,New hire,1,False
+E01903,2024-03-31,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00849,2024-03-31,S01-D07,GS03,1.0,Permanent,Leaver,End of contract,1,False
+E01933,2024-04-01,S02-D06,NM01,1.0,Permanent,Starter,New hire,1,False
+E00292,2024-04-01,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00296,2024-04-01,S01-D02,NM03,0.5,Permanent,Leaver,Retirement,1,False
+E01924,2024-04-01,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E00014,2024-04-02,S01-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00780,2024-04-02,S01-D07,GS01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01627,2024-04-02,S05-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01671,2024-04-02,S05-D01,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00752,2024-04-03,S01-D06,HS02,0.8,Permanent,Leaver,End of contract,1,False
+E00966,2024-04-03,S02-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00943,2024-04-03,S02-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00817,2024-04-04,S01-D07,GS02,1.0,Permanent,Leaver,Retirement,1,False
+E01936,2024-04-04,S04-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01935,2024-04-05,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01035,2024-04-06,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01219,2024-04-06,S02-D04,HS04,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01922,2024-04-07,S01-D02,NM03,0.6,Permanent,Starter,New hire,1,False
+E01139,2024-04-07,S02-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01863,2024-04-08,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01937,2024-04-08,S05-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E01923,2024-04-10,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01113,2024-04-10,S02-D02,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E00244,2024-04-11,S01-D02,NM03,1.0,Permanent,Leaver,Career break,1,True
+E01225,2024-04-11,S02-D04,HS04,1.0,Permanent,Leaver,End of contract,1,False
+E00604,2024-04-11,S01-D04,NM04,0.6,Permanent,Leaver,Career break,1,True
+E00030,2024-04-11,S01-D01,MD03,1.0,Permanent,Leaver,Dismissal,1,False
+E01926,2024-04-12,S01-D06,HS01,0.6,Permanent,Starter,New hire,1,False
+E01925,2024-04-12,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E01934,2024-04-13,S03-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00236,2024-04-14,S01-D02,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00505,2024-04-14,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01938,2024-04-14,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E01940,2024-04-15,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E01939,2024-04-15,S01-D06,MA03,0.8,Permanent,Starter,New hire,1,False
+E01246,2024-04-15,S02-D05,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E01928,2024-04-16,S02-D01,NM03,0.6,Permanent,Starter,New hire,1,False
+E00898,2024-04-17,S01-D08,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01932,2024-04-17,S02-D04,HS04,0.6,Permanent,Starter,New hire,1,False
+E01929,2024-04-17,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01290,2024-04-19,S02-D05,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E01381,2024-04-19,S03-D01,HS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00490,2024-04-19,S01-D03,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00337,2024-04-19,S01-D02,PC01,0.8,Permanent,Leaver,Transfer to other health body,1,True
+E01931,2024-04-20,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01452,2024-04-20,S03-D02,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E01943,2024-04-20,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01930,2024-04-21,S02-D02,NM03,0.6,Permanent,Starter,New hire,1,False
+E00796,2024-04-21,S01-D07,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E00521,2024-04-21,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00851,2024-04-22,S01-D07,GS03,0.8,Permanent,Leaver,Resignation,1,True
+E01754,2024-04-22,S06-D01,MA02,0.5,Permanent,Leaver,Resignation,1,True
+E00349,2024-04-23,S01-D02,PC01,0.5,Permanent,Leaver,Resignation,1,True
+E00538,2024-04-23,S01-D03,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E01641,2024-04-23,S05-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00452,2024-04-23,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01791,2024-04-24,S06-D02,MA03,0.6,Permanent,Leaver,Dismissal,1,False
+E00224,2024-04-24,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00385,2024-04-24,S01-D03,MD01,1.0,Permanent,Leaver,Career break,1,True
+E01474,2024-04-25,S03-D03,MA03,0.5,Permanent,Leaver,Resignation,1,True
+E00067,2024-04-26,S01-D01,NM03,0.5,Permanent,Leaver,Retirement,1,False
+E01944,2024-04-26,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01942,2024-04-26,S01-D08,MA01,1.0,Permanent,Starter,New hire,1,False
+E01927,2024-04-27,S02-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E01941,2024-04-28,S01-D07,GS03,0.8,Permanent,Starter,New hire,1,False
+E00001,2024-04-28,S01-D01,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E00863,2024-05-01,S01-D07,GS03,0.6,Permanent,Leaver,Resignation,1,True
+E01947,2024-05-01,S01-D03,NM02,1.0,Temporary,Starter,New hire,1,False
+E01953,2024-05-03,S01-D05,MA03,1.0,Permanent,Starter,New hire,1,False
+E01447,2024-05-04,S03-D02,PC01,0.5,Permanent,Leaver,Transfer to other health body,1,True
+E01950,2024-05-05,S03-D01,HS02,0.5,Permanent,Starter,New hire,1,False
+E00477,2024-05-06,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01196,2024-05-06,S02-D03,PC01,0.8,Permanent,Leaver,Resignation,1,True
+E00727,2024-05-07,S01-D06,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E00729,2024-05-08,S01-D06,HS01,1.0,Permanent,Leaver,End of contract,1,False
+E01948,2024-05-09,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01480,2024-05-09,S03-D03,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E00078,2024-05-10,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00117,2024-05-11,S01-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01390,2024-05-13,S03-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01945,2024-05-15,S01-D01,MD01,1.0,Temporary,Starter,New hire,1,False
+E00179,2024-05-15,S01-D02,MD03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00533,2024-05-16,S01-D03,PC01,0.5,Permanent,Leaver,Resignation,1,True
+E01426,2024-05-16,S03-D02,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E00132,2024-05-16,S01-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01665,2024-05-17,S05-D01,PC01,0.8,Permanent,Leaver,Retirement,1,False
+E01009,2024-05-18,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01956,2024-05-18,S05-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01958,2024-05-19,S01-D03,NM03,0.6,Temporary,Starter,New hire,1,False
+E01557,2024-05-19,S04-D01,PC01,0.6,Permanent,Leaver,Resignation,1,True
+E00550,2024-05-20,S01-D03,GS01,1.0,Permanent,Leaver,Retirement,1,False
+E01515,2024-05-20,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00541,2024-05-20,S01-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01951,2024-05-20,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E00984,2024-05-21,S02-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E01876,2024-05-23,S01-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E00204,2024-05-23,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01749,2024-05-24,S06-D01,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01957,2024-05-24,S01-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E01955,2024-05-24,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E01675,2024-05-25,S05-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E01952,2024-05-25,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00500,2024-05-25,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00417,2024-05-25,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01382,2024-05-26,S03-D01,HS03,1.0,Permanent,Leaver,Resignation,1,True
+E00317,2024-05-27,S01-D02,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E00961,2024-05-28,S02-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00088,2024-05-28,S01-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00912,2024-05-28,S02-D01,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E01786,2024-05-29,S06-D02,MA02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01116,2024-05-29,S02-D02,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E00816,2024-05-30,S01-D07,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E00375,2024-05-30,S01-D02,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E01946,2024-05-30,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E01756,2024-05-30,S06-D01,MA02,0.8,Permanent,Leaver,Resignation,1,True
+E00416,2024-05-30,S01-D03,MD03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01099,2024-05-30,S02-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01949,2024-05-31,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01954,2024-05-31,S02-D03,PC01,0.6,Permanent,Starter,New hire,1,False
+E01966,2024-06-02,S03-D01,NM03,0.5,Permanent,Starter,New hire,1,False
+E01975,2024-06-02,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E00381,2024-06-03,S01-D03,MD01,1.0,Permanent,Leaver,Retirement,1,False
+E00033,2024-06-04,S01-D01,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E01973,2024-06-05,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01142,2024-06-05,S02-D03,MD03,0.8,Permanent,Leaver,Dismissal,1,False
+E01961,2024-06-06,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01960,2024-06-07,S02-D01,MD01,1.0,Permanent,Starter,New hire,1,False
+E01653,2024-06-07,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E00036,2024-06-07,S01-D01,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E01952,2024-06-08,S01-D03,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E01365,2024-06-08,S03-D01,HS01,1.0,Permanent,Leaver,End of contract,1,False
+E01024,2024-06-09,S02-D02,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E01000,2024-06-09,S02-D02,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E01962,2024-06-10,S03-D01,HS03,0.5,Permanent,Starter,New hire,1,False
+E00421,2024-06-11,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01711,2024-06-12,S05-D01,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E01612,2024-06-12,S04-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01019,2024-06-13,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01969,2024-06-13,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E00122,2024-06-13,S01-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E01371,2024-06-13,S03-D01,HS02,1.0,Permanent,Leaver,End of contract,1,False
+E01971,2024-06-14,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01495,2024-06-14,S04-D01,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E01965,2024-06-14,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01963,2024-06-14,S03-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E01821,2024-06-15,S06-D04,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01974,2024-06-16,S04-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E00585,2024-06-17,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E00617,2024-06-17,S01-D04,NM04,1.0,Permanent,Leaver,End of contract,1,False
+E00688,2024-06-18,S01-D05,HS04,1.0,Permanent,Leaver,Resignation,1,True
+E01049,2024-06-18,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01972,2024-06-18,S02-D05,GS01,1.0,Temporary,Starter,New hire,1,False
+E01879,2024-06-19,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00665,2024-06-20,S01-D04,PC02,1.0,Permanent,Leaver,Resignation,1,True
+E00280,2024-06-20,S01-D02,NM03,0.8,Permanent,Leaver,Retirement,1,False
+E01327,2024-06-20,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01051,2024-06-21,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01959,2024-06-21,S01-D02,PC01,0.8,Permanent,Starter,New hire,1,False
+E00178,2024-06-22,S01-D02,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E01970,2024-06-23,S01-D08,MA03,1.0,Permanent,Starter,New hire,1,False
+E01453,2024-06-25,S03-D02,PC01,0.5,Permanent,Leaver,End of contract,1,False
+E01492,2024-06-25,S04-D01,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E01968,2024-06-25,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E01967,2024-06-26,S03-D03,MA03,0.6,Permanent,Starter,New hire,1,False
+E01976,2024-06-26,S05-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E00182,2024-06-27,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01964,2024-06-29,S04-D02,HS02,1.0,Temporary,Starter,New hire,1,False
+E00011,2024-06-29,S01-D01,MD02,0.6,Permanent,Leaver,End of contract,1,False
+E00418,2024-06-29,S01-D03,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E00012,2024-07-01,S01-D01,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E01998,2024-07-01,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E01607,2024-07-01,S04-D02,HS02,0.8,Permanent,Leaver,Resignation,1,True
+E01992,2024-07-02,S01-D02,NM03,0.5,Permanent,Starter,New hire,1,False
+E01988,2024-07-03,S03-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E01999,2024-07-03,S01-D07,GS01,1.0,Permanent,Starter,New hire,1,False
+E00928,2024-07-03,S02-D01,MD03,0.8,Permanent,Leaver,Resignation,1,True
+E01062,2024-07-03,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E01688,2024-07-04,S05-D01,PC01,0.6,Permanent,Leaver,Resignation,1,True
+E00567,2024-07-04,S01-D04,MD01,0.8,Permanent,Leaver,Transfer to other health body,1,True
+E01984,2024-07-04,S02-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E00929,2024-07-06,S02-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01987,2024-07-07,S03-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E01914,2024-07-07,S03-D02,PC01,1.0,Permanent,Leaver,Career break,1,True
+E01538,2024-07-08,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01994,2024-07-08,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02004,2024-07-08,S02-D06,MA03,1.0,Permanent,Starter,New hire,1,False
+E00034,2024-07-08,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01905,2024-07-09,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01795,2024-07-09,S06-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01991,2024-07-10,S01-D02,NM03,0.6,Permanent,Starter,New hire,1,False
+E01810,2024-07-10,S06-D03,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01007,2024-07-10,S02-D02,MD02,0.5,Permanent,Leaver,Resignation,1,True
+E00638,2024-07-11,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E02009,2024-07-11,S02-D02,GS03,1.0,Temporary,Starter,New hire,1,False
+E01989,2024-07-11,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00398,2024-07-12,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00188,2024-07-12,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01978,2024-07-13,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E01986,2024-07-13,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01564,2024-07-14,S04-D01,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E02008,2024-07-14,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01993,2024-07-15,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E01214,2024-07-15,S02-D03,GS01,0.5,Permanent,Leaver,Resignation,1,True
+E00181,2024-07-15,S01-D02,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E01997,2024-07-15,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00169,2024-07-15,S01-D02,MD02,0.8,Permanent,Leaver,Retirement,1,False
+E01981,2024-07-16,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01980,2024-07-16,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01140,2024-07-16,S02-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00016,2024-07-16,S01-D01,MD02,0.5,Permanent,Leaver,Resignation,1,True
+E00215,2024-07-16,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00620,2024-07-17,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E02011,2024-07-18,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02010,2024-07-19,S02-D04,HS04,1.0,Permanent,Starter,New hire,1,False
+E01985,2024-07-19,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02000,2024-07-19,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E01996,2024-07-19,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E01247,2024-07-20,S02-D05,GS01,1.0,Permanent,Leaver,End of contract,1,False
+E01947,2024-07-20,S01-D03,NM02,1.0,Temporary,Leaver,Resignation,1,True
+E02003,2024-07-20,S02-D05,GS02,1.0,Temporary,Starter,New hire,1,False
+E00405,2024-07-20,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01436,2024-07-21,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E00184,2024-07-21,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02001,2024-07-22,S02-D02,NM02,1.0,Temporary,Starter,New hire,1,False
+E01995,2024-07-22,S03-D01,NM03,0.5,Temporary,Starter,New hire,1,False
+E00473,2024-07-22,S01-D03,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01982,2024-07-23,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E01045,2024-07-23,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01704,2024-07-23,S05-D01,GS02,1.0,Permanent,Leaver,End of contract,1,False
+E00403,2024-07-23,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01990,2024-07-23,S05-D02,HS01,1.0,Permanent,Starter,New hire,1,False
+E00352,2024-07-24,S01-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01977,2024-07-24,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01796,2024-07-24,S06-D02,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E02007,2024-07-24,S01-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E02002,2024-07-25,S02-D03,GS01,0.5,Permanent,Starter,New hire,1,False
+E00341,2024-07-25,S01-D02,PC01,1.0,Permanent,Leaver,Career break,1,True
+E01682,2024-07-26,S05-D01,PC01,0.8,Permanent,Leaver,Transfer to other health body,1,True
+E00667,2024-07-26,S01-D04,PC02,1.0,Permanent,Leaver,Resignation,1,True
+E01860,2024-07-26,S03-D03,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E00370,2024-07-28,S01-D02,GS03,0.8,Permanent,Leaver,End of contract,1,False
+E00660,2024-07-29,S01-D04,PC02,0.5,Permanent,Leaver,Resignation,1,True
+E00413,2024-07-29,S01-D03,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02006,2024-07-29,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E00919,2024-07-29,S02-D01,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02005,2024-07-30,S04-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E01979,2024-07-30,S04-D02,MD01,1.0,Permanent,Starter,New hire,1,False
+E00256,2024-07-30,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01983,2024-07-31,S01-D08,MA02,1.0,Temporary,Starter,New hire,1,False
+E01902,2024-07-31,S01-D02,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E02020,2024-08-03,S01-D07,GS02,1.0,Temporary,Starter,New hire,1,False
+E00163,2024-08-03,S01-D02,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E01877,2024-08-04,S02-D02,PC01,1.0,Temporary,Leaver,End of contract,1,False
+E00013,2024-08-04,S01-D01,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E00920,2024-08-04,S02-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01734,2024-08-04,S05-D02,PC01,1.0,Permanent,Leaver,Career break,1,True
+E00861,2024-08-05,S01-D07,GS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02023,2024-08-06,S06-D03,MA01,1.0,Permanent,Starter,New hire,1,False
+E02028,2024-08-06,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02017,2024-08-08,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E00183,2024-08-08,S01-D02,MD03,1.0,Permanent,Leaver,Career break,1,True
+E02013,2024-08-10,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E00411,2024-08-11,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01085,2024-08-11,S02-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E00645,2024-08-13,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E00343,2024-08-13,S01-D02,PC01,0.6,Permanent,Leaver,Resignation,1,True
+E00291,2024-08-14,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01713,2024-08-14,S05-D01,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E01536,2024-08-14,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01079,2024-08-15,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E01311,2024-08-16,S02-D06,MA03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00406,2024-08-16,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00544,2024-08-16,S01-D03,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E01516,2024-08-16,S04-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02018,2024-08-16,S01-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02016,2024-08-17,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00775,2024-08-17,S01-D07,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E02027,2024-08-17,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02019,2024-08-18,S01-D06,HS02,1.0,Permanent,Starter,New hire,1,False
+E01149,2024-08-18,S02-D03,NM03,0.6,Permanent,Leaver,Transfer to other health body,1,True
+E02029,2024-08-19,S02-D03,PC01,0.8,Permanent,Starter,New hire,1,False
+E02024,2024-08-20,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01872,2024-08-21,S01-D02,NM03,0.5,Temporary,Leaver,End of contract,1,False
+E02014,2024-08-21,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02030,2024-08-22,S03-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E02026,2024-08-22,S03-D03,MA03,0.5,Permanent,Starter,New hire,1,False
+E00025,2024-08-23,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02012,2024-08-23,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02021,2024-08-24,S03-D01,NM03,0.8,Permanent,Starter,New hire,1,False
+E00309,2024-08-24,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00516,2024-08-24,S01-D03,NM03,1.0,Permanent,Leaver,Death in service,1,False
+E00032,2024-08-24,S01-D01,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E01265,2024-08-24,S02-D05,GS02,1.0,Permanent,Leaver,Retirement,1,False
+E01599,2024-08-25,S04-D02,HS03,1.0,Permanent,Leaver,End of contract,1,False
+E02022,2024-08-25,S06-D02,MA02,1.0,Permanent,Starter,New hire,1,False
+E01386,2024-08-25,S03-D01,HS03,1.0,Permanent,Leaver,Resignation,1,True
+E00024,2024-08-25,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00472,2024-08-26,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00035,2024-08-26,S01-D01,MD03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01775,2024-08-27,S06-D02,MA01,1.0,Permanent,Leaver,Resignation,1,True
+E00903,2024-08-28,S01-D08,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01033,2024-08-28,S02-D02,NM03,0.8,Permanent,Leaver,Death in service,1,False
+E00170,2024-08-31,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02015,2024-08-31,S04-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E00211,2024-08-31,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01253,2024-08-31,S02-D05,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E02025,2024-08-31,S02-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E00314,2024-09-02,S01-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02057,2024-09-03,S03-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E02044,2024-09-03,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02039,2024-09-03,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02054,2024-09-04,S01-D03,PC01,1.0,Temporary,Starter,New hire,1,False
+E02034,2024-09-04,S01-D05,HS04,1.0,Temporary,Starter,New hire,1,False
+E02032,2024-09-04,S01-D02,MD01,1.0,Temporary,Starter,New hire,1,False
+E02035,2024-09-07,S01-D06,HS01,1.0,Permanent,Starter,New hire,1,False
+E02047,2024-09-07,S06-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E00331,2024-09-07,S01-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02048,2024-09-08,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02038,2024-09-08,S01-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E02025,2024-09-08,S02-D03,MD03,1.0,Permanent,Leaver,Career break,1,True
+E01205,2024-09-09,S02-D03,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02049,2024-09-10,S01-D07,GS01,1.0,Permanent,Starter,New hire,1,False
+E02053,2024-09-10,S06-D02,MA03,0.6,Permanent,Starter,New hire,1,False
+E02040,2024-09-11,S01-D06,HS02,0.8,Temporary,Starter,New hire,1,False
+E02045,2024-09-11,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E02055,2024-09-11,S01-D03,GS01,1.0,Permanent,Starter,New hire,1,False
+E02031,2024-09-12,S01-D02,MD01,0.5,Permanent,Starter,New hire,1,False
+E02050,2024-09-13,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E00594,2024-09-13,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E01385,2024-09-13,S03-D01,HS03,1.0,Permanent,Leaver,End of contract,1,False
+E01858,2024-09-14,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02041,2024-09-14,S01-D06,HS03,1.0,Permanent,Starter,New hire,1,False
+E02043,2024-09-15,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02051,2024-09-15,S01-D07,GS02,1.0,Temporary,Starter,New hire,1,False
+E02046,2024-09-15,S03-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02059,2024-09-17,S03-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E01927,2024-09-17,S02-D01,MD03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02060,2024-09-18,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E01487,2024-09-18,S04-D01,MD01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02042,2024-09-19,S01-D06,HS03,0.6,Permanent,Starter,New hire,1,False
+E01118,2024-09-20,S02-D02,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02062,2024-09-20,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E00061,2024-09-20,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02036,2024-09-21,S01-D08,MA02,1.0,Permanent,Starter,New hire,1,False
+E01063,2024-09-21,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02037,2024-09-22,S02-D06,MA03,1.0,Temporary,Starter,New hire,1,False
+E01235,2024-09-23,S02-D04,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E01251,2024-09-23,S02-D05,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E02058,2024-09-24,S06-D01,MA02,0.8,Temporary,Starter,New hire,1,False
+E02061,2024-09-25,S05-D01,PC01,0.8,Permanent,Starter,New hire,1,False
+E02052,2024-09-25,S03-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E00825,2024-09-26,S01-D07,GS03,0.5,Permanent,Leaver,Retirement,1,False
+E02033,2024-09-26,S01-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E00235,2024-09-26,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02056,2024-09-27,S03-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E01581,2024-09-27,S04-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E01725,2024-09-28,S05-D02,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E00643,2024-09-29,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E00866,2024-10-01,S01-D07,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01028,2024-10-01,S02-D02,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E00973,2024-10-01,S02-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02085,2024-10-01,S02-D02,GS03,1.0,Temporary,Starter,New hire,1,False
+E01141,2024-10-02,S02-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00773,2024-10-02,S01-D07,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E02075,2024-10-04,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E02065,2024-10-04,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02079,2024-10-05,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E00015,2024-10-05,S01-D01,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E01241,2024-10-05,S02-D04,HS02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01900,2024-10-06,S01-D01,PC01,0.8,Temporary,Leaver,End of contract,1,False
+E02066,2024-10-08,S01-D03,NM02,1.0,Permanent,Starter,New hire,1,False
+E02074,2024-10-09,S04-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02089,2024-10-10,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00414,2024-10-10,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01674,2024-10-11,S05-D01,PC01,0.6,Permanent,Leaver,End of contract,1,False
+E00485,2024-10-11,S01-D03,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02082,2024-10-11,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00116,2024-10-11,S01-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E00050,2024-10-12,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02063,2024-10-12,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E00288,2024-10-12,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02071,2024-10-13,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01975,2024-10-15,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02094,2024-10-16,S04-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E01873,2024-10-16,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E00711,2024-10-17,S01-D05,HS04,0.8,Permanent,Leaver,Resignation,1,True
+E02096,2024-10-17,S05-D01,GS02,1.0,Permanent,Starter,New hire,1,False
+E00840,2024-10-17,S01-D07,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02080,2024-10-18,S01-D08,MA03,1.0,Temporary,Starter,New hire,1,False
+E01923,2024-10-18,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02070,2024-10-18,S01-D01,NM03,0.5,Permanent,Starter,New hire,1,False
+E02083,2024-10-19,S01-D03,PC01,0.5,Permanent,Starter,New hire,1,False
+E02073,2024-10-19,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02092,2024-10-21,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02077,2024-10-21,S01-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E02081,2024-10-21,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E01790,2024-10-21,S06-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02087,2024-10-22,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02093,2024-10-22,S02-D03,GS01,0.5,Permanent,Starter,New hire,1,False
+E02088,2024-10-22,S06-D01,MA02,1.0,Temporary,Starter,New hire,1,False
+E01630,2024-10-23,S05-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02064,2024-10-23,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02068,2024-10-23,S02-D01,MD01,1.0,Temporary,Starter,New hire,1,False
+E02072,2024-10-23,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E00828,2024-10-24,S01-D07,GS03,1.0,Permanent,Leaver,End of contract,1,False
+E02067,2024-10-24,S01-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E00560,2024-10-25,S01-D03,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02084,2024-10-26,S01-D07,GS03,0.6,Temporary,Starter,New hire,1,False
+E01723,2024-10-26,S05-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00026,2024-10-26,S01-D01,MD03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02095,2024-10-26,S05-D01,PC01,0.6,Permanent,Starter,New hire,1,False
+E02086,2024-10-26,S03-D01,HS03,1.0,Permanent,Starter,New hire,1,False
+E02090,2024-10-27,S01-D04,PC02,1.0,Permanent,Starter,New hire,1,False
+E02091,2024-10-27,S02-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E00474,2024-10-28,S01-D03,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02076,2024-10-29,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01078,2024-10-30,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02097,2024-10-30,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E01161,2024-10-30,S02-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02069,2024-10-31,S01-D01,NM02,1.0,Permanent,Starter,New hire,1,False
+E02078,2024-10-31,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02107,2024-11-01,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02111,2024-11-01,S03-D02,HS02,1.0,Permanent,Starter,New hire,1,False
+E00738,2024-11-01,S01-D06,HS01,0.8,Permanent,Leaver,Career break,1,True
+E02101,2024-11-02,S01-D08,MA03,1.0,Temporary,Starter,New hire,1,False
+E02116,2024-11-03,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E00618,2024-11-05,S01-D04,NM04,0.8,Permanent,Leaver,Retirement,1,False
+E02110,2024-11-06,S01-D06,HS01,1.0,Permanent,Starter,New hire,1,False
+E00109,2024-11-06,S01-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02121,2024-11-06,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01547,2024-11-07,S04-D01,NM03,0.6,Permanent,Leaver,Retirement,1,False
+E00459,2024-11-07,S01-D03,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02105,2024-11-07,S01-D03,NM03,1.0,Temporary,Starter,New hire,1,False
+E00289,2024-11-08,S01-D02,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E02112,2024-11-08,S04-D02,MA03,1.0,Temporary,Starter,New hire,1,False
+E02120,2024-11-08,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02099,2024-11-09,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02119,2024-11-11,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01347,2024-11-11,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01853,2024-11-11,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02057,2024-11-12,S03-D03,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01428,2024-11-12,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01231,2024-11-13,S02-D04,HS01,1.0,Permanent,Leaver,Retirement,1,False
+E02114,2024-11-13,S01-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E01663,2024-11-15,S05-D01,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01003,2024-11-16,S02-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02122,2024-11-16,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01375,2024-11-17,S03-D01,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E00766,2024-11-17,S01-D06,HS03,1.0,Permanent,Leaver,Resignation,1,True
+E02098,2024-11-18,S02-D02,MD02,1.0,Temporary,Starter,New hire,1,False
+E02102,2024-11-18,S02-D01,MD02,1.0,Temporary,Starter,New hire,1,False
+E02103,2024-11-20,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02108,2024-11-22,S01-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E00189,2024-11-23,S01-D02,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02115,2024-11-23,S02-D05,GS01,1.0,Permanent,Starter,New hire,1,False
+E02118,2024-11-24,S01-D07,GS01,1.0,Permanent,Starter,New hire,1,False
+E02117,2024-11-24,S02-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02113,2024-11-25,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00021,2024-11-27,S01-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02104,2024-11-28,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02106,2024-11-28,S01-D07,GS03,0.8,Permanent,Starter,New hire,1,False
+E00627,2024-11-28,S01-D04,NM04,1.0,Permanent,Leaver,Retirement,1,False
+E01615,2024-11-29,S04-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02100,2024-11-29,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00827,2024-11-29,S01-D07,GS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00264,2024-11-30,S01-D02,NM03,1.0,Permanent,Leaver,Dismissal,1,False
+E02109,2024-11-30,S01-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E00723,2024-12-01,S01-D06,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E02148,2024-12-01,S02-D06,MA03,1.0,Permanent,Starter,New hire,1,False
+E01769,2024-12-02,S06-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01633,2024-12-02,S05-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01519,2024-12-04,S04-D01,NM03,0.8,Permanent,Leaver,Retirement,1,False
+E01539,2024-12-04,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01880,2024-12-05,S01-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E02123,2024-12-05,S01-D02,PC01,0.8,Permanent,Starter,New hire,1,False
+E01169,2024-12-06,S02-D03,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02147,2024-12-06,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02156,2024-12-07,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02158,2024-12-08,S05-D01,PC01,0.5,Temporary,Starter,New hire,1,False
+E01150,2024-12-08,S02-D03,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E02137,2024-12-09,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02138,2024-12-09,S06-D04,MA02,1.0,Temporary,Starter,New hire,1,False
+E02128,2024-12-09,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00779,2024-12-10,S01-D07,GS01,1.0,Permanent,Leaver,End of contract,1,False
+E01518,2024-12-10,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02154,2024-12-11,S05-D01,PC01,0.6,Permanent,Starter,New hire,1,False
+E02150,2024-12-12,S02-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E02125,2024-12-12,S03-D02,HS02,1.0,Temporary,Starter,New hire,1,False
+E00330,2024-12-14,S01-D02,PC01,0.6,Permanent,Leaver,Retirement,1,False
+E02127,2024-12-14,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02144,2024-12-14,S01-D04,PC02,1.0,Permanent,Starter,New hire,1,False
+E01304,2024-12-14,S02-D06,MA02,0.5,Permanent,Leaver,Resignation,1,True
+E02151,2024-12-15,S02-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E01804,2024-12-15,S06-D03,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01212,2024-12-15,S02-D03,GS01,0.5,Permanent,Leaver,Transfer to other health body,1,True
+E00068,2024-12-15,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02146,2024-12-15,S01-D08,MA03,1.0,Temporary,Starter,New hire,1,False
+E02153,2024-12-16,S01-D07,MA02,1.0,Temporary,Starter,New hire,1,False
+E02155,2024-12-17,S01-D02,PC01,0.8,Temporary,Starter,New hire,1,False
+E00602,2024-12-17,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E01523,2024-12-18,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00977,2024-12-18,S02-D01,PC01,0.5,Permanent,Leaver,Resignation,1,True
+E02136,2024-12-19,S03-D01,HS01,1.0,Permanent,Starter,New hire,1,False
+E01911,2024-12-20,S02-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00173,2024-12-20,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02152,2024-12-20,S02-D05,GS01,1.0,Permanent,Starter,New hire,1,False
+E02126,2024-12-20,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E00070,2024-12-21,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02124,2024-12-22,S02-D01,NM03,0.5,Permanent,Starter,New hire,1,False
+E02159,2024-12-22,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00804,2024-12-22,S01-D07,GS02,1.0,Permanent,Leaver,Retirement,1,False
+E02129,2024-12-23,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02149,2024-12-23,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E01702,2024-12-23,S05-D01,GS02,1.0,Permanent,Leaver,Retirement,1,False
+E00175,2024-12-24,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01802,2024-12-24,S06-D03,MA02,1.0,Permanent,Leaver,Retirement,1,False
+E02140,2024-12-24,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02133,2024-12-24,S06-D02,MA02,1.0,Temporary,Starter,New hire,1,False
+E02141,2024-12-25,S01-D02,GS03,0.8,Permanent,Starter,New hire,1,False
+E01559,2024-12-25,S04-D01,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02135,2024-12-25,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E00831,2024-12-25,S01-D07,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02130,2024-12-25,S01-D03,NM03,1.0,Temporary,Starter,New hire,1,False
+E02131,2024-12-26,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00527,2024-12-26,S01-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02142,2024-12-26,S01-D04,MD01,0.8,Permanent,Starter,New hire,1,False
+E02145,2024-12-26,S03-D03,MA03,1.0,Temporary,Starter,New hire,1,False
+E00577,2024-12-26,S01-D04,MD02,0.8,Permanent,Leaver,Resignation,1,True
+E01143,2024-12-27,S02-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02134,2024-12-28,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02132,2024-12-28,S05-D01,PC01,0.8,Permanent,Starter,New hire,1,False
+E02143,2024-12-28,S01-D04,PC02,0.5,Temporary,Starter,New hire,1,False
+E02139,2024-12-28,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E01354,2024-12-30,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02157,2024-12-31,S03-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E00454,2025-01-01,S01-D03,NM03,0.6,Permanent,Leaver,Resignation,1,True
+E02188,2025-01-02,S05-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02176,2025-01-02,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02187,2025-01-03,S02-D04,HS02,1.0,Permanent,Starter,New hire,1,False
+E00187,2025-01-03,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00023,2025-01-03,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02168,2025-01-04,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02091,2025-01-04,S02-D02,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02171,2025-01-05,S01-D02,MD02,0.8,Permanent,Starter,New hire,1,False
+E02164,2025-01-05,S02-D01,MD01,1.0,Temporary,Starter,New hire,1,False
+E02162,2025-01-05,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01148,2025-01-06,S02-D03,NM02,1.0,Permanent,Leaver,Retirement,1,False
+E02185,2025-01-07,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E00677,2025-01-07,S01-D04,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02172,2025-01-08,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02173,2025-01-09,S02-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02166,2025-01-09,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02161,2025-01-10,S02-D02,NM03,0.5,Permanent,Starter,New hire,1,False
+E02009,2025-01-12,S02-D02,GS03,1.0,Temporary,Leaver,Resignation,1,True
+E02007,2025-01-12,S01-D03,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E02179,2025-01-14,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02183,2025-01-14,S03-D01,HS03,1.0,Permanent,Starter,New hire,1,False
+E01425,2025-01-15,S03-D02,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E02182,2025-01-15,S02-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02165,2025-01-16,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00327,2025-01-16,S01-D02,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02194,2025-01-16,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01638,2025-01-17,S05-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02180,2025-01-18,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02167,2025-01-18,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02189,2025-01-18,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E00529,2025-01-19,S01-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02184,2025-01-19,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02195,2025-01-19,S01-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E00408,2025-01-20,S01-D03,MD02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02160,2025-01-20,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02181,2025-01-20,S01-D07,GS01,1.0,Temporary,Starter,New hire,1,False
+E02186,2025-01-21,S01-D07,GS03,0.5,Temporary,Starter,New hire,1,False
+E02169,2025-01-21,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02192,2025-01-21,S04-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02175,2025-01-22,S06-D03,MA02,1.0,Permanent,Starter,New hire,1,False
+E02170,2025-01-22,S03-D01,HS02,1.0,Permanent,Starter,New hire,1,False
+E02178,2025-01-22,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00968,2025-01-22,S02-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E00565,2025-01-22,S01-D03,MA03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00275,2025-01-24,S01-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02190,2025-01-25,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02177,2025-01-26,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02174,2025-01-27,S02-D01,MD03,0.8,Permanent,Starter,New hire,1,False
+E01135,2025-01-29,S02-D03,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E00596,2025-01-29,S01-D04,NM04,0.5,Permanent,Leaver,Resignation,1,True
+E02191,2025-01-29,S02-D01,NM03,0.5,Temporary,Starter,New hire,1,False
+E00071,2025-01-30,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00075,2025-01-30,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01238,2025-01-31,S02-D04,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E01998,2025-01-31,S02-D05,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02163,2025-01-31,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01906,2025-01-31,S01-D03,NM03,0.6,Permanent,Leaver,Resignation,1,True
+E02193,2025-01-31,S02-D01,PC01,0.8,Temporary,Starter,New hire,1,False
+E01207,2025-02-01,S02-D03,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E00967,2025-02-01,S02-D01,NM03,0.5,Permanent,Leaver,Transfer to other health body,1,True
+E02221,2025-02-02,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02220,2025-02-02,S02-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02197,2025-02-02,S04-D02,MD01,1.0,Permanent,Starter,New hire,1,False
+E02203,2025-02-03,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02196,2025-02-04,S01-D05,MD01,1.0,Permanent,Starter,New hire,1,False
+E02205,2025-02-04,S02-D02,NM02,1.0,Permanent,Starter,New hire,1,False
+E02216,2025-02-04,S04-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E00430,2025-02-05,S01-D03,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E02228,2025-02-05,S01-D07,GS01,1.0,Permanent,Starter,New hire,1,False
+E01808,2025-02-05,S06-D03,MA02,1.0,Permanent,Leaver,End of contract,1,False
+E01511,2025-02-07,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01016,2025-02-07,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02211,2025-02-08,S01-D03,NM02,1.0,Temporary,Starter,New hire,1,False
+E02210,2025-02-08,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E01181,2025-02-08,S02-D03,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E02237,2025-02-08,S03-D03,MA03,0.5,Temporary,Starter,New hire,1,False
+E00428,2025-02-09,S01-D03,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E02214,2025-02-09,S06-D02,MA01,1.0,Permanent,Starter,New hire,1,False
+E02208,2025-02-09,S01-D02,MD03,1.0,Temporary,Starter,New hire,1,False
+E02118,2025-02-09,S01-D07,GS01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02227,2025-02-09,S03-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E02225,2025-02-09,S04-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02219,2025-02-11,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02189,2025-02-11,S01-D07,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02201,2025-02-11,S03-D01,HS03,1.0,Temporary,Starter,New hire,1,False
+E02231,2025-02-12,S01-D05,PC01,0.5,Temporary,Starter,New hire,1,False
+E02202,2025-02-12,S02-D02,MD03,1.0,Temporary,Starter,New hire,1,False
+E02240,2025-02-13,S02-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01504,2025-02-14,S04-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02217,2025-02-15,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02229,2025-02-15,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02206,2025-02-15,S02-D03,MD03,0.8,Permanent,Starter,New hire,1,False
+E02222,2025-02-15,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01465,2025-02-15,S03-D03,MA01,1.0,Permanent,Leaver,Resignation,1,True
+E02198,2025-02-16,S04-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01276,2025-02-16,S02-D05,GS03,0.6,Permanent,Leaver,Retirement,1,False
+E00399,2025-02-17,S01-D03,MD02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02199,2025-02-17,S01-D01,MD03,0.8,Permanent,Starter,New hire,1,False
+E00136,2025-02-17,S01-D01,MA03,0.6,Permanent,Leaver,Retirement,1,False
+E00748,2025-02-18,S01-D06,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E02238,2025-02-18,S02-D02,PC01,0.6,Temporary,Starter,New hire,1,False
+E02235,2025-02-19,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01739,2025-02-19,S05-D02,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E00137,2025-02-19,S01-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02215,2025-02-20,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02226,2025-02-21,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E01718,2025-02-21,S05-D01,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02234,2025-02-21,S01-D08,MA02,1.0,Permanent,Starter,New hire,1,False
+E02212,2025-02-22,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02213,2025-02-22,S02-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E02230,2025-02-22,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02236,2025-02-22,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E02200,2025-02-22,S01-D03,PC01,1.0,Temporary,Starter,New hire,1,False
+E01203,2025-02-22,S02-D03,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01393,2025-02-23,S03-D01,MA03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01030,2025-02-23,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02223,2025-02-24,S02-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E00394,2025-02-24,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02233,2025-02-24,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E00818,2025-02-24,S01-D07,GS02,0.6,Permanent,Leaver,Resignation,1,True
+E02207,2025-02-24,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E00387,2025-02-25,S01-D03,MD01,0.6,Permanent,Leaver,Resignation,1,True
+E02006,2025-02-25,S06-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01805,2025-02-26,S06-D03,MA02,1.0,Permanent,Leaver,Career break,1,True
+E02209,2025-02-26,S02-D02,MD02,0.5,Permanent,Starter,New hire,1,False
+E02224,2025-02-26,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02204,2025-02-26,S02-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02218,2025-02-27,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02232,2025-02-27,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E02239,2025-02-27,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01570,2025-02-27,S04-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01643,2025-02-28,S05-D01,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02245,2025-03-01,S02-D05,GS01,1.0,Permanent,Starter,New hire,1,False
+E02243,2025-03-01,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01705,2025-03-02,S05-D01,GS02,1.0,Permanent,Leaver,End of contract,1,False
+E01640,2025-03-02,S05-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E00783,2025-03-02,S01-D07,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E02254,2025-03-03,S01-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02250,2025-03-03,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E01445,2025-03-04,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02273,2025-03-04,S06-D01,MA03,1.0,Temporary,Starter,New hire,1,False
+E02259,2025-03-04,S02-D03,GS01,0.5,Permanent,Starter,New hire,1,False
+E01999,2025-03-04,S01-D07,GS01,1.0,Permanent,Leaver,End of contract,1,False
+E02266,2025-03-05,S01-D02,GS03,0.8,Permanent,Starter,New hire,1,False
+E02251,2025-03-06,S02-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E00131,2025-03-06,S01-D01,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00916,2025-03-06,S02-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01380,2025-03-07,S03-D01,HS03,0.8,Permanent,Leaver,Resignation,1,True
+E02244,2025-03-09,S01-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E02248,2025-03-10,S01-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02076,2025-03-10,S01-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02249,2025-03-11,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02270,2025-03-12,S02-D04,HS04,1.0,Permanent,Starter,New hire,1,False
+E01302,2025-03-12,S02-D06,MA02,1.0,Permanent,Leaver,Retirement,1,False
+E01922,2025-03-12,S01-D02,NM03,0.6,Permanent,Leaver,Resignation,1,True
+E01252,2025-03-12,S02-D05,GS01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02246,2025-03-13,S02-D04,HS01,1.0,Permanent,Starter,New hire,1,False
+E02265,2025-03-13,S01-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E02258,2025-03-14,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02275,2025-03-14,S02-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E02264,2025-03-14,S01-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02267,2025-03-15,S01-D04,PC02,1.0,Permanent,Starter,New hire,1,False
+E02272,2025-03-16,S05-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02274,2025-03-16,S01-D03,MA03,1.0,Temporary,Starter,New hire,1,False
+E02257,2025-03-17,S01-D02,PC01,0.6,Permanent,Starter,New hire,1,False
+E01199,2025-03-17,S02-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02255,2025-03-18,S01-D03,NM03,1.0,Temporary,Starter,New hire,1,False
+E02269,2025-03-19,S01-D08,MA03,1.0,Permanent,Starter,New hire,1,False
+E02240,2025-03-19,S02-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E01955,2025-03-20,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02105,2025-03-20,S01-D03,NM03,1.0,Temporary,Leaver,Retirement,1,False
+E02241,2025-03-20,S06-D02,MA02,1.0,Permanent,Starter,New hire,1,False
+E02262,2025-03-21,S06-D03,MA02,1.0,Permanent,Starter,New hire,1,False
+E00436,2025-03-21,S01-D03,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01555,2025-03-21,S04-D01,PC01,0.6,Permanent,Leaver,End of contract,1,False
+E02256,2025-03-23,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02271,2025-03-24,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00886,2025-03-24,S01-D08,MA02,0.6,Permanent,Leaver,Resignation,1,True
+E00358,2025-03-24,S01-D02,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E02203,2025-03-24,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00479,2025-03-25,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00087,2025-03-25,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00939,2025-03-25,S02-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02148,2025-03-26,S02-D06,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02263,2025-03-26,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02253,2025-03-26,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02247,2025-03-26,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02261,2025-03-27,S06-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E01695,2025-03-27,S05-D01,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02191,2025-03-28,S02-D01,NM03,0.5,Temporary,Leaver,End of contract,1,False
+E00217,2025-03-28,S01-D02,NM03,0.5,Permanent,Leaver,Career break,1,True
+E02260,2025-03-28,S05-D01,GS02,1.0,Permanent,Starter,New hire,1,False
+E02268,2025-03-28,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E02242,2025-03-29,S02-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02252,2025-03-29,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01222,2025-03-29,S02-D04,HS04,1.0,Permanent,Leaver,Resignation,1,True
+E02291,2025-04-01,S05-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02278,2025-04-01,S01-D02,PC01,0.8,Permanent,Starter,New hire,1,False
+E02300,2025-04-01,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02315,2025-04-02,S01-D03,NM03,0.6,Permanent,Starter,New hire,1,False
+E02313,2025-04-02,S02-D03,NM02,1.0,Permanent,Starter,New hire,1,False
+E02277,2025-04-02,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E00684,2025-04-03,S01-D05,HS04,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01260,2025-04-03,S02-D05,GS02,0.8,Permanent,Leaver,Resignation,1,True
+E02311,2025-04-03,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02312,2025-04-04,S02-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E02301,2025-04-04,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02304,2025-04-04,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02297,2025-04-05,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01845,2025-04-06,S02-D02,PC01,1.0,Temporary,Leaver,Resignation,1,True
+E02280,2025-04-06,S01-D04,NM04,0.6,Permanent,Starter,New hire,1,False
+E02289,2025-04-07,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E01528,2025-04-07,S04-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02276,2025-04-08,S02-D04,HS02,1.0,Permanent,Starter,New hire,1,False
+E00830,2025-04-09,S01-D07,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02172,2025-04-10,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E02294,2025-04-11,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01636,2025-04-12,S05-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01112,2025-04-12,S02-D02,GS03,1.0,Permanent,Leaver,Retirement,1,False
+E01258,2025-04-12,S02-D05,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E02186,2025-04-13,S01-D07,GS03,0.5,Temporary,Leaver,Resignation,1,True
+E02282,2025-04-13,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02298,2025-04-13,S01-D06,HS01,1.0,Permanent,Starter,New hire,1,False
+E02279,2025-04-14,S01-D03,MD01,1.0,Permanent,Starter,New hire,1,False
+E02287,2025-04-14,S04-D02,HS02,0.8,Permanent,Starter,New hire,1,False
+E02316,2025-04-14,S01-D04,NM04,0.5,Temporary,Starter,New hire,1,False
+E02307,2025-04-15,S01-D04,PC02,1.0,Permanent,Starter,New hire,1,False
+E02286,2025-04-15,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01598,2025-04-15,S04-D02,HS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02302,2025-04-16,S01-D03,NM02,1.0,Permanent,Starter,New hire,1,False
+E01275,2025-04-16,S02-D05,GS03,0.5,Permanent,Leaver,Resignation,1,True
+E02310,2025-04-18,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02296,2025-04-19,S01-D06,HS01,0.8,Permanent,Starter,New hire,1,False
+E02306,2025-04-20,S01-D04,NM04,0.5,Permanent,Starter,New hire,1,False
+E02292,2025-04-20,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02281,2025-04-21,S01-D06,HS01,1.0,Permanent,Starter,New hire,1,False
+E02283,2025-04-21,S04-D01,NM02,1.0,Permanent,Starter,New hire,1,False
+E02314,2025-04-21,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02295,2025-04-21,S01-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E02288,2025-04-22,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02285,2025-04-22,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02290,2025-04-22,S04-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E00926,2025-04-23,S02-D01,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02309,2025-04-24,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02308,2025-04-24,S01-D05,PC01,1.0,Permanent,Starter,New hire,1,False
+E02244,2025-04-25,S01-D03,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02284,2025-04-25,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00263,2025-04-25,S01-D02,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02299,2025-04-26,S02-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E02047,2025-04-27,S06-D01,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E01317,2025-04-27,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00475,2025-04-28,S01-D03,NM03,0.5,Permanent,Leaver,End of contract,1,False
+E02303,2025-04-28,S01-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E02293,2025-04-28,S05-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02305,2025-04-30,S01-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E02322,2025-05-01,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00019,2025-05-02,S01-D01,MD02,0.6,Permanent,Leaver,Resignation,1,True
+E02356,2025-05-02,S05-D01,NM03,0.8,Permanent,Starter,New hire,1,False
+E02329,2025-05-02,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01787,2025-05-02,S06-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02326,2025-05-03,S01-D01,MD02,0.6,Temporary,Starter,New hire,1,False
+E02333,2025-05-03,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E01874,2025-05-03,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02361,2025-05-04,S01-D04,MA03,1.0,Permanent,Starter,New hire,1,False
+E01157,2025-05-04,S02-D03,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02338,2025-05-05,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02332,2025-05-05,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00755,2025-05-06,S01-D06,HS02,0.6,Permanent,Leaver,End of contract,1,False
+E01995,2025-05-07,S03-D01,NM03,0.5,Temporary,Leaver,Resignation,1,True
+E02320,2025-05-07,S01-D02,NM03,0.5,Permanent,Starter,New hire,1,False
+E02335,2025-05-07,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02376,2025-05-07,S05-D01,GS02,1.0,Permanent,Starter,New hire,1,False
+E02348,2025-05-08,S06-D03,MA02,1.0,Permanent,Starter,New hire,1,False
+E01958,2025-05-08,S01-D03,NM03,0.6,Temporary,Leaver,Resignation,1,True
+E02369,2025-05-08,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E00164,2025-05-08,S01-D02,MD02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02157,2025-05-09,S03-D02,PC01,1.0,Temporary,Leaver,End of contract,1,False
+E01918,2025-05-09,S06-D01,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E02351,2025-05-09,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02341,2025-05-10,S04-D01,NM03,0.6,Permanent,Starter,New hire,1,False
+E02334,2025-05-11,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E00185,2025-05-11,S01-D02,MD03,1.0,Permanent,Leaver,Dismissal,1,False
+E02359,2025-05-11,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02324,2025-05-11,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E02318,2025-05-11,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02323,2025-05-12,S02-D04,HS04,1.0,Permanent,Starter,New hire,1,False
+E02350,2025-05-12,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02266,2025-05-12,S01-D02,GS03,0.8,Permanent,Leaver,Resignation,1,True
+E00950,2025-05-12,S02-D01,NM03,0.6,Permanent,Leaver,Resignation,1,True
+E02317,2025-05-13,S02-D04,HS04,1.0,Permanent,Starter,New hire,1,False
+E02367,2025-05-13,S03-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E02355,2025-05-14,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02319,2025-05-14,S01-D01,MD01,1.0,Permanent,Starter,New hire,1,False
+E02158,2025-05-14,S05-D01,PC01,0.5,Temporary,Leaver,End of contract,1,False
+E02346,2025-05-15,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02339,2025-05-15,S02-D04,HS01,1.0,Permanent,Starter,New hire,1,False
+E02342,2025-05-15,S01-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E02103,2025-05-15,S01-D01,MD02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00424,2025-05-15,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02360,2025-05-15,S01-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E02325,2025-05-15,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02345,2025-05-16,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02371,2025-05-16,S06-D03,MA02,1.0,Permanent,Starter,New hire,1,False
+E02364,2025-05-16,S01-D01,MA03,0.6,Permanent,Starter,New hire,1,False
+E02347,2025-05-16,S04-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02349,2025-05-17,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02374,2025-05-18,S01-D07,GS01,1.0,Permanent,Starter,New hire,1,False
+E02353,2025-05-18,S01-D06,HS02,0.6,Permanent,Starter,New hire,1,False
+E02330,2025-05-18,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02378,2025-05-19,S02-D05,GS02,0.8,Temporary,Starter,New hire,1,False
+E02354,2025-05-19,S01-D08,MA03,0.6,Permanent,Starter,New hire,1,False
+E02321,2025-05-19,S01-D06,HS02,0.8,Temporary,Starter,New hire,1,False
+E02241,2025-05-20,S06-D02,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E01973,2025-05-20,S02-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E01969,2025-05-21,S01-D07,GS03,1.0,Permanent,Leaver,End of contract,1,False
+E01134,2025-05-21,S02-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02366,2025-05-22,S02-D03,PC01,1.0,Temporary,Starter,New hire,1,False
+E02357,2025-05-22,S05-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E00736,2025-05-22,S01-D06,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E02344,2025-05-22,S02-D01,PC01,0.5,Temporary,Starter,New hire,1,False
+E02337,2025-05-22,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E01719,2025-05-23,S05-D02,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02352,2025-05-24,S01-D06,HS01,1.0,Permanent,Starter,New hire,1,False
+E02362,2025-05-25,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00582,2025-05-25,S01-D04,NM02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02363,2025-05-26,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E02340,2025-05-26,S03-D01,HS02,1.0,Permanent,Starter,New hire,1,False
+E02375,2025-05-26,S02-D05,GS01,1.0,Permanent,Starter,New hire,1,False
+E02370,2025-05-26,S06-D03,MA02,1.0,Permanent,Starter,New hire,1,False
+E01031,2025-05-27,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02368,2025-05-28,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01353,2025-05-28,S03-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02327,2025-05-28,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02328,2025-05-28,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02372,2025-05-29,S01-D07,GS01,1.0,Temporary,Starter,New hire,1,False
+E02373,2025-05-29,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E02377,2025-05-30,S02-D06,MA03,1.0,Permanent,Starter,New hire,1,False
+E02331,2025-05-30,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00339,2025-05-30,S01-D02,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E00512,2025-05-30,S01-D03,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02358,2025-05-30,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02365,2025-05-31,S01-D07,GS02,0.6,Permanent,Starter,New hire,1,False
+E00146,2025-05-31,S01-D01,GS01,1.0,Permanent,Leaver,End of contract,1,False
+E02343,2025-05-31,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02336,2025-05-31,S02-D03,MD03,1.0,Temporary,Starter,New hire,1,False
+E02421,2025-06-01,S01-D07,GS01,1.0,Permanent,Starter,New hire,1,False
+E02410,2025-06-01,S02-D05,GS03,0.6,Permanent,Starter,New hire,1,False
+E02194,2025-06-01,S04-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02411,2025-06-01,S03-D03,MA01,1.0,Permanent,Starter,New hire,1,False
+E01129,2025-06-02,S02-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02382,2025-06-02,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02388,2025-06-02,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02120,2025-06-02,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02393,2025-06-02,S04-D01,NM03,0.8,Temporary,Starter,New hire,1,False
+E02389,2025-06-04,S02-D03,NM03,0.6,Permanent,Starter,New hire,1,False
+E02399,2025-06-04,S03-D01,HS03,1.0,Temporary,Starter,New hire,1,False
+E01096,2025-06-05,S02-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02405,2025-06-05,S01-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E00210,2025-06-05,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02160,2025-06-06,S01-D03,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02414,2025-06-06,S01-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02386,2025-06-06,S01-D01,MD03,1.0,Temporary,Starter,New hire,1,False
+E02156,2025-06-07,S04-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02402,2025-06-07,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02404,2025-06-07,S02-D04,HS02,1.0,Permanent,Starter,New hire,1,False
+E02403,2025-06-08,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02154,2025-06-08,S05-D01,PC01,0.6,Permanent,Leaver,Resignation,1,True
+E00573,2025-06-08,S01-D04,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02392,2025-06-09,S02-D06,MA02,0.5,Permanent,Starter,New hire,1,False
+E02130,2025-06-09,S01-D03,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02398,2025-06-09,S02-D05,GS01,0.6,Permanent,Starter,New hire,1,False
+E02423,2025-06-10,S02-D05,GS02,1.0,Permanent,Starter,New hire,1,False
+E02380,2025-06-10,S01-D02,NM03,0.5,Temporary,Starter,New hire,1,False
+E02385,2025-06-10,S01-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02416,2025-06-10,S02-D03,PC01,1.0,Temporary,Starter,New hire,1,False
+E02394,2025-06-10,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E01901,2025-06-10,S01-D02,MD03,1.0,Permanent,Leaver,Death in service,1,False
+E00488,2025-06-11,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02012,2025-06-11,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02391,2025-06-11,S01-D06,HS03,1.0,Permanent,Starter,New hire,1,False
+E01602,2025-06-12,S04-D02,HS03,1.0,Permanent,Leaver,Resignation,1,True
+E02424,2025-06-12,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02397,2025-06-12,S02-D03,MD01,1.0,Permanent,Starter,New hire,1,False
+E00077,2025-06-12,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02284,2025-06-12,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01692,2025-06-13,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02412,2025-06-14,S05-D02,HS01,1.0,Permanent,Starter,New hire,1,False
+E02420,2025-06-14,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02387,2025-06-14,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E01724,2025-06-14,S05-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02173,2025-06-15,S02-D01,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E02407,2025-06-16,S01-D03,NM02,1.0,Permanent,Starter,New hire,1,False
+E00450,2025-06-17,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00696,2025-06-17,S01-D05,HS04,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02406,2025-06-17,S01-D01,MA03,1.0,Temporary,Starter,New hire,1,False
+E00498,2025-06-17,S01-D03,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02409,2025-06-18,S02-D03,NM03,0.5,Permanent,Starter,New hire,1,False
+E02413,2025-06-19,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E00407,2025-06-19,S01-D03,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E01884,2025-06-19,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02425,2025-06-19,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02419,2025-06-20,S04-D01,PC01,0.6,Permanent,Starter,New hire,1,False
+E00415,2025-06-20,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02383,2025-06-21,S01-D01,MD02,0.5,Permanent,Starter,New hire,1,False
+E02418,2025-06-21,S03-D01,HS03,0.8,Permanent,Starter,New hire,1,False
+E02408,2025-06-22,S01-D06,HS02,1.0,Permanent,Starter,New hire,1,False
+E01710,2025-06-22,S05-D01,GS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02401,2025-06-22,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02395,2025-06-22,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02390,2025-06-23,S02-D01,MD03,1.0,Temporary,Starter,New hire,1,False
+E00572,2025-06-23,S01-D04,MD02,0.5,Permanent,Leaver,Resignation,1,True
+E02417,2025-06-23,S02-D06,MA02,1.0,Permanent,Starter,New hire,1,False
+E01397,2025-06-24,S03-D02,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E02400,2025-06-24,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02384,2025-06-24,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02379,2025-06-24,S02-D02,MD01,1.0,Permanent,Starter,New hire,1,False
+E00622,2025-06-24,S01-D04,NM04,1.0,Permanent,Leaver,Retirement,1,False
+E02332,2025-06-25,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02422,2025-06-25,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01098,2025-06-26,S02-D02,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E00176,2025-06-27,S01-D02,MD02,0.6,Permanent,Leaver,Transfer to other health body,1,True
+E00918,2025-06-27,S02-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02396,2025-06-28,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00085,2025-06-28,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02282,2025-06-28,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02415,2025-06-28,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02381,2025-06-29,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E01011,2025-06-29,S02-D02,MD03,1.0,Permanent,Leaver,Death in service,1,False
+E00056,2025-06-29,S01-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00807,2025-06-30,S01-D07,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E00409,2025-07-01,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01806,2025-07-02,S06-D03,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E02453,2025-07-02,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00140,2025-07-03,S01-D01,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E02461,2025-07-03,S01-D07,GS03,0.5,Permanent,Starter,New hire,1,False
+E02456,2025-07-04,S02-D02,GS03,1.0,Temporary,Starter,New hire,1,False
+E02449,2025-07-04,S05-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02464,2025-07-04,S01-D02,GS03,0.8,Permanent,Starter,New hire,1,False
+E02428,2025-07-04,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02459,2025-07-04,S04-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E02271,2025-07-05,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02437,2025-07-06,S01-D02,MD02,1.0,Temporary,Starter,New hire,1,False
+E00892,2025-07-06,S01-D08,MA02,1.0,Permanent,Leaver,End of contract,1,False
+E02451,2025-07-06,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02434,2025-07-07,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E00171,2025-07-07,S01-D02,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E00649,2025-07-07,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E00986,2025-07-08,S02-D01,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02463,2025-07-08,S01-D01,GS01,1.0,Permanent,Starter,New hire,1,False
+E02450,2025-07-08,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02426,2025-07-08,S01-D05,MD01,1.0,Temporary,Starter,New hire,1,False
+E02432,2025-07-09,S03-D01,HS03,1.0,Permanent,Starter,New hire,1,False
+E00174,2025-07-09,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02460,2025-07-11,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02430,2025-07-11,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E01623,2025-07-11,S05-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01132,2025-07-12,S02-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02442,2025-07-13,S03-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E02445,2025-07-13,S02-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02433,2025-07-13,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02443,2025-07-13,S03-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E01391,2025-07-14,S03-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02440,2025-07-15,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02439,2025-07-15,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02427,2025-07-15,S01-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E02446,2025-07-16,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02438,2025-07-16,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01441,2025-07-17,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01138,2025-07-17,S02-D03,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02454,2025-07-17,S01-D02,NM03,0.6,Permanent,Starter,New hire,1,False
+E01013,2025-07-17,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02455,2025-07-17,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00931,2025-07-18,S02-D01,NM02,1.0,Permanent,Leaver,End of contract,1,False
+E01601,2025-07-19,S04-D02,HS03,1.0,Permanent,Leaver,End of contract,1,False
+E00423,2025-07-19,S01-D03,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E01156,2025-07-19,S02-D03,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02462,2025-07-20,S01-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E01650,2025-07-20,S05-D01,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02441,2025-07-20,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02457,2025-07-21,S02-D05,GS03,0.5,Permanent,Starter,New hire,1,False
+E01591,2025-07-21,S04-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01432,2025-07-23,S03-D02,PC01,0.5,Permanent,Leaver,Resignation,1,True
+E02452,2025-07-24,S02-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02436,2025-07-24,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02429,2025-07-24,S02-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02431,2025-07-25,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01286,2025-07-25,S02-D05,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02193,2025-07-26,S02-D01,PC01,0.8,Temporary,Leaver,End of contract,1,False
+E02435,2025-07-26,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02448,2025-07-27,S04-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02444,2025-07-27,S02-D03,NM02,1.0,Permanent,Starter,New hire,1,False
+E02447,2025-07-28,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00927,2025-07-29,S02-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00899,2025-07-30,S01-D08,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E00721,2025-07-30,S01-D05,PC01,0.5,Permanent,Leaver,Resignation,1,True
+E01131,2025-07-31,S02-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01376,2025-07-31,S03-D01,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E02458,2025-07-31,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02471,2025-08-01,S01-D03,NM03,0.6,Permanent,Starter,New hire,1,False
+E02472,2025-08-02,S02-D01,NM03,0.5,Permanent,Starter,New hire,1,False
+E01961,2025-08-02,S02-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02469,2025-08-02,S01-D06,HS02,1.0,Permanent,Starter,New hire,1,False
+E02466,2025-08-03,S01-D05,HS04,0.8,Permanent,Starter,New hire,1,False
+E00190,2025-08-03,S01-D02,MD03,0.6,Permanent,Leaver,Resignation,1,True
+E01342,2025-08-03,S03-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02477,2025-08-04,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E02330,2025-08-04,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01531,2025-08-04,S04-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01005,2025-08-05,S02-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00419,2025-08-05,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02465,2025-08-05,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00637,2025-08-06,S01-D04,NM04,1.0,Permanent,Leaver,End of contract,1,False
+E02476,2025-08-07,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01017,2025-08-08,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02199,2025-08-08,S01-D01,MD03,0.8,Permanent,Leaver,Resignation,1,True
+E02482,2025-08-09,S06-D01,MA03,1.0,Temporary,Starter,New hire,1,False
+E02475,2025-08-09,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02467,2025-08-09,S02-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02468,2025-08-11,S02-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00942,2025-08-11,S02-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E00693,2025-08-11,S01-D05,HS04,1.0,Permanent,Leaver,Retirement,1,False
+E02043,2025-08-11,S01-D07,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E01738,2025-08-12,S05-D02,HS01,1.0,Permanent,Leaver,End of contract,1,False
+E00336,2025-08-13,S01-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02474,2025-08-13,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02484,2025-08-15,S06-D02,MA02,1.0,Permanent,Starter,New hire,1,False
+E02470,2025-08-15,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02481,2025-08-17,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E00523,2025-08-18,S01-D03,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E01974,2025-08-20,S04-D01,PC01,1.0,Temporary,Leaver,End of contract,1,False
+E00518,2025-08-20,S01-D03,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E00435,2025-08-20,S01-D03,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02336,2025-08-22,S02-D03,MD03,1.0,Temporary,Leaver,Resignation,1,True
+E01349,2025-08-22,S03-D01,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E01075,2025-08-22,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02480,2025-08-23,S05-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02473,2025-08-23,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02134,2025-08-25,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01133,2025-08-26,S02-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01217,2025-08-26,S02-D04,HS04,1.0,Permanent,Leaver,Resignation,1,True
+E02478,2025-08-26,S06-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E00793,2025-08-27,S01-D07,GS02,1.0,Permanent,Leaver,Retirement,1,False
+E01262,2025-08-27,S02-D05,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E02065,2025-08-28,S01-D02,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02029,2025-08-28,S02-D03,PC01,0.8,Permanent,Leaver,Resignation,1,True
+E02485,2025-08-29,S05-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E00054,2025-08-29,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02483,2025-08-29,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E00420,2025-08-30,S01-D03,MD03,1.0,Permanent,Leaver,Career break,1,True
+E02479,2025-08-31,S01-D04,NM02,1.0,Permanent,Starter,New hire,1,False
+E01185,2025-09-02,S02-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02488,2025-09-03,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02497,2025-09-04,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E02459,2025-09-04,S04-D02,HS03,1.0,Permanent,Leaver,Resignation,1,True
+E01870,2025-09-05,S06-D03,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E01915,2025-09-06,S04-D01,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02503,2025-09-06,S02-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E02491,2025-09-07,S02-D04,HS01,0.6,Permanent,Starter,New hire,1,False
+E00848,2025-09-07,S01-D07,GS03,0.5,Permanent,Leaver,Resignation,1,True
+E02508,2025-09-08,S01-D01,NM03,0.6,Temporary,Starter,New hire,1,False
+E02107,2025-09-08,S05-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02386,2025-09-09,S01-D01,MD03,1.0,Temporary,Leaver,Retirement,1,False
+E01760,2025-09-09,S06-D01,MA03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01565,2025-09-09,S04-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02504,2025-09-09,S05-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02493,2025-09-10,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02510,2025-09-10,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02146,2025-09-10,S01-D08,MA03,1.0,Temporary,Leaver,Career break,1,True
+E02513,2025-09-11,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02507,2025-09-11,S01-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01899,2025-09-12,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E01034,2025-09-13,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00439,2025-09-13,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01678,2025-09-13,S05-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E02509,2025-09-14,S05-D01,PC01,0.5,Temporary,Starter,New hire,1,False
+E02505,2025-09-14,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02499,2025-09-15,S02-D03,NM03,1.0,Temporary,Starter,New hire,1,False
+E02464,2025-09-15,S01-D02,GS03,0.8,Permanent,Leaver,Resignation,1,True
+E01032,2025-09-15,S02-D02,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E02486,2025-09-15,S01-D03,MD01,1.0,Permanent,Starter,New hire,1,False
+E02495,2025-09-16,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02489,2025-09-16,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E01829,2025-09-16,S01-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02498,2025-09-16,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02190,2025-09-16,S03-D02,PC01,1.0,Permanent,Leaver,Career break,1,True
+E02487,2025-09-17,S01-D03,MD01,1.0,Temporary,Starter,New hire,1,False
+E00018,2025-09-18,S01-D01,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02072,2025-09-18,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02496,2025-09-18,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02338,2025-09-19,S01-D04,NM04,1.0,Permanent,Leaver,Resignation,1,True
+E02177,2025-09-19,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01632,2025-09-19,S05-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01197,2025-09-20,S02-D03,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E02511,2025-09-22,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01728,2025-09-22,S05-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02500,2025-09-25,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02494,2025-09-26,S01-D08,MA02,0.6,Permanent,Starter,New hire,1,False
+E02206,2025-09-27,S02-D03,MD03,0.8,Permanent,Leaver,Resignation,1,True
+E02512,2025-09-27,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02492,2025-09-27,S03-D02,HS02,1.0,Permanent,Starter,New hire,1,False
+E00917,2025-09-27,S02-D01,MD02,0.5,Permanent,Leaver,Retirement,1,False
+E02490,2025-09-28,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02506,2025-09-29,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02501,2025-09-29,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02502,2025-09-30,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E01616,2025-09-30,S04-D02,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E00747,2025-10-01,S01-D06,HS02,1.0,Permanent,Leaver,Retirement,1,False
+E02531,2025-10-01,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02519,2025-10-01,S04-D02,MD01,0.8,Permanent,Starter,New hire,1,False
+E01908,2025-10-02,S02-D01,MA03,1.0,Temporary,Leaver,Retirement,1,False
+E00049,2025-10-02,S01-D01,NM03,1.0,Permanent,Leaver,Dismissal,1,False
+E02095,2025-10-02,S05-D01,PC01,0.6,Permanent,Leaver,Retirement,1,False
+E02538,2025-10-02,S05-D01,PC01,0.6,Permanent,Starter,New hire,1,False
+E02530,2025-10-03,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E00923,2025-10-04,S02-D01,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02539,2025-10-04,S01-D04,NM04,1.0,Temporary,Starter,New hire,1,False
+E02517,2025-10-04,S01-D04,MD02,0.8,Permanent,Starter,New hire,1,False
+E02119,2025-10-05,S03-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02354,2025-10-07,S01-D08,MA03,0.6,Permanent,Leaver,End of contract,1,False
+E01323,2025-10-08,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02522,2025-10-08,S02-D04,HS04,1.0,Permanent,Starter,New hire,1,False
+E02544,2025-10-08,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02521,2025-10-08,S02-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E01014,2025-10-09,S02-D02,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E02516,2025-10-09,S04-D01,MD01,1.0,Permanent,Starter,New hire,1,False
+E01552,2025-10-09,S04-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02528,2025-10-10,S01-D03,NM03,0.6,Permanent,Starter,New hire,1,False
+E00209,2025-10-10,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02518,2025-10-11,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01733,2025-10-13,S05-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02535,2025-10-13,S01-D04,MD02,1.0,Permanent,Starter,New hire,1,False
+E02368,2025-10-14,S04-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02096,2025-10-14,S05-D01,GS02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00784,2025-10-14,S01-D07,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E02232,2025-10-15,S01-D07,GS03,1.0,Permanent,Leaver,Retirement,1,False
+E00720,2025-10-15,S01-D05,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02537,2025-10-15,S02-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02547,2025-10-16,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01052,2025-10-16,S02-D02,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02529,2025-10-17,S03-D01,NM03,0.5,Permanent,Starter,New hire,1,False
+E01789,2025-10-17,S06-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02526,2025-10-18,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02510,2025-10-18,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02545,2025-10-18,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02208,2025-10-18,S01-D02,MD03,1.0,Temporary,Leaver,Resignation,1,True
+E02543,2025-10-19,S02-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02402,2025-10-19,S01-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02548,2025-10-19,S01-D02,GS03,0.8,Permanent,Starter,New hire,1,False
+E02155,2025-10-20,S01-D02,PC01,0.8,Temporary,Leaver,End of contract,1,False
+E02540,2025-10-20,S01-D05,PC01,0.5,Permanent,Starter,New hire,1,False
+E01076,2025-10-21,S02-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02520,2025-10-22,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02515,2025-10-22,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02524,2025-10-22,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02525,2025-10-23,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02527,2025-10-23,S02-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E01291,2025-10-24,S02-D05,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02534,2025-10-24,S01-D04,MD02,0.5,Permanent,Starter,New hire,1,False
+E02532,2025-10-26,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01256,2025-10-26,S02-D05,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E01128,2025-10-27,S02-D03,MD01,0.6,Permanent,Leaver,Resignation,1,True
+E02546,2025-10-27,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E02541,2025-10-28,S01-D08,MA02,1.0,Permanent,Starter,New hire,1,False
+E02542,2025-10-29,S01-D08,MA03,1.0,Permanent,Starter,New hire,1,False
+E02466,2025-10-29,S01-D05,HS04,0.8,Permanent,Leaver,Resignation,1,True
+E00302,2025-10-29,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00069,2025-10-29,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00205,2025-10-30,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00359,2025-10-30,S01-D02,MA03,0.5,Permanent,Leaver,Resignation,1,True
+E02122,2025-10-30,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02536,2025-10-31,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02514,2025-10-31,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02533,2025-10-31,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02523,2025-10-31,S02-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02557,2025-11-01,S02-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02550,2025-11-01,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01951,2025-11-02,S01-D02,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02569,2025-11-02,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02249,2025-11-02,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02555,2025-11-02,S01-D06,HS02,0.6,Temporary,Starter,New hire,1,False
+E00094,2025-11-03,S01-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01120,2025-11-04,S02-D02,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02564,2025-11-04,S04-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00745,2025-11-04,S01-D06,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E02552,2025-11-05,S01-D03,NM02,1.0,Permanent,Starter,New hire,1,False
+E01843,2025-11-05,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02081,2025-11-05,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02553,2025-11-06,S01-D02,MD02,1.0,Temporary,Starter,New hire,1,False
+E01422,2025-11-06,S03-D02,HS02,1.0,Permanent,Leaver,End of contract,1,False
+E00251,2025-11-07,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00114,2025-11-08,S01-D01,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02558,2025-11-09,S03-D02,NM03,0.5,Permanent,Starter,New hire,1,False
+E02432,2025-11-10,S03-D01,HS03,1.0,Permanent,Leaver,End of contract,1,False
+E02102,2025-11-10,S02-D01,MD02,1.0,Temporary,Leaver,Resignation,1,True
+E02573,2025-11-13,S02-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E02568,2025-11-13,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E02565,2025-11-14,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00120,2025-11-15,S01-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02572,2025-11-15,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02556,2025-11-16,S01-D03,MD02,1.0,Temporary,Starter,New hire,1,False
+E02566,2025-11-16,S06-D03,MA02,1.0,Temporary,Starter,New hire,1,False
+E01406,2025-11-17,S03-D02,NM03,0.5,Permanent,Leaver,Transfer to other health body,1,True
+E02571,2025-11-18,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02570,2025-11-18,S02-D05,GS02,1.0,Permanent,Starter,New hire,1,False
+E02559,2025-11-18,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E00301,2025-11-20,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02549,2025-11-20,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02567,2025-11-20,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02562,2025-11-21,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E00222,2025-11-22,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02551,2025-11-23,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02574,2025-11-27,S06-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E02554,2025-11-27,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E00719,2025-11-28,S01-D05,PC01,1.0,Permanent,Leaver,Career break,1,True
+E02425,2025-11-29,S02-D02,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02560,2025-11-29,S02-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E02060,2025-11-29,S05-D01,GS03,1.0,Permanent,Leaver,End of contract,1,False
+E02563,2025-11-30,S03-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E02561,2025-11-30,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E01965,2025-12-01,S02-D02,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02575,2025-12-01,S02-D01,NM03,0.6,Permanent,Starter,New hire,1,False
+E00053,2025-12-02,S01-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E01799,2025-12-02,S06-D03,MA01,0.6,Permanent,Leaver,Resignation,1,True
+E02590,2025-12-02,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02585,2025-12-02,S04-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E02596,2025-12-03,S04-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02592,2025-12-04,S01-D01,MD03,0.8,Temporary,Starter,New hire,1,False
+E02579,2025-12-04,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02587,2025-12-05,S01-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E02577,2025-12-07,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02365,2025-12-09,S01-D07,GS02,0.6,Permanent,Leaver,End of contract,1,False
+E02008,2025-12-11,S02-D01,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02605,2025-12-11,S03-D01,NM03,0.6,Temporary,Starter,New hire,1,False
+E02591,2025-12-12,S02-D03,PC01,0.8,Permanent,Starter,New hire,1,False
+E02602,2025-12-12,S02-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02580,2025-12-12,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02595,2025-12-14,S01-D07,GS03,0.5,Permanent,Starter,New hire,1,False
+E01234,2025-12-14,S02-D04,HS01,0.5,Permanent,Leaver,Retirement,1,False
+E02608,2025-12-14,S04-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01841,2025-12-15,S02-D02,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E02583,2025-12-16,S01-D02,MD02,1.0,Temporary,Starter,New hire,1,False
+E02594,2025-12-16,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02603,2025-12-17,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02581,2025-12-18,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02089,2025-12-18,S01-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E02578,2025-12-18,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02210,2025-12-19,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02599,2025-12-19,S05-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02600,2025-12-20,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02604,2025-12-20,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02597,2025-12-21,S06-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E02606,2025-12-22,S01-D02,PC01,0.8,Temporary,Starter,New hire,1,False
+E00269,2025-12-22,S01-D02,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02207,2025-12-22,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01677,2025-12-23,S05-D01,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02598,2025-12-23,S01-D07,GS01,1.0,Permanent,Starter,New hire,1,False
+E02589,2025-12-23,S01-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E02576,2025-12-24,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01363,2025-12-26,S03-D01,HS01,0.6,Permanent,Leaver,Resignation,1,True
+E02607,2025-12-26,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02582,2025-12-26,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02593,2025-12-26,S02-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E01025,2025-12-27,S02-D02,NM02,1.0,Permanent,Leaver,Retirement,1,False
+E02584,2025-12-27,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02586,2025-12-27,S01-D02,MD03,0.6,Permanent,Starter,New hire,1,False
+E02601,2025-12-28,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E01320,2025-12-28,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00422,2025-12-30,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02588,2025-12-31,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E01878,2025-12-31,S01-D01,NM03,0.6,Temporary,Leaver,End of contract,1,False
+E02633,2026-01-01,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E02628,2026-01-02,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E01532,2026-01-02,S04-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02151,2026-01-03,S02-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02632,2026-01-03,S02-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E02641,2026-01-04,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02640,2026-01-04,S02-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E02612,2026-01-04,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02614,2026-01-04,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02356,2026-01-05,S05-D01,NM03,0.8,Permanent,Leaver,End of contract,1,False
+E02280,2026-01-08,S01-D04,NM04,0.6,Permanent,Leaver,Resignation,1,True
+E02634,2026-01-08,S01-D08,MA03,0.6,Permanent,Starter,New hire,1,False
+E00530,2026-01-09,S01-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02198,2026-01-09,S04-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02159,2026-01-09,S04-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02638,2026-01-10,S03-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02609,2026-01-10,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02627,2026-01-10,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02635,2026-01-11,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02623,2026-01-11,S03-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E02621,2026-01-11,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02163,2026-01-12,S02-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02639,2026-01-12,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00554,2026-01-12,S01-D03,GS01,1.0,Permanent,Leaver,Retirement,1,False
+E02620,2026-01-14,S02-D04,HS04,1.0,Permanent,Starter,New hire,1,False
+E00887,2026-01-14,S01-D08,MA02,1.0,Permanent,Leaver,Retirement,1,False
+E02631,2026-01-14,S02-D05,GS02,1.0,Permanent,Starter,New hire,1,False
+E02625,2026-01-14,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02616,2026-01-14,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E00446,2026-01-15,S01-D03,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02269,2026-01-15,S01-D08,MA03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01146,2026-01-15,S02-D03,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E02626,2026-01-15,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02618,2026-01-16,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E00464,2026-01-17,S01-D03,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00214,2026-01-18,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00100,2026-01-18,S01-D01,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E02615,2026-01-18,S02-D03,MD03,1.0,Temporary,Starter,New hire,1,False
+E02299,2026-01-19,S02-D03,NM03,0.8,Permanent,Leaver,End of contract,1,False
+E02637,2026-01-19,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02108,2026-01-20,S01-D01,PC01,1.0,Temporary,Leaver,Resignation,1,True
+E00432,2026-01-21,S01-D03,NM02,0.5,Permanent,Leaver,Retirement,1,False
+E01551,2026-01-22,S04-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02619,2026-01-22,S02-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01892,2026-01-23,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02613,2026-01-23,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E01862,2026-01-23,S04-D01,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02622,2026-01-23,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E00076,2026-01-23,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02611,2026-01-24,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02636,2026-01-25,S05-D01,GS03,1.0,Permanent,Starter,New hire,1,False
+E02610,2026-01-25,S01-D06,HS01,1.0,Permanent,Starter,New hire,1,False
+E02642,2026-01-25,S03-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02629,2026-01-25,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02617,2026-01-26,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01084,2026-01-27,S02-D02,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02630,2026-01-27,S01-D02,MA03,0.5,Temporary,Starter,New hire,1,False
+E00542,2026-01-28,S01-D03,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02624,2026-01-28,S01-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E00045,2026-01-28,S01-D01,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E02602,2026-01-31,S02-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02643,2026-02-01,S02-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02669,2026-02-01,S05-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E02660,2026-02-01,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02662,2026-02-01,S05-D01,PC01,0.6,Permanent,Starter,New hire,1,False
+E01699,2026-02-02,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E00221,2026-02-02,S01-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02653,2026-02-02,S04-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E01412,2026-02-03,S03-D02,NM03,0.6,Permanent,Leaver,Resignation,1,True
+E02672,2026-02-04,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E01288,2026-02-04,S02-D05,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02649,2026-02-05,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02657,2026-02-05,S04-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E02647,2026-02-07,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02651,2026-02-07,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E00440,2026-02-07,S01-D03,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02661,2026-02-08,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E00910,2026-02-09,S01-D08,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E02656,2026-02-09,S01-D03,NM03,1.0,Temporary,Starter,New hire,1,False
+E02650,2026-02-10,S02-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02664,2026-02-10,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02673,2026-02-11,S02-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E00689,2026-02-12,S01-D05,HS04,1.0,Permanent,Leaver,Resignation,1,True
+E02675,2026-02-12,S03-D01,MA03,1.0,Temporary,Starter,New hire,1,False
+E02670,2026-02-12,S01-D03,GS01,1.0,Temporary,Starter,New hire,1,False
+E02663,2026-02-13,S05-D01,GS02,1.0,Permanent,Starter,New hire,1,False
+E02658,2026-02-13,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02659,2026-02-14,S01-D05,PC01,1.0,Permanent,Starter,New hire,1,False
+E02441,2026-02-16,S03-D01,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02677,2026-02-16,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01934,2026-02-17,S03-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02671,2026-02-18,S01-D06,MA03,1.0,Permanent,Starter,New hire,1,False
+E02452,2026-02-18,S02-D01,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02668,2026-02-18,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02666,2026-02-18,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02644,2026-02-18,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02665,2026-02-20,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02667,2026-02-20,S01-D05,PC01,1.0,Permanent,Starter,New hire,1,False
+E01992,2026-02-22,S01-D02,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E01074,2026-02-24,S02-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01871,2026-02-24,S06-D03,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01500,2026-02-25,S04-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02646,2026-02-25,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02676,2026-02-25,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02655,2026-02-25,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02654,2026-02-25,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02087,2026-02-26,S05-D01,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E02674,2026-02-26,S02-D05,GS03,1.0,Temporary,Starter,New hire,1,False
+E02652,2026-02-26,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02645,2026-02-27,S01-D03,MD01,1.0,Permanent,Starter,New hire,1,False
+E02153,2026-02-28,S01-D07,MA02,1.0,Temporary,Leaver,Resignation,1,True
+E02648,2026-02-28,S03-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E02595,2026-03-01,S01-D07,GS03,0.5,Permanent,Leaver,Resignation,1,True
+E01920,2026-03-01,S03-D02,PC01,1.0,Temporary,Leaver,Resignation,1,True
+E02518,2026-03-03,S01-D02,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02686,2026-03-04,S01-D06,HS02,1.0,Permanent,Starter,New hire,1,False
+E02562,2026-03-05,S01-D03,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02688,2026-03-05,S02-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E02683,2026-03-05,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02390,2026-03-06,S02-D01,MD03,1.0,Temporary,Leaver,End of contract,1,False
+E02121,2026-03-06,S04-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E00342,2026-03-06,S01-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02684,2026-03-07,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02689,2026-03-07,S03-D02,NM03,0.5,Permanent,Starter,New hire,1,False
+E00991,2026-03-07,S02-D01,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E02695,2026-03-08,S01-D07,GS02,0.6,Temporary,Starter,New hire,1,False
+E02561,2026-03-12,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02681,2026-03-12,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E00297,2026-03-13,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02701,2026-03-14,S02-D03,MD01,1.0,Temporary,Starter,New hire,1,False
+E02304,2026-03-15,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02692,2026-03-17,S06-D03,MA01,0.6,Permanent,Starter,New hire,1,False
+E02678,2026-03-18,S01-D02,MD02,0.6,Permanent,Starter,New hire,1,False
+E02697,2026-03-20,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02682,2026-03-20,S05-D02,HS01,1.0,Permanent,Starter,New hire,1,False
+E02702,2026-03-21,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02685,2026-03-21,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02267,2026-03-21,S01-D04,PC02,1.0,Permanent,Leaver,Retirement,1,False
+E02696,2026-03-21,S01-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E02698,2026-03-21,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E02703,2026-03-23,S06-D01,MA03,0.6,Permanent,Starter,New hire,1,False
+E02679,2026-03-24,S02-D01,NM02,1.0,Permanent,Starter,New hire,1,False
+E00147,2026-03-25,S01-D01,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E02699,2026-03-25,S02-D01,NM02,1.0,Permanent,Starter,New hire,1,False
+E01164,2026-03-26,S02-D03,NM03,0.6,Permanent,Leaver,Retirement,1,False
+E02704,2026-03-26,S06-D02,MA03,0.5,Permanent,Starter,New hire,1,False
+E02651,2026-03-26,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02705,2026-03-26,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02691,2026-03-26,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02694,2026-03-27,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01471,2026-03-27,S03-D03,MA02,0.5,Permanent,Leaver,Retirement,1,False
+E02513,2026-03-27,S03-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02700,2026-03-27,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02690,2026-03-28,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02019,2026-03-28,S01-D06,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E02693,2026-03-29,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02680,2026-03-29,S01-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E00427,2026-03-30,S01-D03,NM02,1.0,Permanent,Leaver,Resignation,1,True
+E00671,2026-03-30,S01-D04,PC02,1.0,Permanent,Leaver,Resignation,1,True
+E02687,2026-03-31,S01-D06,HS02,1.0,Temporary,Starter,New hire,1,False
+E01986,2026-03-31,S03-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02176,2026-04-01,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02731,2026-04-03,S02-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01372,2026-04-04,S03-D01,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E02724,2026-04-05,S05-D01,GS03,0.6,Permanent,Starter,New hire,1,False
+E02707,2026-04-05,S01-D01,MD02,0.6,Permanent,Starter,New hire,1,False
+E02710,2026-04-05,S02-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02467,2026-04-06,S02-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01115,2026-04-06,S02-D02,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02706,2026-04-06,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E01556,2026-04-07,S04-D01,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02713,2026-04-07,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00480,2026-04-07,S01-D03,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02709,2026-04-09,S02-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02171,2026-04-10,S01-D02,MD02,0.8,Permanent,Leaver,Resignation,1,True
+E02712,2026-04-10,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E01244,2026-04-10,S02-D04,MA03,1.0,Permanent,Leaver,End of contract,1,False
+E02733,2026-04-10,S05-D01,PC01,0.8,Temporary,Starter,New hire,1,False
+E02722,2026-04-10,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02728,2026-04-12,S04-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02729,2026-04-12,S02-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E02715,2026-04-13,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02708,2026-04-14,S02-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02721,2026-04-15,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00074,2026-04-16,S01-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02524,2026-04-16,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01904,2026-04-17,S01-D02,PC01,0.5,Permanent,Leaver,End of contract,1,False
+E01546,2026-04-17,S04-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02237,2026-04-17,S03-D03,MA03,0.5,Temporary,Leaver,Resignation,1,True
+E01521,2026-04-19,S04-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02642,2026-04-19,S03-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E00476,2026-04-20,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02717,2026-04-20,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02730,2026-04-20,S01-D08,MA03,1.0,Temporary,Starter,New hire,1,False
+E00047,2026-04-20,S01-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E01748,2026-04-22,S06-D01,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E00150,2026-04-22,S01-D02,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E02380,2026-04-22,S01-D02,NM03,0.5,Temporary,Leaver,Resignation,1,True
+E00110,2026-04-22,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01953,2026-04-23,S01-D05,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E02718,2026-04-23,S01-D02,NM02,0.8,Permanent,Starter,New hire,1,False
+E01451,2026-04-24,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02723,2026-04-24,S02-D03,PC01,0.8,Permanent,Starter,New hire,1,False
+E02238,2026-04-24,S02-D02,PC01,0.6,Temporary,Leaver,End of contract,1,False
+E02714,2026-04-24,S01-D05,HS04,0.8,Permanent,Starter,New hire,1,False
+E02716,2026-04-25,S03-D02,HS02,1.0,Permanent,Starter,New hire,1,False
+E01742,2026-04-25,S05-D02,HS02,0.8,Permanent,Leaver,Resignation,1,True
+E02727,2026-04-25,S01-D08,MA02,1.0,Temporary,Starter,New hire,1,False
+E01593,2026-04-25,S04-D02,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E01303,2026-04-26,S02-D06,MA02,1.0,Permanent,Leaver,End of contract,1,False
+E02587,2026-04-26,S01-D02,PC01,1.0,Temporary,Leaver,Retirement,1,False
+E02725,2026-04-27,S01-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E02711,2026-04-27,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02384,2026-04-27,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02732,2026-04-27,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E01449,2026-04-27,S03-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02720,2026-04-29,S02-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02726,2026-04-30,S01-D03,GS01,1.0,Permanent,Starter,New hire,1,False
+E02719,2026-04-30,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E00401,2026-05-02,S01-D03,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02742,2026-05-02,S02-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00896,2026-05-04,S01-D08,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E00165,2026-05-05,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02209,2026-05-06,S02-D02,MD02,0.5,Permanent,Leaver,Resignation,1,True
+E02759,2026-05-07,S05-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02743,2026-05-07,S02-D06,MA03,1.0,Permanent,Starter,New hire,1,False
+E00555,2026-05-08,S01-D03,GS01,1.0,Permanent,Leaver,Retirement,1,False
+E02735,2026-05-09,S02-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02511,2026-05-09,S03-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E01158,2026-05-10,S02-D03,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E02339,2026-05-10,S02-D04,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E02740,2026-05-11,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02748,2026-05-11,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02750,2026-05-11,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02737,2026-05-12,S01-D02,MD03,1.0,Temporary,Starter,New hire,1,False
+E02736,2026-05-14,S02-D03,MD01,0.6,Permanent,Starter,New hire,1,False
+E02756,2026-05-14,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02755,2026-05-15,S02-D05,GS03,1.0,Permanent,Starter,New hire,1,False
+E02754,2026-05-15,S02-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E02741,2026-05-15,S01-D08,MA01,1.0,Permanent,Starter,New hire,1,False
+E02745,2026-05-16,S05-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00911,2026-05-16,S02-D01,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E02757,2026-05-16,S01-D07,GS03,0.5,Permanent,Starter,New hire,1,False
+E01647,2026-05-17,S05-D01,PC01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02738,2026-05-18,S02-D02,NM02,1.0,Permanent,Starter,New hire,1,False
+E02760,2026-05-18,S05-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E02746,2026-05-19,S05-D01,PC01,0.6,Permanent,Starter,New hire,1,False
+E00999,2026-05-19,S02-D02,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E01667,2026-05-20,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02706,2026-05-20,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01691,2026-05-21,S05-D01,PC01,1.0,Permanent,Leaver,Dismissal,1,False
+E02751,2026-05-21,S02-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E01988,2026-05-21,S03-D02,PC01,1.0,Temporary,Leaver,Resignation,1,True
+E02753,2026-05-23,S01-D08,MA03,1.0,Temporary,Starter,New hire,1,False
+E00692,2026-05-24,S01-D05,HS04,1.0,Permanent,Leaver,Resignation,1,True
+E02749,2026-05-24,S01-D03,NM03,1.0,Temporary,Starter,New hire,1,False
+E02747,2026-05-24,S01-D03,NM02,0.5,Permanent,Starter,New hire,1,False
+E02532,2026-05-25,S01-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02758,2026-05-26,S02-D02,NM03,0.8,Temporary,Starter,New hire,1,False
+E02739,2026-05-27,S02-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E00698,2026-05-27,S01-D05,HS04,1.0,Permanent,Leaver,Retirement,1,False
+E01865,2026-05-27,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02744,2026-05-28,S03-D02,PC01,0.6,Permanent,Starter,New hire,1,False
+E02752,2026-05-28,S04-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01850,2026-05-29,S02-D05,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E01981,2026-05-30,S01-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02734,2026-05-30,S01-D01,MD03,1.0,Temporary,Starter,New hire,1,False
+E01767,2026-06-01,S06-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02767,2026-06-01,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02784,2026-06-01,S01-D06,HS02,1.0,Permanent,Starter,New hire,1,False
+E02125,2026-06-03,S03-D02,HS02,1.0,Temporary,Leaver,Retirement,1,False
+E02770,2026-06-03,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02771,2026-06-03,S02-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01868,2026-06-04,S06-D01,MA01,0.5,Permanent,Leaver,Resignation,1,True
+E02783,2026-06-04,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02611,2026-06-04,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02785,2026-06-05,S01-D04,PC02,1.0,Permanent,Starter,New hire,1,False
+E02451,2026-06-05,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02497,2026-06-07,S01-D07,GS03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02764,2026-06-07,S03-D01,HS01,0.6,Permanent,Starter,New hire,1,False
+E02766,2026-06-08,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E02520,2026-06-08,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02761,2026-06-08,S01-D03,MD01,1.0,Temporary,Starter,New hire,1,False
+E02327,2026-06-08,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01687,2026-06-10,S05-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01042,2026-06-11,S02-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02583,2026-06-11,S01-D02,MD02,1.0,Temporary,Leaver,Transfer to other health body,1,True
+E00191,2026-06-11,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02676,2026-06-11,S01-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02768,2026-06-12,S01-D02,NM03,0.5,Permanent,Starter,New hire,1,False
+E02790,2026-06-13,S01-D01,PC01,0.5,Temporary,Starter,New hire,1,False
+E02614,2026-06-13,S01-D03,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02780,2026-06-14,S06-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E02584,2026-06-14,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E02588,2026-06-15,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00819,2026-06-15,S01-D07,GS02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02581,2026-06-15,S01-D02,MD02,1.0,Permanent,Leaver,End of contract,1,False
+E02326,2026-06-16,S01-D01,MD02,0.6,Temporary,Leaver,Resignation,1,True
+E02778,2026-06-16,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02775,2026-06-17,S01-D03,PC01,1.0,Permanent,Starter,New hire,1,False
+E00346,2026-06-17,S01-D02,PC01,1.0,Permanent,Leaver,Dismissal,1,False
+E00029,2026-06-18,S01-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00894,2026-06-18,S01-D08,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01344,2026-06-19,S03-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02787,2026-06-19,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01990,2026-06-20,S05-D02,HS01,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00893,2026-06-20,S01-D08,MA03,0.5,Permanent,Leaver,Retirement,1,False
+E02782,2026-06-20,S02-D01,MA03,1.0,Permanent,Starter,New hire,1,False
+E02296,2026-06-21,S01-D06,HS01,0.8,Permanent,Leaver,Resignation,1,True
+E00162,2026-06-21,S01-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01405,2026-06-21,S03-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02781,2026-06-21,S01-D01,GS01,1.0,Temporary,Starter,New hire,1,False
+E01854,2026-06-21,S03-D01,HS03,1.0,Permanent,Leaver,Resignation,1,True
+E02776,2026-06-21,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E01010,2026-06-22,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02762,2026-06-22,S04-D02,HS03,1.0,Permanent,Starter,New hire,1,False
+E02779,2026-06-22,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02788,2026-06-22,S02-D02,GS03,1.0,Permanent,Starter,New hire,1,False
+E01399,2026-06-23,S03-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00115,2026-06-23,S01-D01,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02772,2026-06-24,S03-D03,MA03,1.0,Permanent,Starter,New hire,1,False
+E02763,2026-06-25,S02-D02,MD03,1.0,Temporary,Starter,New hire,1,False
+E02774,2026-06-25,S01-D01,NM03,0.5,Permanent,Starter,New hire,1,False
+E02789,2026-06-26,S05-D01,PC01,0.6,Temporary,Starter,New hire,1,False
+E01993,2026-06-27,S01-D05,HS04,1.0,Permanent,Leaver,Career break,1,True
+E02786,2026-06-27,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02028,2026-06-28,S01-D07,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E02777,2026-06-28,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02773,2026-06-28,S01-D01,NM02,1.0,Permanent,Starter,New hire,1,False
+E02769,2026-06-28,S02-D02,NM03,0.8,Temporary,Starter,New hire,1,False
+E02765,2026-06-28,S01-D01,NM03,0.6,Permanent,Starter,New hire,1,False
+E02490,2026-06-30,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02814,2026-07-01,S05-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E02795,2026-07-01,S02-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E00397,2026-07-02,S01-D03,MD02,0.6,Permanent,Leaver,Resignation,1,True
+E00924,2026-07-02,S02-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02553,2026-07-03,S01-D02,MD02,1.0,Temporary,Leaver,End of contract,1,False
+E02816,2026-07-03,S01-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E02202,2026-07-03,S02-D02,MD03,1.0,Temporary,Leaver,Resignation,1,True
+E02805,2026-07-03,S05-D02,HS02,0.8,Permanent,Starter,New hire,1,False
+E02097,2026-07-04,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E00400,2026-07-04,S01-D03,MD02,0.5,Permanent,Leaver,Resignation,1,True
+E02806,2026-07-06,S01-D05,MA03,1.0,Permanent,Starter,New hire,1,False
+E01357,2026-07-06,S03-D01,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E02817,2026-07-07,S01-D02,PC01,1.0,Temporary,Starter,New hire,1,False
+E00020,2026-07-07,S01-D01,MD02,0.8,Permanent,Leaver,End of contract,1,False
+E02808,2026-07-07,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E00216,2026-07-08,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02554,2026-07-09,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02147,2026-07-10,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02803,2026-07-11,S01-D03,MD02,1.0,Permanent,Starter,New hire,1,False
+E02799,2026-07-11,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02793,2026-07-11,S01-D04,NM04,1.0,Permanent,Starter,New hire,1,False
+E02797,2026-07-12,S01-D04,NM04,0.6,Permanent,Starter,New hire,1,False
+E02815,2026-07-12,S04-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02708,2026-07-12,S02-D01,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E01701,2026-07-12,S05-D01,GS02,0.8,Permanent,Leaver,Retirement,1,False
+E02593,2026-07-12,S02-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02791,2026-07-14,S04-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E02358,2026-07-14,S06-D02,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E00725,2026-07-14,S01-D06,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E02802,2026-07-14,S01-D03,NM02,1.0,Temporary,Starter,New hire,1,False
+E02760,2026-07-14,S05-D01,PC01,1.0,Temporary,Leaver,End of contract,1,False
+E02800,2026-07-15,S01-D02,NM03,0.5,Permanent,Starter,New hire,1,False
+E01977,2026-07-16,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02801,2026-07-17,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02024,2026-07-18,S01-D02,NM03,1.0,Temporary,Leaver,Resignation,1,True
+E02804,2026-07-19,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02812,2026-07-19,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02709,2026-07-20,S02-D03,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02796,2026-07-20,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02794,2026-07-21,S01-D05,MD01,1.0,Permanent,Starter,New hire,1,False
+E02764,2026-07-21,S03-D01,HS01,0.6,Permanent,Leaver,Retirement,1,False
+E02456,2026-07-21,S02-D02,GS03,1.0,Temporary,Leaver,Resignation,1,True
+E02792,2026-07-22,S02-D01,MD02,1.0,Temporary,Starter,New hire,1,False
+E02477,2026-07-22,S01-D05,HS04,1.0,Permanent,Leaver,Resignation,1,True
+E02813,2026-07-22,S01-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E00031,2026-07-23,S01-D01,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02807,2026-07-24,S04-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02810,2026-07-24,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00907,2026-07-25,S01-D08,MA03,0.6,Permanent,Leaver,Resignation,1,True
+E02605,2026-07-25,S03-D01,NM03,0.6,Temporary,Leaver,End of contract,1,False
+E02811,2026-07-26,S02-D05,GS01,1.0,Permanent,Starter,New hire,1,False
+E00172,2026-07-27,S01-D02,MD02,0.5,Permanent,Leaver,Resignation,1,True
+E01058,2026-07-27,S02-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02798,2026-07-27,S05-D01,NM03,0.8,Permanent,Starter,New hire,1,False
+E00008,2026-07-28,S01-D01,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E00964,2026-07-28,S02-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02639,2026-07-28,S03-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02737,2026-07-28,S01-D02,MD03,1.0,Temporary,Leaver,Resignation,1,True
+E02735,2026-07-29,S02-D01,MD03,1.0,Permanent,Leaver,Career break,1,True
+E02285,2026-07-29,S01-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02809,2026-07-31,S01-D03,GS01,1.0,Temporary,Starter,New hire,1,False
+E02044,2026-07-31,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02548,2026-07-31,S01-D02,GS03,0.8,Permanent,Leaver,Resignation,1,True
+E00895,2026-08-01,S01-D08,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E01239,2026-08-01,S02-D04,HS02,1.0,Permanent,Leaver,Resignation,1,True
+E02827,2026-08-01,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02582,2026-08-02,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E00743,2026-08-02,S01-D06,HS02,1.0,Permanent,Leaver,End of contract,1,False
+E01137,2026-08-02,S02-D03,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02821,2026-08-02,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02844,2026-08-02,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E02828,2026-08-04,S01-D07,MA02,1.0,Temporary,Starter,New hire,1,False
+E01091,2026-08-04,S02-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E02819,2026-08-05,S01-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E01764,2026-08-05,S06-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02803,2026-08-05,S01-D03,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01015,2026-08-05,S02-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02640,2026-08-06,S02-D02,PC01,1.0,Temporary,Leaver,End of contract,1,False
+E00022,2026-08-07,S01-D01,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E02829,2026-08-07,S02-D01,MD02,1.0,Permanent,Starter,New hire,1,False
+E00360,2026-08-08,S01-D02,MA03,1.0,Permanent,Leaver,Career break,1,True
+E01468,2026-08-09,S03-D03,MA02,1.0,Permanent,Leaver,Resignation,1,True
+E02841,2026-08-09,S01-D01,MD03,1.0,Permanent,Starter,New hire,1,False
+E02316,2026-08-09,S01-D04,NM04,0.5,Temporary,Leaver,Retirement,1,False
+E02470,2026-08-11,S01-D02,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E02239,2026-08-11,S02-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02832,2026-08-12,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02806,2026-08-12,S01-D05,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02824,2026-08-12,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E00039,2026-08-12,S01-D01,MD03,0.8,Permanent,Leaver,Retirement,1,False
+E02843,2026-08-13,S06-D01,MA01,0.5,Permanent,Starter,New hire,1,False
+E01944,2026-08-13,S05-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E01811,2026-08-13,S06-D03,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E02507,2026-08-13,S01-D01,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E02626,2026-08-13,S05-D01,PC01,1.0,Permanent,Leaver,End of contract,1,False
+E02195,2026-08-14,S01-D02,PC01,1.0,Temporary,Leaver,End of contract,1,False
+E01421,2026-08-14,S03-D02,HS02,0.8,Permanent,Leaver,Resignation,1,True
+E02842,2026-08-14,S02-D03,NM03,0.8,Permanent,Starter,New hire,1,False
+E01909,2026-08-14,S02-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00310,2026-08-17,S01-D02,NM03,1.0,Permanent,Leaver,Career break,1,True
+E02644,2026-08-17,S01-D02,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02731,2026-08-18,S02-D02,NM03,1.0,Temporary,Leaver,End of contract,1,False
+E01006,2026-08-20,S02-D02,MD02,1.0,Permanent,Leaver,Resignation,1,True
+E01297,2026-08-20,S02-D06,MA01,1.0,Permanent,Leaver,Resignation,1,True
+E00837,2026-08-20,S01-D07,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02823,2026-08-21,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02836,2026-08-22,S02-D04,MA03,1.0,Permanent,Starter,New hire,1,False
+E02838,2026-08-23,S04-D02,NM03,0.8,Permanent,Starter,New hire,1,False
+E02837,2026-08-23,S03-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02580,2026-08-23,S02-D02,PC01,1.0,Permanent,Leaver,Resignation,1,True
+E01597,2026-08-24,S04-D02,HS03,1.0,Permanent,Leaver,End of contract,1,False
+E02830,2026-08-24,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02840,2026-08-25,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E02026,2026-08-25,S03-D03,MA03,0.5,Permanent,Leaver,Career break,1,True
+E02833,2026-08-25,S01-D01,MD03,1.0,Temporary,Starter,New hire,1,False
+E01268,2026-08-25,S02-D05,GS02,1.0,Permanent,Leaver,Resignation,1,True
+E02834,2026-08-25,S01-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E00502,2026-08-26,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02839,2026-08-26,S01-D02,PC01,0.5,Permanent,Starter,New hire,1,False
+E02818,2026-08-26,S03-D01,HS02,1.0,Permanent,Starter,New hire,1,False
+E02826,2026-08-27,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E00496,2026-08-27,S01-D03,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02825,2026-08-28,S02-D03,NM02,1.0,Permanent,Starter,New hire,1,False
+E02831,2026-08-28,S01-D04,PC02,1.0,Permanent,Starter,New hire,1,False
+E02525,2026-08-28,S01-D03,MD03,1.0,Permanent,Leaver,Retirement,1,False
+E02740,2026-08-29,S01-D02,MD03,1.0,Permanent,Leaver,End of contract,1,False
+E02835,2026-08-30,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E02820,2026-08-30,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02610,2026-08-30,S01-D06,HS01,1.0,Permanent,Leaver,Resignation,1,True
+E02822,2026-08-30,S01-D02,MD03,1.0,Permanent,Starter,New hire,1,False
+E00254,2026-08-30,S01-D02,NM03,0.5,Permanent,Leaver,Career break,1,True
+E00486,2026-09-01,S01-D03,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02055,2026-09-01,S01-D03,GS01,1.0,Permanent,Leaver,Resignation,1,True
+E00258,2026-09-01,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02845,2026-09-02,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02849,2026-09-03,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00199,2026-09-03,S01-D02,NM02,1.0,Permanent,Leaver,End of contract,1,False
+E02851,2026-09-06,S01-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02401,2026-09-07,S01-D01,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02854,2026-09-09,S05-D01,PC01,1.0,Temporary,Starter,New hire,1,False
+E01460,2026-09-12,S03-D02,MA03,1.0,Permanent,Leaver,Retirement,1,False
+E02858,2026-09-13,S06-D02,MA03,1.0,Permanent,Starter,New hire,1,False
+E02847,2026-09-13,S01-D05,HS04,1.0,Permanent,Starter,New hire,1,False
+E02719,2026-09-14,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02848,2026-09-14,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E00374,2026-09-14,S01-D02,GS03,1.0,Permanent,Leaver,Resignation,1,True
+E02447,2026-09-15,S02-D02,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02850,2026-09-15,S01-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E01983,2026-09-15,S01-D08,MA02,1.0,Temporary,Leaver,Resignation,1,True
+E02853,2026-09-15,S03-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02846,2026-09-15,S03-D03,MA02,0.5,Permanent,Starter,New hire,1,False
+E00437,2026-09-15,S01-D03,NM03,0.8,Permanent,Leaver,Resignation,1,True
+E02395,2026-09-16,S01-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02856,2026-09-17,S01-D03,NM03,1.0,Permanent,Starter,New hire,1,False
+E01948,2026-09-17,S01-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02820,2026-09-19,S01-D02,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E00566,2026-09-19,S01-D04,MD01,1.0,Permanent,Leaver,Resignation,1,True
+E01776,2026-09-19,S06-D02,MA01,1.0,Permanent,Leaver,Resignation,1,True
+E00051,2026-09-19,S01-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E00958,2026-09-20,S02-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02768,2026-09-21,S01-D02,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E00778,2026-09-22,S01-D07,GS01,1.0,Permanent,Leaver,Retirement,1,False
+E02855,2026-09-22,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02859,2026-09-24,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02857,2026-09-25,S01-D02,MD02,1.0,Permanent,Starter,New hire,1,False
+E02293,2026-09-26,S05-D02,PC01,1.0,Permanent,Leaver,Retirement,1,False
+E02852,2026-09-27,S02-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02653,2026-09-29,S04-D01,MA03,1.0,Permanent,Leaver,Resignation,1,True
+E01505,2026-09-29,S04-D01,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02551,2026-09-29,S01-D03,MD02,1.0,Permanent,Leaver,Retirement,1,False
+E02473,2026-10-01,S04-D01,NM03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E01768,2026-10-01,S06-D01,MA03,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02868,2026-10-03,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02713,2026-10-03,S04-D01,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E02876,2026-10-03,S01-D08,MA03,0.6,Temporary,Starter,New hire,1,False
+E02874,2026-10-03,S06-D01,MA03,1.0,Temporary,Starter,New hire,1,False
+E00255,2026-10-06,S01-D02,NM03,1.0,Permanent,Leaver,End of contract,1,False
+E01576,2026-10-06,S04-D02,NM03,1.0,Permanent,Leaver,Retirement,1,False
+E02864,2026-10-06,S02-D03,NM03,0.6,Permanent,Starter,New hire,1,False
+E02867,2026-10-07,S01-D02,MD02,0.8,Permanent,Starter,New hire,1,False
+E02870,2026-10-07,S01-D07,GS02,1.0,Permanent,Starter,New hire,1,False
+E02248,2026-10-08,S01-D01,NM03,1.0,Temporary,Leaver,Retirement,1,False
+E00044,2026-10-10,S01-D01,NM02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E02866,2026-10-11,S01-D02,MD01,1.0,Permanent,Starter,New hire,1,False
+E02872,2026-10-11,S01-D08,MA03,1.0,Permanent,Starter,New hire,1,False
+E02733,2026-10-11,S05-D01,PC01,0.8,Temporary,Leaver,End of contract,1,False
+E02861,2026-10-14,S03-D01,NM03,1.0,Permanent,Starter,New hire,1,False
+E02882,2026-10-14,S05-D01,PC01,1.0,Permanent,Starter,New hire,1,False
+E02879,2026-10-15,S01-D02,GS03,0.8,Permanent,Starter,New hire,1,False
+E02860,2026-10-15,S02-D01,MD02,0.5,Permanent,Starter,New hire,1,False
+E02880,2026-10-16,S01-D07,GS03,1.0,Permanent,Starter,New hire,1,False
+E02345,2026-10-16,S02-D03,NM03,1.0,Permanent,Leaver,Resignation,1,True
+E02435,2026-10-16,S01-D02,MD03,1.0,Permanent,Leaver,Resignation,1,True
+E02862,2026-10-18,S04-D02,MD01,1.0,Permanent,Starter,New hire,1,False
+E02863,2026-10-18,S03-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02869,2026-10-19,S01-D02,NM03,1.0,Permanent,Starter,New hire,1,False
+E02865,2026-10-22,S01-D01,NM03,1.0,Temporary,Starter,New hire,1,False
+E02878,2026-10-23,S01-D03,MD03,1.0,Permanent,Starter,New hire,1,False
+E02871,2026-10-23,S01-D08,MA03,0.5,Permanent,Starter,New hire,1,False
+E01351,2026-10-23,S03-D01,NM03,0.5,Permanent,Leaver,Resignation,1,True
+E02877,2026-10-24,S01-D02,NM03,1.0,Temporary,Starter,New hire,1,False
+E00152,2026-10-24,S01-D02,MD01,1.0,Permanent,Leaver,End of contract,1,False
+E02881,2026-10-26,S02-D02,PC01,1.0,Permanent,Starter,New hire,1,False
+E02875,2026-10-27,S01-D06,HS01,0.8,Permanent,Starter,New hire,1,False
+E00396,2026-10-28,S01-D03,MD02,1.0,Permanent,Leaver,Transfer to other health body,1,True
+E00412,2026-10-28,S01-D03,MD03,1.0,Permanent,Leaver,Death in service,1,False
+E01216,2026-10-28,S02-D03,GS01,0.6,Permanent,Leaver,Resignation,1,True
+E02509,2026-10-28,S05-D01,PC01,0.5,Temporary,Leaver,End of contract,1,False
+E02792,2026-10-29,S02-D01,MD02,1.0,Temporary,Leaver,Transfer to other health body,1,True
+E02873,2026-10-31,S03-D01,NM03,1.0,Temporary,Starter,New hire,1,False

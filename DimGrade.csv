@@ -1,0 +1,20 @@
+GradeCode,GradeName,StaffCategory
+MD01,Consultant,Medical/Dental
+MD02,Registrar,Medical/Dental
+MD03,Senior House Officer,Medical/Dental
+NM01,Director/Assistant Director of Nursing,Nursing & Midwifery
+NM02,Clinical Nurse Manager,Nursing & Midwifery
+NM03,Staff Nurse,Nursing & Midwifery
+NM04,Staff Midwife,Nursing & Midwifery
+HS01,Physiotherapist,Health & Social Care Professionals
+HS02,Occupational Therapist,Health & Social Care Professionals
+HS03,Social Worker,Health & Social Care Professionals
+HS04,Radiographer,Health & Social Care Professionals
+MA01,Grade VIII Manager,Management/Administrative
+MA02,Grade V Administrator,Management/Administrative
+MA03,Grade III Clerical Officer,Management/Administrative
+GS01,Porter,General Support
+GS02,Catering Assistant,General Support
+GS03,Household Services,General Support
+PC01,Healthcare Assistant,Patient & Client Care
+PC02,Maternity Care Assistant,Patient & Client Care

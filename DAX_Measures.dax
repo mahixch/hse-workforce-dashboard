@@ -1,0 +1,238 @@
+// =====================================================================
+//  Workforce Dashboard - DAX measures
+//  Create a blank table called _Measures (Enter Data -> 1 empty column),
+//  then add each measure below to it. Put them in display folders as labelled.
+//  Relationships required: see README.md, section 3.
+// =====================================================================
+
+
+// ---------------------------------------------------------------------
+//  Folder: 1 WTE & Establishment
+//  FactWorkforceMonthly and FactApprovedPosts are month-end SNAPSHOTS,
+//  so they must never be summed across months. Each measure takes the
+//  last month-end in the current filter context.
+// ---------------------------------------------------------------------
+
+Last Snapshot Date =
+CALCULATE ( MAX ( FactWorkforceMonthly[MonthEnd] ), ALL ( DimDepartment ), ALL ( DimGrade ), ALL ( DimEmployee ) )
+
+WTE =
+VAR _d = [Last Snapshot Date]
+RETURN CALCULATE ( SUM ( FactWorkforceMonthly[WTE] ), DimDate[Date] = _d )
+
+Headcount =
+VAR _d = [Last Snapshot Date]
+RETURN CALCULATE ( SUM ( FactWorkforceMonthly[Headcount] ), DimDate[Date] = _d )
+
+Approved WTE =
+VAR _d = [Last Snapshot Date]
+RETURN CALCULATE ( SUM ( FactApprovedPosts[ApprovedWTE] ), DimDate[Date] = _d )
+
+WTE Variance to Approved =
+[WTE] - [Approved WTE]
+
+WTE % of Approved =
+DIVIDE ( [WTE], [Approved WTE] )
+
+WTE Over Establishment =
+VAR _d = [Last Snapshot Date]
+RETURN CALCULATE ( SUM ( FactWorkforceMonthly[WTE] ), DimDate[Date] = _d, FactWorkforceMonthly[IsOverEstablishment] = TRUE () )
+
+WTE Prior Month =
+VAR _d = EOMONTH ( [Last Snapshot Date], -1 )
+RETURN CALCULATE ( SUM ( FactWorkforceMonthly[WTE] ), REMOVEFILTERS ( DimDate ), DimDate[Date] = _d )
+
+WTE Change MoM =
+IF ( NOT ISBLANK ( [WTE Prior Month] ), [WTE] - [WTE Prior Month] )
+
+// HSE-style reporting: change since December of the previous year
+WTE Previous December =
+VAR _d = DATE ( YEAR ( [Last Snapshot Date] ) - 1, 12, 31 )
+RETURN CALCULATE ( SUM ( FactWorkforceMonthly[WTE] ), REMOVEFILTERS ( DimDate ), DimDate[Date] = _d )
+
+WTE Change Since December =
+IF ( NOT ISBLANK ( [WTE Previous December] ), [WTE] - [WTE Previous December] )
+
+WTE Same Month Last Year =
+VAR _d = EOMONTH ( [Last Snapshot Date], -12 )
+RETURN CALCULATE ( SUM ( FactWorkforceMonthly[WTE] ), REMOVEFILTERS ( DimDate ), DimDate[Date] = _d )
+
+WTE Change YoY =
+IF ( NOT ISBLANK ( [WTE Same Month Last Year] ), [WTE] - [WTE Same Month Last Year] )
+
+
+// ---------------------------------------------------------------------
+//  Folder: 2 Absence
+//  Absence rate = hours lost / contracted hours available. Both are
+//  additive across months, so a quarter or year rate is weighted correctly.
+// ---------------------------------------------------------------------
+
+Hours Lost =
+SUM ( FactAbsence[HoursLost] )
+
+Contracted Hours =
+SUM ( FactWorkforceMonthly[ContractedHours] )
+
+Absence Rate % =
+DIVIDE ( [Hours Lost], [Contracted Hours] )
+
+Absence Target % =
+0.04            // change to your organisation's target
+
+Absence Rate vs Target =
+[Absence Rate %] - [Absence Target %]
+
+Absence RAG =
+VAR r = [Absence Rate %]
+RETURN SWITCH ( TRUE (), ISBLANK ( r ), BLANK (), r <= [Absence Target %], "Green", r <= [Absence Target %] + 0.01, "Amber", "Red" )
+
+Absence RAG Colour =
+SWITCH ( [Absence RAG], "Green", "#2E8540", "Amber", "#E0A100", "Red", "#C8102E" )
+
+Working Days Lost =
+SUM ( FactAbsence[WorkingDaysLost] )
+
+Absence Episodes =
+COUNTROWS ( FactAbsence )
+
+Certified Absence % =
+DIVIDE ( CALCULATE ( [Hours Lost], FactAbsence[Certification] = "Certified" ), [Hours Lost] )
+
+Long-term Share of Absence % =
+DIVIDE ( CALCULATE ( [Hours Lost], FactAbsence[AbsenceDuration] = "Long-term (>28 days)" ), [Hours Lost] )
+
+Absence Rate % Rolling 12M =
+VAR _end = MAX ( DimDate[Date] )
+RETURN CALCULATE ( [Absence Rate %], DATESINPERIOD ( DimDate[Date], _end, -12, MONTH ) )
+
+
+// ---------------------------------------------------------------------
+//  Folder: 3 Starters & Leavers
+//  FactMovements is a transaction table (one row per start / leave),
+//  so it sums normally across any period.
+// ---------------------------------------------------------------------
+
+Starters =
+CALCULATE ( SUM ( FactMovements[Headcount] ), FactMovements[MovementType] = "Starter" )
+
+Leavers =
+CALCULATE ( SUM ( FactMovements[Headcount] ), FactMovements[MovementType] = "Leaver" )
+
+Starters WTE =
+CALCULATE ( SUM ( FactMovements[WTE] ), FactMovements[MovementType] = "Starter" )
+
+Leavers WTE =
+CALCULATE ( SUM ( FactMovements[WTE] ), FactMovements[MovementType] = "Leaver" )
+
+Net Movement =
+[Starters] - [Leavers]
+
+Net Movement WTE =
+[Starters WTE] - [Leavers WTE]
+
+Voluntary Leavers =
+CALCULATE ( [Leavers], FactMovements[IsVoluntary] = TRUE () )
+
+Average Headcount 12M =
+VAR _end = MAX ( DimDate[Date] )
+RETURN
+    AVERAGEX (
+        CALCULATETABLE ( VALUES ( FactWorkforceMonthly[MonthEnd] ), DATESINPERIOD ( DimDate[Date], _end, -12, MONTH ) ),
+        VAR m = FactWorkforceMonthly[MonthEnd]
+        RETURN CALCULATE ( SUM ( FactWorkforceMonthly[Headcount] ), REMOVEFILTERS ( DimDate ), DimDate[Date] = m )
+    )
+
+Leavers 12M =
+VAR _end = MAX ( DimDate[Date] )
+RETURN CALCULATE ( [Leavers], DATESINPERIOD ( DimDate[Date], _end, -12, MONTH ) )
+
+Turnover Rate 12M % =
+DIVIDE ( [Leavers 12M], [Average Headcount 12M] )
+
+Voluntary Turnover 12M % =
+VAR _end = MAX ( DimDate[Date] )
+RETURN DIVIDE ( CALCULATE ( [Voluntary Leavers], DATESINPERIOD ( DimDate[Date], _end, -12, MONTH ) ), [Average Headcount 12M] )
+
+// Share of new starters who left within 12 months of starting
+Early Leaver % =
+VAR s = FILTER ( DimEmployee, NOT ISBLANK ( DimEmployee[LeaveDate] ) && DimEmployee[StartDate] >= DATE ( 2024, 1, 1 )
+                 && DATEDIFF ( DimEmployee[StartDate], DimEmployee[LeaveDate], DAY ) <= 365 )
+RETURN DIVIDE ( COUNTROWS ( s ), CALCULATE ( COUNTROWS ( DimEmployee ), DimEmployee[StartDate] >= DATE ( 2024, 1, 1 ) ) )
+
+
+// ---------------------------------------------------------------------
+//  Folder: 4 Vacancies
+//  FactVacancies has TWO INACTIVE relationships to DimDate
+//  (DateOpened and DateClosed). "Open at period end" ignores the
+//  relationships and tests the dates directly.
+// ---------------------------------------------------------------------
+
+Open Vacancies =
+VAR _end = MAX ( DimDate[Date] )
+RETURN
+    COUNTROWS (
+        FILTER ( FactVacancies,
+            FactVacancies[DateOpened] <= _end
+                && ( ISBLANK ( FactVacancies[DateClosed] ) || FactVacancies[DateClosed] > _end ) )
+    )
+
+Open Vacancy WTE =
+VAR _end = MAX ( DimDate[Date] )
+RETURN
+    SUMX (
+        FILTER ( FactVacancies,
+            FactVacancies[DateOpened] <= _end
+                && ( ISBLANK ( FactVacancies[DateClosed] ) || FactVacancies[DateClosed] > _end ) ),
+        FactVacancies[VacancyWTE]
+    )
+
+Vacancy Rate % =
+DIVIDE ( [Open Vacancy WTE], [Approved WTE] )
+
+Open Vacancies > 90 Days =
+VAR _end = MAX ( DimDate[Date] )
+RETURN
+    COUNTROWS (
+        FILTER ( FactVacancies,
+            FactVacancies[DateOpened] <= _end - 90
+                && ( ISBLANK ( FactVacancies[DateClosed] ) || FactVacancies[DateClosed] > _end ) )
+    )
+
+Vacancies Opened =
+CALCULATE ( COUNTROWS ( FactVacancies ), USERELATIONSHIP ( FactVacancies[DateOpened], DimDate[Date] ) )
+
+Vacancies Filled =
+CALCULATE ( COUNTROWS ( FactVacancies ), USERELATIONSHIP ( FactVacancies[DateClosed], DimDate[Date] ), FactVacancies[Outcome] = "Filled" )
+
+Vacancies Withdrawn =
+CALCULATE ( COUNTROWS ( FactVacancies ), USERELATIONSHIP ( FactVacancies[DateClosed], DimDate[Date] ), FactVacancies[Outcome] = "Withdrawn" )
+
+Avg Days to Fill =
+CALCULATE ( AVERAGE ( FactVacancies[DaysToFill] ), USERELATIONSHIP ( FactVacancies[DateClosed], DimDate[Date] ), FactVacancies[Outcome] = "Filled" )
+
+Median Days to Fill =
+CALCULATE ( MEDIAN ( FactVacancies[DaysToFill] ), USERELATIONSHIP ( FactVacancies[DateClosed], DimDate[Date] ), FactVacancies[Outcome] = "Filled" )
+
+// Gap check: approved WTE should be roughly WTE in post + open vacancy WTE - over-establishment WTE
+Unexplained Gap WTE =
+[Approved WTE] - ( [WTE] - [WTE Over Establishment] ) - [Open Vacancy WTE]
+
+
+// ---------------------------------------------------------------------
+//  Folder: 5 Titles & helpers
+// ---------------------------------------------------------------------
+
+Report Period Label =
+"Month ending " & FORMAT ( [Last Snapshot Date], "d mmmm yyyy" )
+
+Data Note =
+"Synthetic data - fictional organisation, for demonstration only"
+
+
+// =====================================================================
+//  CALCULATED COLUMN (add to FactVacancies, not to _Measures)
+// =====================================================================
+// Vacancy Age Band =
+// VAR _asat = IF ( ISBLANK ( FactVacancies[DateClosed] ), DATE ( 2026, 10, 31 ), FactVacancies[DateClosed] )
+// VAR d = DATEDIFF ( FactVacancies[DateOpened], _asat, DAY )
+// RETURN SWITCH ( TRUE (), d <= 30, "0-30 days", d <= 90, "31-90 days", d <= 180, "91-180 days", "180+ days" )
